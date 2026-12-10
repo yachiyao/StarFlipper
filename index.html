@@ -20,13 +20,14 @@
 .stop .sub-boss{font-size:11px;color:var(--dim);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stop.locked h3{color:#cfc3da}.stateicon{color:#8a789b;font-family:var(--mono);display:grid;place-items:center}.stateicon .icon{width:13px;height:13px}
 .fine{font-size:13px;color:var(--muted);line-height:1.6}.box{border:1px solid var(--edge);background:#201a2be8;border-radius:5px;padding:15px}.guide .row,.record-line{display:flex;justify-content:space-between;align-items:center;gap:8px}.guide .row.top{align-items:flex-start}.guide .row>span:first-child{white-space:nowrap;flex-shrink:0}.guide .row+.row{margin-top:9px}.guide .keys-group{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;justify-content:flex-end}.guide .keys-stack{display:flex;flex-direction:column;align-items:flex-end;gap:4px}.guide kbd,.key,.keybutton kbd,.dialog kbd{display:inline-grid;place-items:center;background:#382d47;border:1px solid #645274;border-bottom-width:3px;color:#e8ddf7;font:700 11px var(--mono);min-width:23px;height:23px;padding:0 4px;border-radius:3px}.guide .sep{height:1px;background:var(--edge);margin:12px 0}.guide p{font-size:12.5px;color:var(--muted);line-height:1.65}.vitals{gap:9px}.machine{min-width:0;border:2px solid #746083;background:#261e34;padding:7px;border-radius:9px;box-shadow:0 0 0 2px #16101f,0 5px 0 #0f0c18,0 16px 45px #09061380;position:relative}.machine:before,.machine:after{position:absolute;content:"";background:#b5a4bd;width:3px;height:3px;top:3px}.machine:before{left:5px}.machine:after{right:5px}.hud{background:#1c1627;padding:8px 9px 10px;border:1px solid #49384e;border-radius:3px 3px 0 0}.hud-top{gap:9px}.boss-tag{font:900 11px var(--mono);letter-spacing:.12em;color:#ffc0c4;border:1px solid #955b6a;background:#4d2936;padding:2px 5px}.boss-title{font-weight:800;letter-spacing:.05em;font-size:15px}.hp-num{margin-left:auto;font:700 12px var(--mono);color:#d8cbdc}.pause{width:26px;height:25px;padding:0;font-size:11px}.hp-track{margin-top:7px;height:6px;background:#44303f;overflow:hidden}.hp-fill{height:100%;width:100%;background:repeating-linear-gradient(to right,transparent 0 13%,#5f3c5060 13% 13.55%),linear-gradient(90deg,#e07191,#ffbaa2);transition:width .15s linear}.arena{position:relative;overflow:hidden;background:#37314c;touch-action:none}.arena>canvas{display:block;width:100%;height:auto;aspect-ratio:256/310;touch-action:none;user-select:none}.command{border:0;border-top:2px solid #45364b;width:100%;height:43px;display:flex;align-items:center;justify-content:center;gap:9px;background:#9aefcc;color:#192b2a;letter-spacing:.08em;font-weight:900;box-shadow:inset 0 -3px #6aab99}.command:hover{background:#b4ffdb}.command.live{background:#2b2339;color:#c6b4d4;box-shadow:none;font-weight:600;font-size:13px;letter-spacing:.04em}
-.party{display:grid;gap:10px}
-.hero{--accent:#ffc18d;--card-bg:#46303d;--card-border:#70515a;position:relative;isolation:isolate;display:grid;grid-template-columns:62px 1fr auto;gap:8px;align-items:center;width:100%;padding:9px 9px 10px 6px;text-align:left;border:1px solid var(--card-border);border-radius:5px;background:linear-gradient(110deg,var(--card-bg),#25202f 82%);overflow:hidden;box-shadow:inset 3px 0 color-mix(in srgb,var(--accent),transparent 25%)}
+.party{display:grid;gap:14px;padding-top:6px}
+.hero{--accent:#ffc18d;--card-bg:#46303d;--card-border:#70515a;position:relative;isolation:isolate;display:grid;grid-template-columns:62px 1fr auto;gap:8px;align-items:center;width:100%;padding:10px 9px 10px 6px;text-align:left;border:1px solid var(--card-border);border-radius:5px;background:linear-gradient(110deg,var(--card-bg),#25202f 82%);overflow:visible;box-shadow:inset 3px 0 color-mix(in srgb,var(--accent),transparent 25%)}
 .hero:hover{border-color:var(--accent);filter:brightness(1.1)}.hero:active{transform:translateY(1px)}.hero canvas{width:60px;height:60px}.hero .key{align-self:start;margin-top:2px;min-width:28px;height:21px;font-size:10px;padding:0 4px;white-space:nowrap}
 .hero .name-row{display:flex;align-items:center;gap:6px}.hero strong{font-size:17px;letter-spacing:.03em;display:block}
 .elem{display:inline-grid;place-items:center;font-size:10px;font-weight:900;line-height:1;padding:2px 5px;border-radius:3px;color:#1b1525;background:var(--accent)}
-.skill-name{font-size:12.5px;color:#dfd3e2;display:block;margin:2px 0 4px}.status{font:700 10px var(--mono);letter-spacing:.1em;color:var(--accent);display:block}.status:before{content:"";display:inline-block;width:5px;height:5px;background:currentColor;margin-right:5px;vertical-align:1px}.hero .progress{position:absolute;bottom:0;left:0;height:3px;background:var(--accent);width:100%;opacity:.6}
-.score-label{color:var(--muted);font-size:13px}.score{font:900 clamp(30px,3vw,40px)/1.25 var(--mono);letter-spacing:.04em;color:var(--gold);margin:4px 0 12px;font-variant-numeric:tabular-nums}.record-line{font-size:13px;color:var(--muted);padding-top:10px;border-top:1px solid #44364f}.record-line+.record-line{border:0;padding-top:8px}.record-line b{color:var(--ink);font:700 14px var(--mono)}.hearts{display:inline-flex;gap:3px;color:#ff92ac}.hearts .icon{width:15px;height:15px}.hearts .spent{color:#5b485d}.mobile-hud{display:none}.glass{position:absolute;inset:0;background:#151121c7;display:grid;place-items:center;padding:16px;z-index:3}.glass[hidden],.shade[hidden]{display:none}.dialog{width:min(310px,100%);padding:24px 19px;background:#261d34;border:2px solid #94759d;border-radius:7px;box-shadow:0 5px #100d18,0 0 0 3px #201629;text-align:center}.dialog h2{font-size:23px;margin:5px 0 8px}.dialog p{font-size:14px;color:#dfd0e4;line-height:1.65}.dialog .main,.dialog .sub{display:block;width:100%;border:1px solid #a5f6d2;background:#93e8c6;color:#152c26;padding:9px 13px;margin:14px 0 0;font-weight:800;border-radius:4px}.dialog .sub{margin:8px 0 0;background:#382a45;color:#f1e5f8;border-color:#665276}.dialog .sub[hidden]{display:none}.shade{position:fixed;inset:0;z-index:6;display:grid;place-items:center;background:#100d1bd9;padding:12px}.shade .dialog{width:min(420px,100%);max-height:94svh;overflow:auto;text-align:left}.shade .dialog.wide{width:min(580px,100%)}.shade h3{font-size:15px;color:var(--gold);margin:12px 0 3px}.shade .main{text-align:center}.sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}.feedback{position:absolute;bottom:12%;left:0;right:0;text-align:center;font-weight:900;letter-spacing:.1em;color:#fff3cd;font-size:clamp(13px,2vw,18px);text-shadow:0 2px #281c35,2px 0 #281c35,-2px 0 #281c35;pointer-events:none;opacity:0;transition:opacity .15s}.feedback.on{opacity:1}
+.skill-name{font-size:12.5px;color:#dfd3e2;display:block;margin:2px 0 4px}.status{font:700 10px var(--mono);letter-spacing:.1em;color:var(--accent);display:block;min-height:14px}.status:before{content:"";display:inline-block;width:5px;height:5px;background:currentColor;margin-right:5px;vertical-align:1px}.status:empty:before{display:none}.progress-bar{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none}.hero .progress{position:absolute;bottom:0;left:0;height:3px;background:var(--accent);width:100%;opacity:.6}
+.ready-badge{position:absolute;top:-9px;left:50%;transform:translateX(-50%) scale(.9);z-index:2;padding:3px 6px;border-radius:3px;background:var(--accent);color:#161020;font:900 10px/1 var(--mono);letter-spacing:.06em;border:1px solid #fff9;box-shadow:0 0 10px var(--accent),0 0 18px color-mix(in srgb,var(--accent) 70%,transparent);white-space:nowrap;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s}
+.score-label{color:var(--muted);font-size:13px}.score{font:900 clamp(30px,3vw,40px)/1.25 var(--mono);letter-spacing:.04em;color:var(--gold);margin:4px 0 12px;font-variant-numeric:tabular-nums}.record-line{font-size:13px;color:var(--muted);padding-top:10px;border-top:1px solid #44364f}.record-line+.record-line{border:0;padding-top:8px}.record-line b{color:var(--ink);font:700 14px var(--mono)}.hearts{display:inline-flex;gap:3px;color:#ff92ac}.hearts .icon{width:15px;height:15px}.hearts .spent{color:#5b485d}.mobile-hud{display:none}.glass{position:absolute;inset:0;background:#151121c7;display:grid;place-items:center;padding:16px;z-index:5}.glass[hidden],.shade[hidden]{display:none}.dialog{width:min(310px,100%);padding:24px 19px;background:#261d34;border:2px solid #94759d;border-radius:7px;box-shadow:0 5px #100d18,0 0 0 3px #201629;text-align:center}.dialog h2{font-size:23px;margin:5px 0 8px}.dialog p{font-size:14px;color:#dfd0e4;line-height:1.65}.dialog .main,.dialog .sub{display:block;width:100%;border:1px solid #a5f6d2;background:#93e8c6;color:#152c26;padding:9px 13px;margin:14px 0 0;font-weight:800;border-radius:4px}.dialog .sub{margin:8px 0 0;background:#382a45;color:#f1e5f8;border-color:#665276}.dialog .sub[hidden]{display:none}.shade{position:fixed;inset:0;z-index:6;display:grid;place-items:center;background:#100d1bd9;padding:12px}.shade .dialog{width:min(420px,100%);max-height:94svh;overflow:auto;text-align:left}.shade .dialog.wide{width:min(580px,100%)}.shade h3{font-size:15px;color:var(--gold);margin:12px 0 3px}.shade .main{text-align:center}.sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}.feedback{position:absolute;bottom:12%;left:0;right:0;text-align:center;font-weight:900;letter-spacing:.1em;color:#fff3cd;font-size:clamp(13px,2vw,18px);text-shadow:0 2px #281c35,2px 0 #281c35,-2px 0 #281c35;pointer-events:none;opacity:0;transition:opacity .15s}.feedback.on{opacity:1}
 /* Roster & Stage Picker Modals */
 .slots-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 14px}
 .slot-btn{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 6px;border:2px solid #534264;background:#1f182c;border-radius:6px;text-align:center;position:relative;transition:border-color .15s,transform .1s}
@@ -44,15 +45,52 @@
 .mobile-stage-btn{display:inline-flex;align-items:center;gap:5px;background:#241c31;border:1px solid #564566;border-radius:4px;padding:3px 7px;font-size:12px}
 @media(min-width:790px) and (max-height:850px){.layout{grid-template-columns:minmax(180px,225px) minmax(300px,min(48vw,calc((100svh - 207px)*.826))) minmax(192px,240px)}.mast{min-height:69px;margin-bottom:20px}.rail{gap:16px}}
 @media(min-width:790px) and (max-width:1000px){.shell{width:96%}.layout{grid-template-columns:minmax(164px,.8fr) minmax(300px,1.65fr) minmax(178px,.85fr);gap:12px}.stop{grid-template-columns:38px 1fr 13px;gap:7px}.spot{width:38px;height:38px}.hero{grid-template-columns:44px 1fr auto;gap:5px}.hero canvas{width:44px;height:44px}}
-@media(max-width:789px){body{overflow-x:hidden}.shell{width:min(100%,495px);padding:0 max(7px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(7px,env(safe-area-inset-left))}.mast{min-height:45px;margin:0 0 4px;padding-top:env(safe-area-inset-top)}.brand{gap:7px}.brand canvas{width:31px;height:31px}.brand h1{font-size:18px}.brand .eng{font-size:8px;letter-spacing:.16em;margin:0}.tools{gap:5px}.tool{height:32px;width:34px;padding:0}.tool span{display:none}.layout{display:flex;flex-direction:column;gap:5px;align-items:stretch}.rail.left,.rail .stats,.right .group-title{display:none}.right{display:block}.mobile-hud{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;min-height:26px}.mobile-hud .st{font:700 11px var(--mono);color:var(--mint)}.mobile-hud .pts{font:700 12px var(--mono);color:var(--gold);margin-left:auto;margin-right:8px}.machine{width:min(100%,calc((100svh - 207px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .826 + 10px));min-width:min(100%,238px);align-self:center;padding:3px;border-width:1px;border-radius:5px}.hud{padding:4px 6px 5px}.boss-title{font-size:13px}.hud-top{gap:5px}.pause{height:22px;width:24px}.hp-track{margin-top:3px;height:4px}.command{height:32px;font-size:14px}.party{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.hero{grid-template-columns:32px minmax(0,1fr);gap:3px;padding:5px 3px 7px 1px;min-height:52px}.hero canvas{width:32px;height:38px;object-fit:contain}.hero strong{font-size:12.5px}.hero .elem{font-size:9px;padding:1px 3px}.skill-name{font-size:10.5px;line-height:1.25;margin:1px 0 2px}.status{font-size:9px;line-height:1.1;letter-spacing:.03em}.hero .key{display:none}.hearts .icon{width:13px;height:13px}.glass{padding:8px}.dialog{padding:15px}.roster-grid{grid-template-columns:1fr}.shell:has(.mobile-hud){padding-top:1px}}
+@media(max-width:789px){body{overflow-x:hidden}.shell{width:min(100%,495px);padding:0 max(7px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(7px,env(safe-area-inset-left))}.mast{min-height:45px;margin:0 0 4px;padding-top:env(safe-area-inset-top)}.brand{gap:7px}.brand canvas{width:31px;height:31px}.brand h1{font-size:18px}.brand .eng{font-size:8px;letter-spacing:.16em;margin:0}.tools{gap:5px}.tool{height:32px;width:34px;padding:0}.tool span{display:none}.layout{display:flex;flex-direction:column;gap:5px;align-items:stretch}.rail.left,.rail .stats,.right .group-title{display:none}.right{display:block}.mobile-hud{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;min-height:26px}.mobile-hud .st{font:700 11px var(--mono);color:var(--mint)}.mobile-hud .pts{font:700 12px var(--mono);color:var(--gold);margin-left:auto;margin-right:8px}.machine{width:min(100%,calc((100svh - 207px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .826 + 10px));min-width:min(100%,238px);align-self:center;padding:3px;border-width:1px;border-radius:5px}.hud{padding:4px 6px 5px}.boss-title{font-size:13px}.hud-top{gap:5px}.pause{height:22px;width:24px}.hp-track{margin-top:3px;height:4px}.command{height:32px;font-size:14px}.party{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding-top:7px}.hero{grid-template-columns:32px minmax(0,1fr);gap:3px;padding:9px 3px 6px 1px;min-height:54px}.hero canvas{width:32px;height:38px;object-fit:contain}.hero strong{font-size:12.5px}.hero .elem{font-size:9px;padding:1px 3px}.skill-name{font-size:10.5px;line-height:1.25;margin:1px 0 2px}.status{font-size:9px;line-height:1.1;letter-spacing:.03em;min-height:11px}.ready-badge{top:-8px;font-size:9px;padding:2px 4px;letter-spacing:.02em}.start-prompt{font-size:clamp(14px,4.2vw,18px);padding:6px 12px;letter-spacing:.1em}.cutin-art{width:74%;height:86%;right:-2%}.cutin-footer{bottom:5%;gap:7px}.cutin-ring{width:48px;height:48px}.cutin-skill{font-size:clamp(16px,5.2vw,22px)}.hero .key{display:none}.hearts .icon{width:13px;height:13px}.glass{padding:8px}.dialog{padding:15px}.roster-grid{grid-template-columns:1fr}.shell:has(.mobile-hud){padding-top:1px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
 .command[hidden],.flipstrip[hidden]{display:none}.flipstrip{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#191422}.keybutton{display:flex;align-items:center;justify-content:center;gap:6px;height:43px;border:0;border-top:2px solid #577976;background:#2b393c;color:#bfeada;font-size:13px;font-weight:700;touch-action:none;user-select:none}.keybutton:last-child{background:#3f2c3c;color:#f7c1d3;border-color:#836279}.keybutton.active{filter:brightness(1.45)}.keybutton kbd{height:21px;min-width:21px}.playing{touch-action:none}
 @media(max-width:789px){.machine{width:min(100%,calc((100svh - 235px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .826 + 10px))}.keybutton{height:32px}.keybutton kbd{display:none}}
-.hero.skill-ready{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent),0 0 7px color-mix(in srgb,var(--accent) 36%,transparent)}
+@keyframes readyGlow{0%,100%{box-shadow:inset 0 0 0 1px var(--accent),inset 0 0 12px color-mix(in srgb,var(--accent) 30%,transparent),0 0 8px color-mix(in srgb,var(--accent) 68%,transparent),0 0 18px color-mix(in srgb,var(--accent) 40%,transparent)}50%{box-shadow:inset 0 0 0 1.5px #fff,inset 0 0 18px color-mix(in srgb,var(--accent) 48%,transparent),0 0 14px var(--accent),0 0 28px color-mix(in srgb,var(--accent) 65%,transparent)}}
+@keyframes readyBadgePulse{0%,100%{filter:brightness(1);box-shadow:0 0 8px var(--accent),0 0 16px color-mix(in srgb,var(--accent) 65%,transparent)}50%{filter:brightness(1.14);box-shadow:0 0 12px #fff,0 0 22px var(--accent)}}
+.hero.skill-ready{border-color:color-mix(in srgb,var(--accent) 82%,#fff);background:linear-gradient(110deg,color-mix(in srgb,var(--accent) 26%,var(--card-bg)),#2a2238 82%);box-shadow:inset 0 0 0 1px var(--accent),0 0 12px var(--accent),0 0 22px color-mix(in srgb,var(--accent) 55%,transparent);animation:readyGlow 1.5s ease-in-out infinite;z-index:1}
+.hero.skill-ready .ready-badge{opacity:1;visibility:visible;transform:translateX(-50%) scale(1);animation:readyBadgePulse 1.5s ease-in-out infinite}
 .hero.skill-ready .status{color:var(--accent)}.hero[aria-disabled="true"] .status{color:#b1a8ba}
 .hero.is-casting canvas{filter:brightness(1.6) drop-shadow(0 0 4px var(--accent))}
 .hero.buff-active .status{color:var(--accent)}
-@media(prefers-reduced-motion:reduce){.hero.is-casting canvas{filter:brightness(1.25) drop-shadow(0 0 2px var(--accent))}}
+.start-prompt{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2;width:max-content;max-width:92%;padding:8px 16px;border-radius:6px;background:#171124c4;border:1px solid color-mix(in srgb,var(--gold) 58%,transparent);box-shadow:0 0 18px #120c1ec4,0 0 12px color-mix(in srgb,var(--gold) 30%,transparent);color:#fff4cc;font-size:clamp(15px,2.4vw,20px);font-weight:900;letter-spacing:.14em;text-align:center;text-shadow:0 2px 0 #241733,0 0 10px #ffda8799;pointer-events:none;user-select:none;animation:startBlink 1.15s ease-in-out infinite}
+.start-prompt[hidden]{display:none}
+@keyframes startBlink{0%,100%{opacity:1;transform:translate(-50%,-50%) scale(1)}50%{opacity:.22;transform:translate(-50%,-50%) scale(.97)}}
+.cutin{position:absolute;inset:0;z-index:3;overflow:hidden;pointer-events:none;background:linear-gradient(90deg,rgba(12,8,22,.14) 0%,rgba(12,8,22,.26) 35%,color-mix(in srgb,var(--ci-deep) 62%,transparent) 72%,color-mix(in srgb,var(--ci-accent) 24%,var(--ci-deep)) 100%);--ci-accent:#ffaf80;--ci-deep:#3b1018;--ci-dur:1.2s}
+.cutin[hidden]{display:none}
+.cutin-art{position:absolute;right:-2%;bottom:0;width:72%;height:88%;object-fit:contain;object-position:right bottom;image-rendering:auto;will-change:transform,opacity,filter;filter:drop-shadow(0 0 10px color-mix(in srgb,var(--ci-accent) 75%,transparent)) drop-shadow(-4px 6px 14px rgba(8,4,18,.82))}
+.cutin-art.is-fallback{right:4%;bottom:14%;width:56%;height:56%;object-fit:contain;object-position:center bottom;image-rendering:pixelated;filter:drop-shadow(0 0 18px var(--ci-accent)) drop-shadow(0 8px 16px #07030e)}
+.cutin-vignette{position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(10,6,20,.56) 86%,rgba(10,6,20,.82) 100%)}
+.cutin-slash{position:absolute;left:-25%;right:-25%;bottom:10%;height:26%;transform:skewY(-11deg);background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--ci-accent) 40%,transparent) 20%,color-mix(in srgb,var(--ci-deep) 88%,#000) 58%,color-mix(in srgb,var(--ci-accent) 62%,transparent) 100%);border-top:2px solid color-mix(in srgb,var(--ci-accent) 85%,#fff);border-bottom:2px solid color-mix(in srgb,var(--ci-accent) 65%,transparent);opacity:0;mix-blend-mode:screen}
+.cutin-halftone{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.78) 1.5px,transparent 2px);background-size:7px 7px;-webkit-mask-image:linear-gradient(95deg,transparent 0%,transparent 36%,rgba(0,0,0,.65) 75%,#000 100%);mask-image:linear-gradient(95deg,transparent 0%,transparent 36%,rgba(0,0,0,.65) 75%,#000 100%);opacity:.34;mix-blend-mode:overlay}
+.cutin-flash{position:absolute;inset:0;background:radial-gradient(circle,#fff 0%,var(--ci-accent) 55%,transparent 100%);opacity:0;mix-blend-mode:screen}
+.cutin-footer{position:absolute;left:4%;right:4%;bottom:5.5%;z-index:2;display:flex;align-items:center;justify-content:flex-start;gap:9px}
+.cutin-ring{width:clamp(54px,9vw,68px);height:clamp(54px,9vw,68px);border-radius:50%;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#120b1ed9;flex-shrink:0;box-shadow:0 0 14px color-mix(in srgb,var(--ci-accent) 65%,transparent)}
+.cutin-ring::before{content:"";position:absolute;inset:-2px;border-radius:50%;border:3.5px dashed var(--gold);box-shadow:0 0 10px var(--gold)}
+.cutin-ring-elem{font:900 clamp(10px,1.7vw,12px)/1.05 var(--mono);color:var(--gold);letter-spacing:.06em}
+.cutin-ring-sub{font:800 clamp(9px,1.5vw,11px)/1.05 var(--mono);color:#fff2b8;letter-spacing:.08em}
+.cutin-text{text-align:left;min-width:0}
+.cutin-skill{font:900 clamp(20px,3.6vw,29px)/1.12 var(--sans);letter-spacing:.08em;color:#ffe787;text-shadow:0 2px 0 #261229,2px 0 0 #261229,-1px -1px 0 #261229,0 0 14px color-mix(in srgb,var(--ci-accent) 85%,transparent);white-space:nowrap}
+.cutin-meta{margin-top:3px;font:800 clamp(10px,1.6vw,12px)/1.2 var(--mono);letter-spacing:.12em;color:#f7ecff;text-shadow:0 1px 3px #090510;white-space:nowrap}
+@keyframes cutinWrap{0%{opacity:0}7%{opacity:1}86%{opacity:1}100%{opacity:0}}
+@keyframes cutinArtMove{0%{opacity:0;transform:translateY(42%) scale(.96);filter:brightness(1.55) drop-shadow(0 0 16px var(--ci-accent))}16%{opacity:1;transform:translateY(0%) scale(1);filter:brightness(1.06) drop-shadow(0 0 12px color-mix(in srgb,var(--ci-accent) 75%,transparent)) drop-shadow(-4px 6px 14px rgba(8,4,18,.82))}78%{opacity:1;transform:translateY(-3.5%) scale(1.01);filter:brightness(1.03) drop-shadow(0 0 10px color-mix(in srgb,var(--ci-accent) 75%,transparent)) drop-shadow(-4px 6px 14px rgba(8,4,18,.82))}100%{opacity:0;transform:translateY(-12%) scale(1.02);filter:brightness(1.3) drop-shadow(0 0 16px var(--ci-accent))}}
+@keyframes cutinFlash{0%{opacity:.4}14%{opacity:0}100%{opacity:0}}
+@keyframes cutinSlashMove{0%{opacity:0;transform:translateX(-45%) skewY(-11deg)}14%{opacity:.78;transform:translateX(0%) skewY(-11deg)}84%{opacity:.52;transform:translateX(4%) skewY(-11deg)}100%{opacity:0;transform:translateX(35%) skewY(-11deg)}}
+@keyframes cutinDotsMove{0%{opacity:0;background-position:0 0}15%{opacity:.48}85%{opacity:.36}100%{opacity:0;background-position:28px -28px}}
+@keyframes cutinFooterIn{0%{opacity:0;transform:translate(-14%,26%) scale(.94)}18%{opacity:1;transform:translate(0,0) scale(1)}82%{opacity:1;transform:translate(0,-2%) scale(1)}100%{opacity:0;transform:translate(0,-10%) scale(.98)}}
+@keyframes cutinSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.cutin.active{animation:cutinWrap var(--ci-dur) both}
+.cutin.active .cutin-art{animation:cutinArtMove var(--ci-dur) cubic-bezier(.16,1,.3,1) both}
+.cutin.active .cutin-flash{animation:cutinFlash var(--ci-dur) ease-out both}
+.cutin.active .cutin-slash{animation:cutinSlashMove var(--ci-dur) cubic-bezier(.2,.9,.3,1) both}
+.cutin.active .cutin-halftone{animation:cutinDotsMove var(--ci-dur) linear both}
+.cutin.active .cutin-footer{animation:cutinFooterIn var(--ci-dur) cubic-bezier(.18,1,.32,1) both}
+.cutin.active .cutin-ring::before{animation:cutinSpin 6s linear infinite}
+.cutin.paused,.cutin.paused *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.hero.is-casting canvas{filter:brightness(1.25) drop-shadow(0 0 2px var(--accent))}.hero.skill-ready,.hero.skill-ready .ready-badge,.start-prompt{animation:none}.cutin.active,.cutin.active *{animation:none!important}.cutin.active{animation:cutinWrap var(--ci-dur) both!important}}
 </style>
 </head>
 <body>
@@ -64,11 +102,11 @@
 <section><div class="group-title"><i data-icon="keys"></i><h2>操作指南</h2></div><div class="box guide"><div class="row fine"><span>左彈板</span><span class="keys-group"><kbd>F</kbd><kbd>←</kbd></span></div><div class="row fine"><span>右彈板</span><span class="keys-group"><kbd>J</kbd><kbd>→</kbd></span></div><div class="row fine top"><span>角色技能</span><span class="keys-stack"><span class="keys-group"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></span><span class="keys-group"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd></span></span></div><div class="sep"></div><p>點擊關卡可自由挑選挑戰，點擊「換人」可隨時從 7 位屬性英雄中編組 3 人出戰。</p></div></section></aside>
 <div class="mobile-hud"><button type="button" class="mobile-stage-btn" id="mobileStageBtn" aria-label="切換關卡"><span class="st" id="mStage"></span><b id="mName"></b></button><span class="pts" id="mScore"></span><span class="hearts" id="mHearts"></span></div>
 <section class="machine" aria-label="彈珠戰場"><div class="hud"><div class="hud-top"><span class="boss-tag">BOSS</span><h2 class="boss-title" id="bossName"></h2><span class="hp-num" id="hpText"></span><button id="pause" class="square pause" aria-label="暫停遊戲"><i data-icon="pause"></i></button></div><div class="hp-track" role="progressbar" aria-label="Boss 生命值" id="hpTrack" aria-valuemin="0"><div class="hp-fill" id="hpFill"></div></div></div>
-<div class="arena" id="arena"><canvas id="field" width="256" height="310" aria-label="彈珠戰場，點擊左半邊或右半邊揮動彈板"></canvas><div class="feedback" id="feedback" role="status"></div><div class="glass" id="glass" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><div class="eng" id="dialogTag"></div><h2 id="dialogTitle"></h2><p id="dialogText"></p><button id="dialogMain" class="main"></button><button id="dialogSub" class="sub" hidden>重新挑戰本關</button></div></div></div><button id="launch" class="command"></button></section>
+<div class="arena" id="arena"><canvas id="field" width="256" height="310" aria-label="彈珠戰場，點擊左半邊或右半邊揮動彈板"></canvas><div class="feedback" id="feedback" role="status"></div><div class="start-prompt" id="startPrompt" aria-live="polite">點擊畫面開始遊戲</div><div class="cutin" id="cutin" hidden aria-hidden="true"><img class="cutin-art" id="cutinImg" alt="" decoding="sync"><div class="cutin-vignette"></div><div class="cutin-slash"></div><div class="cutin-halftone"></div><div class="cutin-flash"></div><div class="cutin-footer"><div class="cutin-ring"><span class="cutin-ring-elem" id="cutinElem"></span><span class="cutin-ring-sub">SKILL</span></div><div class="cutin-text"><div class="cutin-skill" id="cutinSkill"></div><div class="cutin-meta" id="cutinMeta"></div></div></div></div><div class="glass" id="glass" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><div class="eng" id="dialogTag"></div><h2 id="dialogTitle"></h2><p id="dialogText"></p><button id="dialogMain" class="main"></button><button id="dialogSub" class="sub" hidden>重新挑戰本關</button></div></div></div><button id="launch" class="command"></button></section>
 <aside class="rail right"><section><div class="group-title"><i data-icon="party"></i><h2>出戰小隊</h2><button type="button" class="mini-btn" id="openRoster">換人</button></div><div class="party" id="party"></div></section>
 <section class="stats"><div class="group-title"><i data-icon="star"></i><h2>戰鬥紀錄</h2></div><div class="box"><div class="score-label">目前得分</div><div class="score" id="score">000000</div><div class="record-line"><span>隊伍生命</span><span class="hearts" id="hearts"></span></div><div class="record-line"><span>最高紀錄</span><b id="best">000000</b></div></div></section></aside></main></div>
 
-<div class="shade" id="helpPanel" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle"><div class="eng">FIELD GUIDE</div><h2 id="helpTitle">彈珠團玩法</h2><p>編組 3 位屬性冒險者，將他們彈向各關 Boss！共 10 個不同主題的關卡與守衛等你挑戰。</p><h3>揮動彈板</h3><p>點擊戰場左右半邊，或按 <kbd>F</kbd>／<kbd>←</kbd>（左）與 <kbd>J</kbd>／<kbd>→</kbd>（右）。兩側可同時操作，等角色靠近彈板末端出手可打出不同角度。</p><h3>施放技能與自由換人</h3><p>點擊右側頭像，或按 <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> 或 <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> 施放對應站位角色的技能。共有火、冰、風、雷、土、光、暗 7 位角色，點擊「隊伍編成 / 換人」可隨時自由切換出戰陣容。</p><h3>七大屬性技能一覽</h3><p>・<b>火・艾茵</b>：斬擊 Boss 並強化撞擊 3 秒。<br>・<b>冰・露米</b>：全員環繞三枚冰刃 6 秒連斬。<br>・<b>風・芙菈</b>：全員漂浮貫穿 5 秒，底部風幕彈回。<br>・<b>雷・雷歐</b>：全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷。<br>・<b>土・泰拉</b>：震碎 Boss 彈幕，7 秒內於中央升起磐岩地盾擋住落穴。<br>・<b>光・瑟拉</b>：無視護盾聖光柱，復活所有落隊隊友並 6 秒全隊增傷。<br>・<b>暗・夜彌</b>：展開暗影引力牽引全員攻向 Boss，追加暗蝕斬擊並緩速彈幕。</p><h3>隊伍生命</h3><p>全隊落下才消耗一顆心。每關有三顆心，過關保留得分；手動跳關則從 0 分重新挑戰該關。</p><button id="closeHelp" class="main">回到戰場</button></div></div>
+<div class="shade" id="helpPanel" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle"><div class="eng">FIELD GUIDE</div><h2 id="helpTitle">彈珠團玩法</h2><p>編組 3 位屬性冒險者，將他們彈向各關 Boss！共 10 個不同主題的關卡與守衛等你挑戰。</p><h3>揮動彈板</h3><p>點擊戰場左右半邊，或按 <kbd>F</kbd>／<kbd>←</kbd>（左）與 <kbd>J</kbd>／<kbd>→</kbd>（右）。兩側可同時操作，等角色靠近彈板末端出手可打出不同角度。</p><h3>施放技能與自由換人</h3><p>點擊右側頭像，或按 <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> 或 <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> 施放對應站位角色的技能。共有火、冰、風、雷、土、光、暗 7 位角色，點擊「隊伍編成 / 換人」可隨時自由切換出戰陣容。</p><h3>七大屬性技能一覽</h3><p>・<b>火・艾茵</b>：斬擊 Boss 並強化撞擊 3 秒。<br>・<b>冰・露米</b>：全員環繞三枚冰刃 6 秒連斬。<br>・<b>風・伊吹</b>：全員漂浮貫穿 5 秒，底部風幕彈回。<br>・<b>雷・雷歐</b>：全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷。<br>・<b>土・泰拉</b>：震碎 Boss 彈幕，7 秒內於中央升起磐岩地盾擋住落穴。<br>・<b>光・瑟西</b>：無視護盾聖光柱，復活所有落隊隊友並 6 秒全隊增傷。<br>・<b>暗・夜彌</b>：展開暗影引力牽引全員攻向 Boss，追加暗蝕斬擊並緩速彈幕。</p><h3>隊伍生命</h3><p>全隊落下才消耗一顆心。每關有三顆心，過關保留得分；手動跳關則從 0 分重新挑戰該關。</p><button id="closeHelp" class="main">回到戰場</button></div></div>
 
 <div class="shade" id="rosterPanel" hidden><div class="dialog wide" role="dialog" aria-modal="true" aria-labelledby="rosterTitle"><div class="eng">PARTY FORMATION</div><h2 id="rosterTitle">小隊編成（選擇 3 位出戰）</h2><p class="fine">先點選上方想替換的站位，再點選下方角色即可換人（若角色已在隊中會自動互換站位）。</p><div class="slots-bar" id="slotsBar"></div><div class="roster-grid" id="rosterGrid"></div><div class="modal-actions"><button type="button" id="randomParty" class="sub">隨機組隊</button><button type="button" id="closeRoster" class="main">完成編成</button></div></div></div>
 
@@ -96,14 +134,15 @@ const levels=[
 ];
 
 const heroes=[
- {id:0,name:'艾茵',elem:'火',skill:'星火焰刃',cd:8,color:'#ffaf80',bg:'#46303d',border:'#70515a',hint:'斬擊 Boss，並強化全員撞擊傷害 3 秒'},
- {id:1,name:'露米',elem:'冰',skill:'冰刃輪舞',cd:12,color:'#a2d7ff',bg:'#303953',border:'#515c80',hint:'全員環繞三枚冰刃 6 秒，掠過 Boss 可連斬'},
- {id:2,name:'芙菈',elem:'風',skill:'流風穿行',cd:16,color:'#92efbd',bg:'#29483e',border:'#4c6b60',hint:'全員無重力貫穿 Boss 5 秒，觸底由風幕彈回'},
- {id:3,name:'雷歐',elem:'雷',skill:'迅雷連鎖',cd:10,color:'#ffe066',bg:'#443a20',border:'#7a6734',hint:'全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷'},
- {id:4,name:'泰拉',elem:'土',skill:'磐岩巨盾',cd:14,color:'#e0a972',bg:'#423124',border:'#785942',hint:'震碎敵方彈幕並重擊 Boss，7 秒於中央升起地盾防漏球'},
- {id:5,name:'瑟拉',elem:'光',skill:'聖星輝光',cd:15,color:'#fff0a0',bg:'#453f29',border:'#82764f',hint:'無視護盾聖光柱，復活所有落隊隊友並 6 秒全隊增傷'},
- {id:6,name:'夜彌',elem:'暗',skill:'幽影噬星',cd:13,color:'#c99eff',bg:'#36234a',border:'#68488c',hint:'5.5 秒暗影引力牽引全員攻向 Boss，追加暗蝕傷害並緩速彈幕'}
+ {id:0,name:'艾茵',elem:'火',enElem:'FIRE',deep:'#4a1216',skill:'星火焰刃',cd:8,color:'#ffaf80',bg:'#46303d',border:'#70515a',cutin:'assets/cutin/hero_0_ain.png',hint:'斬擊 Boss，並強化全員撞擊傷害 3 秒'},
+ {id:1,name:'露米',elem:'冰',enElem:'ICE',deep:'#0f2447',skill:'冰刃輪舞',cd:12,color:'#a2d7ff',bg:'#303953',border:'#515c80',cutin:'assets/cutin/hero_1_lumi.png',hint:'全員環繞三枚冰刃 6 秒，掠過 Boss 可連斬'},
+ {id:2,name:'伊吹',elem:'風',enElem:'WIND',deep:'#0c3326',skill:'流風穿行',cd:16,color:'#92efbd',bg:'#29483e',border:'#4c6b60',cutin:'assets/cutin/hero_2_ibuki.png',hint:'全員無重力貫穿 Boss 5 秒，觸底由風幕彈回'},
+ {id:3,name:'雷歐',elem:'雷',enElem:'VOLT',deep:'#382a08',skill:'迅雷連鎖',cd:10,color:'#ffe066',bg:'#443a20',border:'#7a6734',cutin:'assets/cutin/hero_3_leo.png',hint:'全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷'},
+ {id:4,name:'泰拉',elem:'土',enElem:'EARTH',deep:'#38210f',skill:'磐岩巨盾',cd:14,color:'#e0a972',bg:'#423124',border:'#785942',cutin:'assets/cutin/hero_4_terra.png',hint:'震碎敵方彈幕並重擊 Boss，7 秒於中央升起地盾防漏球'},
+ {id:5,name:'瑟西',elem:'光',enElem:'LIGHT',deep:'#3a2d0a',skill:'聖星輝光',cd:15,color:'#fff0a0',bg:'#453f29',border:'#82764f',cutin:'assets/cutin/hero_5_circe.png',hint:'無視護盾聖光柱，復活所有落隊隊友並 6 秒全隊增傷'},
+ {id:6,name:'夜彌',elem:'暗',enElem:'DARK',deep:'#220c3b',skill:'幽影噬星',cd:13,color:'#c99eff',bg:'#36234a',border:'#68488c',cutin:'assets/cutin/hero_6_yami.png',hint:'5.5 秒暗影引力牽引全員攻向 Boss，追加暗蝕傷害並緩速彈幕'}
 ];
+const cutInImgs=heroes.map(h=>{const img=new Image();img.src=h.cutin;return img});
 
 const field=$('field'), ctx=field.getContext('2d');
 const flipstrip=document.createElement('div');flipstrip.className='flipstrip';flipstrip.hidden=true;
@@ -127,10 +166,10 @@ function heroArt(id){
  const palettes=[
   ['#d66a4d','#884451','#ffa979','#9b4749','#c35753','#ffd695'], // 0 Fire 艾茵
   ['#85b9e5','#59678e','#c3e8f4','#494b88','#777fc2','#c3dbfc'], // 1 Ice 露米
-  ['#73b499','#496e68','#b0dc9c','#406b55','#649476','#f3d493'], // 2 Wind 芙菈
+  ['#73b499','#496e68','#b0dc9c','#406b55','#649476','#f3d493'], // 2 Wind 伊吹
   ['#f2c544','#9b6b29','#fff5a3','#353359','#4e4b82','#ffe66d'], // 3 Thunder 雷歐
   ['#b8794b','#6b412e','#eab986','#6b543f','#947652','#e8c782'], // 4 Earth 泰拉
-  ['#f3e1a4','#b59259','#ffffff','#dfe3f5','#b9c4e6','#ffe073'], // 5 Light 瑟拉
+  ['#f3e1a4','#b59259','#ffffff','#dfe3f5','#b9c4e6','#ffe073'], // 5 Light 瑟西
   ['#7b55a8','#3d265e','#c9a4ff','#2e2042','#4f316b','#ec82ff']  // 6 Dark 夜彌
  ];
  const [hair,dark,light,coat,cloth,trim]=palettes[id];
@@ -171,7 +210,7 @@ function heroArt(id){
   // Rune earth hammer
   line(g,26,32,29,19,'#75523b',2);P(edge,[[24,13],[34,13],[34,20],[24,20]]);P('#9c8e7c',[[25,14],[33,14],[33,19],[25,19]]);B(27,15,4,3,'#e8c782');B(28,16,2,1,'#96f0c4');
  }else if(id===5){
-  // Light 瑟拉: long radiant hair, golden halo, celestial white/gold robe, star scepter
+  // Light 瑟西: long radiant hair, golden halo, celestial white/gold robe, star scepter
   P(dark,[[8,13],[6,22],[9,25],[12,20],[23,20],[26,25],[29,22],[26,13]]);
   P(hair,[[8,11],[10,7],[15,5],[21,5],[26,8],[26,16],[23,22],[22,14],[19,12],[16,14],[13,12],[11,22],[8,16]]);
   B(12,7,9,2,light);
@@ -606,9 +645,34 @@ function spriteMask(sprite,color){
 const hitMasks=bosses.map(sprite=>spriteMask(sprite,'#ffe9c8'));
 const castMasks=portraits.map((sprite,i)=>spriteMask(sprite,mix(heroes[i].color,'#ffffff',.7)));
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
-const hitDuration=.24,castDuration=.48;
+const hitDuration=.24,castDuration=.48,cutInDuration=1.2;
 const castGlow=[0,0,0];
-let hitStop=0,recoilX=0,recoilY=0,finishDelay=0;
+let hitStop=0,recoilX=0,recoilY=0,finishDelay=0,cutIn=null;
+function clearCutIn(){
+ cutIn=null;
+ const el=$('cutin');
+ el.hidden=true;
+ el.classList.remove('active','paused');
+}
+function startCutIn(slot,heroId){
+ const h=heroes[heroId],el=$('cutin'),img=$('cutinImg');
+ cutIn={slot,heroId,timer:cutInDuration};
+ el.style.setProperty('--ci-accent',h.color);
+ el.style.setProperty('--ci-deep',h.deep);
+ img.classList.remove('is-fallback');
+ img.onerror=()=>{img.onerror=null;img.classList.add('is-fallback');img.src=portraits[heroId].toDataURL()};
+ img.src=h.cutin;
+ $('cutinElem').textContent=h.enElem;
+ $('cutinSkill').textContent=h.skill;
+ $('cutinMeta').textContent=h.elem+'屬性・'+h.name+'  BURST';
+ el.hidden=false;
+ el.classList.remove('active','paused');
+ void el.offsetWidth;
+ el.classList.add('active');
+ clearInputs();
+ beep(520,.09,'sawtooth',.045,880);
+ setTimeout(()=>{if(soundOn&&cutIn)beep(780,.14,'triangle',.055,1180)},70);
+}
 
 // Persistent data: Best score, Cleared stages, Active 3-Hero Party
 function readBest(){try{return Math.max(0,Number(localStorage.getItem('starfall.pinball.best'))||0)}catch{return 0}}
@@ -659,9 +723,9 @@ function renderPartyCards(){
   b.setAttribute('aria-label',h.name+'（'+h.elem+'），'+h.skill+'，'+b.title);
   b.append(cloneCanvas(portraits[heroId]));
   const label=document.createElement('div');
-  label.innerHTML='<div class="name-row"><strong>'+h.name+'</strong><span class="elem">'+h.elem+'</span></div><span class="skill-name">'+h.skill+'</span><span class="status">待命</span>';
+  label.innerHTML='<div class="name-row"><strong>'+h.name+'</strong><span class="elem">'+h.elem+'</span></div><span class="skill-name">'+h.skill+'</span><span class="status"></span>';
   b.append(label);
-  b.insertAdjacentHTML('beforeend','<kbd class="key">'+keyLabels[slot]+'</kbd><span class="progress"></span>');
+  b.insertAdjacentHTML('beforeend','<kbd class="key">'+keyLabels[slot]+'</kbd><span class="ready-badge">【READY】</span><span class="progress-bar"><span class="progress"></span></span>');
   b.addEventListener('click',()=>cast(slot));
   party.append(b);
  });
@@ -764,7 +828,7 @@ function refreshMap(){
 }
 
 function setLevel(i,startScore){level=i;entryScore=startScore;score=startScore;lives=3;hp=levels[i].hp;time=bossTime=0;bossPhase=0;bossX=128;bossY=80;attack=6.2;cd=[0,0,0];resetServe();placeCoins();refreshMap();sync()}
-function resetServe(){mode='ready';balls=partyIds.map((_,slot)=>spawn(slot,false));sparks=[];shots=[];rings=[];bolts=[];points=[];warning=null;shield=false;flame=iceTime=windTime=thunderTime=earthTime=lightTime=darkTime=flinch=slash=beam=quake=combo=comboTime=0;hitStop=finishDelay=0;castGlow.fill(0);feedbackTime=0;$('feedback').classList.remove('on');attack=6.0;bumperFlash.fill(0);$('glass').hidden=true;clearInputs();hudStamp=''}
+function resetServe(){mode='ready';clearCutIn();balls=partyIds.map((_,slot)=>spawn(slot,false));sparks=[];shots=[];rings=[];bolts=[];points=[];warning=null;shield=false;flame=iceTime=windTime=thunderTime=earthTime=lightTime=darkTime=flinch=slash=beam=quake=combo=comboTime=0;hitStop=finishDelay=0;castGlow.fill(0);feedbackTime=0;$('feedback').classList.remove('on');attack=6.0;bumperFlash.fill(0);$('glass').hidden=true;clearInputs();hudStamp=''}
 function launch(){if(mode!=='ready')return;wakeAudio();mode='play';balls=partyIds.map((_,slot)=>spawn(slot,true));beep(300,.18,'triangle',.07,800);sync()}
 function heartsHTML(){return [0,1,2].map(i=>'<span class="'+(i>=lives?'spent':'')+'">'+icon('heart')+'</span>').join('')}
 
@@ -781,27 +845,28 @@ function heroBuffStatus(heroId){
 
 function sync(){
  const nums=cd.map(x=>Math.ceil(x)),buffTimers=[Math.ceil(flame),Math.ceil(iceTime),Math.ceil(windTime),Math.ceil(thunderTime),Math.ceil(earthTime),Math.ceil(lightTime),Math.ceil(darkTime)];
- const stamp=[mode,level,lives,hp,score,best,...partyIds,...nums,...buffTimers,shield,...castGlow.map(t=>t>0)].join('|');
+ const stamp=[mode,level,lives,hp,score,best,...partyIds,...nums,...buffTimers,shield,Boolean(cutIn),...castGlow.map(t=>t>0)].join('|');
  if(stamp!==hudStamp){hudStamp=stamp;const h=heartsHTML(),sc=String(score).padStart(6,'0');for(let id of ['hearts','mHearts']){$(id).innerHTML=h;$(id).setAttribute('aria-label','剩餘 '+lives+' 顆心')}
  $('score').textContent=$('mScore').textContent=sc;$('best').textContent=String(best).padStart(6,'0');$('hpText').textContent=hp+' / '+levels[level].hp;$('hpFill').style.width=(100*hp/levels[level].hp)+'%';$('hpTrack').setAttribute('aria-valuemax',levels[level].hp);$('hpTrack').setAttribute('aria-valuenow',hp);
  const live=mode!=='ready',b=$('launch');b.classList.toggle('live',live);b.innerHTML=live?(mode==='play'?'◂　左側揮板　 ·　右側揮板　▸':mode==='pause'?'戰鬥暫停中':'遠征戰報'):icon('play')+'發射小隊';b.disabled=live;
- b.hidden=mode==='play';flipstrip.hidden=mode!=='play';document.body.classList.toggle('playing',mode==='play');
+ b.hidden=mode==='play';flipstrip.hidden=mode!=='play';$('startPrompt').hidden=mode!=='ready';document.body.classList.toggle('playing',mode==='play');
+ if(cutIn)$('cutin').classList.toggle('paused',mode!=='play');
  $('pause').disabled=!['play','ready','pause'].includes(mode);$('pause').setAttribute('aria-label',mode==='pause'?'繼續遊戲':'暫停遊戲');
  Array.from(party.children).forEach((btn,slot)=>{
   const heroId=partyIds[slot],ready=mode==='play'&&cd[slot]<=0,buff=heroBuffStatus(heroId);
   btn.classList.toggle('skill-ready',ready);
   btn.classList.toggle('buff-active',Boolean(buff));
   btn.classList.toggle('is-casting',castGlow[slot]>0&&(mode==='play'||mode==='finishing'));
-  let status=nums[slot]>0?'CD '+nums[slot]+'s':ready?'可施放':'待命';
+  let status=nums[slot]>0?'CD '+nums[slot]+'s':'';
   if(buff)status=buff[0]+Math.ceil(buff[1])+'s';
   btn.querySelector('.status').textContent=status;
   btn.setAttribute('aria-disabled',String(!ready));
  });
  }
  Array.from(party.children).forEach((btn,slot)=>{
-  const h=heroes[partyIds[slot]];
+  const h=heroes[partyIds[slot]],bar=btn.querySelector('.progress');
   let val=Math.round(100*(1-cd[slot]/h.cd));
-  if(btn.lastChild.dataset.value!=val){btn.lastChild.style.width=val+'%';btn.lastChild.dataset.value=val}
+  if(bar&&bar.dataset.value!=val){bar.style.width=val+'%';bar.dataset.value=val}
  });
 }
 
@@ -847,13 +912,13 @@ $('closeRoster').onclick=()=>closeModal($('rosterPanel'),$('rosterBtn'));
 $('mobileStageBtn').onclick=()=>{refreshMap();openModal($('stagePanel'),$('closeStage'))};
 $('closeStage').onclick=()=>closeModal($('stagePanel'),$('mobileStageBtn'));
 
-function press(side,key){if(anyModalOpen())return;if(mode==='ready')launch();if(mode!=='play')return;const p=pad[side];if(!p.sources.size){p.pulse=.105;beep(115,.055,'triangle',.025,225)}p.sources.add(key)}
+function press(side,key){if(anyModalOpen()||cutIn)return;if(mode==='ready')launch();if(mode!=='play')return;const p=pad[side];if(!p.sources.size){p.pulse=.105;beep(115,.055,'triangle',.025,225)}p.sources.add(key)}
 function release(key){pad.forEach(p=>p.sources.delete(key));held.delete(key)}
 Array.from(flipstrip.children).forEach((btn,i)=>{
  btn.onpointerdown=e=>{if(e.button!==0)return;e.preventDefault();btn.setPointerCapture(e.pointerId);press(i,e.pointerId)};
  btn.onclick=e=>{if(e.detail===0&&mode==='play'){press(i,'accessible'+i);release('accessible'+i)}};
 });
-document.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('button,.glass,.shade')||anyModalOpen())return;const a=$('arena').getBoundingClientRect();const onField=e.target===field;const mobile=matchMedia('(max-width:789px)').matches;if(!onField&&!(mobile&&e.pointerType==='touch'))return;if(!['ready','play'].includes(mode))return;e.preventDefault();const side=e.clientX<(a.left+a.right)/2?0:1;held.set(e.pointerId,side);try{e.target.setPointerCapture(e.pointerId)}catch{}press(side,e.pointerId)},{passive:false});
+document.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('button,.glass,.shade')||anyModalOpen())return;const a=$('arena').getBoundingClientRect();const onField=e.target===field;if(mode==='ready'&&!onField&&!e.target.closest('.rail,.mast,.hud')){e.preventDefault();launch();return}const mobile=matchMedia('(max-width:789px)').matches;if(!onField&&!(mobile&&e.pointerType==='touch'))return;if(!['ready','play'].includes(mode))return;e.preventDefault();const side=e.clientX<(a.left+a.right)/2?0:1;held.set(e.pointerId,side);try{e.target.setPointerCapture(e.pointerId)}catch{}press(side,e.pointerId)},{passive:false});
 for(const evt of ['pointerup','pointercancel','lostpointercapture'])document.addEventListener(evt,e=>release(e.pointerId));
 
 window.addEventListener('keydown',e=>{
@@ -899,10 +964,14 @@ function hurt(dmg,x,y,ignoreShield=false,allowEcho=false){
 
 function cast(slot){
  if(mode==='ready'){note('先發射小隊，再施放技能');return}
- if(mode!=='play'||anyModalOpen())return;
+ if(mode!=='play'||anyModalOpen()||cutIn)return;
  const heroId=partyIds[slot],h=heroes[heroId];
  if(cd[slot]>0){note(h.skill+' · '+Math.ceil(cd[slot])+' 秒',.65);return}
- wakeAudio();cd[slot]=h.cd;hitStop=.10;castGlow[slot]=castDuration;note(h.name+'・'+h.skill);
+ wakeAudio();cd[slot]=h.cd;castGlow[slot]=castDuration+cutInDuration;startCutIn(slot,heroId);sync();
+}
+function executeSkillEffect(slot,heroId){
+ const h=heroes[heroId];
+ hitStop=.08;castGlow[slot]=castDuration;note(h.name+'・'+h.skill);
  const freqs=[[420,970],[870,340],[530,1130],[980,460],[190,85],[640,1320],[310,155]][heroId];
  beep(freqs[0],.24,'triangle',.075,freqs[1]);
  if(heroId===0){
@@ -912,7 +981,7 @@ function cast(slot){
   // Ice 露米: Orbiting Ice Blades
   iceTime=6;for(const b of balls){if(b.alive){b.bladeLock=0;ripple(b.x,b.y,'#a8eaff',19)}}
  }else if(heroId===2){
-  // Wind 芙菈: Weightless Pierce & Wind Curtain
+  // Wind 伊吹: Weightless Pierce & Wind Curtain
   windTime=5;for(const b of balls){if(b.alive){sustainFlight(b);ripple(b.x,b.y,'#a6f1c5',17)}}
  }else if(heroId===3){
   // Thunder 雷歐: Chain Lightning from all alive balls + bumper zap buff
@@ -932,7 +1001,7 @@ function cast(slot){
   ripple(bossX,bossY,'#e0a972',38);ripple(128,288,'#e0a972',26);
   hurt(30,bossX,bossY);
  }else if(heroId===5){
-  // Light 瑟拉: Astral Radiance (shield-piercing beam + revive fallen allies + 6s radiant boost)
+  // Light 瑟西: Astral Radiance (shield-piercing beam + revive fallen allies + 6s radiant boost)
   lightTime=6;beam=.56;
   ripple(bossX,bossY,'#fff2a6',34);
   let revived=0;
@@ -1141,6 +1210,15 @@ function updateBall(b,dt){
 
 function tick(dt){
  if(!['ready','play','finishing'].includes(mode)||anyModalOpen())return;
+ if(cutIn){
+  cutIn.timer-=dt;
+  if(cutIn.timer<=0){
+   const {slot,heroId}=cutIn;
+   clearCutIn();
+   executeSkillEffect(slot,heroId);
+  }
+  return;
+ }
  for(let i=0;i<castGlow.length;i++)castGlow[i]=Math.max(0,castGlow[i]-dt);
  if(hitStop>0){hitStop=Math.max(0,hitStop-dt);return}
  flinch=Math.max(0,flinch-dt);
