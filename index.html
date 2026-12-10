@@ -106,7 +106,7 @@
 <aside class="rail right"><section><div class="group-title"><i data-icon="party"></i><h2>出戰小隊</h2><button type="button" class="mini-btn" id="openRoster">換人</button></div><div class="party" id="party"></div></section>
 <section class="stats"><div class="group-title"><i data-icon="star"></i><h2>戰鬥紀錄</h2></div><div class="box"><div class="score-label">目前得分</div><div class="score" id="score">000000</div><div class="record-line"><span>隊伍生命</span><span class="hearts" id="hearts"></span></div><div class="record-line"><span>最高紀錄</span><b id="best">000000</b></div></div></section></aside></main></div>
 
-<div class="shade" id="helpPanel" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle"><div class="eng">FIELD GUIDE</div><h2 id="helpTitle">彈珠團玩法</h2><p>編組 3 位屬性冒險者，將他們彈向各關 Boss！共 10 個不同主題的關卡與守衛等你挑戰。</p><h3>揮動彈板</h3><p>點擊戰場左右半邊，或按 <kbd>F</kbd>／<kbd>←</kbd>（左）與 <kbd>J</kbd>／<kbd>→</kbd>（右）。兩側可同時操作，等角色靠近彈板末端出手可打出不同角度。</p><h3>施放技能與自由換人</h3><p>點擊右側頭像，或按 <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> 或 <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> 施放對應站位角色的技能。共有火、冰、風、雷、土、光、暗 7 位角色，點擊「隊伍編成 / 換人」可隨時自由切換出戰陣容。</p><h3>七大屬性技能一覽</h3><p>・<b>火・艾茵</b>：斬擊 Boss 並強化撞擊 3 秒。<br>・<b>冰・露米</b>：全員環繞三枚冰刃 6 秒連斬。<br>・<b>風・伊吹</b>：全員漂浮貫穿 5 秒，底部風幕彈回。<br>・<b>雷・雷歐</b>：全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷。<br>・<b>土・泰拉</b>：震碎 Boss 彈幕，7 秒內於中央升起磐岩地盾擋住落穴。<br>・<b>光・瑟西</b>：無視護盾聖光柱，復活所有落隊隊友並 6 秒全隊增傷。<br>・<b>暗・夜彌</b>：展開暗影引力牽引全員攻向 Boss，追加暗蝕斬擊並緩速彈幕。</p><h3>隊伍生命</h3><p>全隊落下才消耗一顆心。每關有三顆心，過關保留得分；手動跳關則從 0 分重新挑戰該關。</p><button id="closeHelp" class="main">回到戰場</button></div></div>
+<div class="shade" id="helpPanel" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle"><div class="eng">FIELD GUIDE</div><h2 id="helpTitle">彈珠團玩法</h2><p>編組 3 位屬性冒險者，將他們彈向各關 Boss！共 10 個不同主題的關卡與守衛等你挑戰。</p><h3>揮動彈板</h3><p>點擊戰場左右半邊，或按 <kbd>F</kbd>／<kbd>←</kbd>（左）與 <kbd>J</kbd>／<kbd>→</kbd>（右）。兩側可同時操作，等角色靠近彈板末端出手可打出不同角度。</p><h3>施放技能與自由換人</h3><p>點擊右側頭像，或按 <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> 或 <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> 施放對應站位角色的技能。共有火、冰、風、雷、土、光、暗 7 位角色，點擊「隊伍編成 / 換人」可隨時自由切換出戰陣容。</p><h3>七大屬性技能一覽</h3><p>・<b>火・艾茵</b>：斬擊 Boss 並強化撞擊 3 秒。<br>・<b>冰・露米</b>：全員環繞三枚冰刃 6 秒連斬。<br>・<b>風・伊吹</b>：全員漂浮貫穿 5 秒，雙彈板中央產生龍捲風將角色直接彈向 Boss。<br>・<b>雷・雷歐</b>：全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷。<br>・<b>土・泰拉</b>：全員環繞盾牌 7 秒，碰觸 Boss 攻擊可反彈傷敵，期間全員落穴可免除一次扣血。<br>・<b>光・瑟西</b>：無視護盾聖光柱，復活所有落隊隊友並 6 秒全隊增傷。<br>・<b>暗・夜彌</b>：於自身位置召喚逐漸膨脹的黑洞 5.5 秒，吸引全員繞邊旋轉攻擊 Boss。</p><h3>隊伍生命</h3><p>全隊落下才消耗一顆心。每關有三顆心，過關保留得分；手動跳關則從 0 分重新挑戰該關。</p><button id="closeHelp" class="main">回到戰場</button></div></div>
 
 <div class="shade" id="rosterPanel" hidden><div class="dialog wide" role="dialog" aria-modal="true" aria-labelledby="rosterTitle"><div class="eng">PARTY FORMATION</div><h2 id="rosterTitle">小隊編成（選擇 3 位出戰）</h2><p class="fine">先點選上方想替換的站位，再點選下方角色即可換人（若角色已在隊中會自動互換站位）。</p><div class="slots-bar" id="slotsBar"></div><div class="roster-grid" id="rosterGrid"></div><div class="modal-actions"><button type="button" id="randomParty" class="sub">隨機組隊</button><button type="button" id="closeRoster" class="main">完成編成</button></div></div></div>
 
@@ -124,10 +124,10 @@ const levels=[
  {name:'星眠森林',boss:'古木靈鹿',hp:450,rad:23,size:81,hue:['#24213d','#575884','#8584a0','#374c61','#283d4b','#1d343b','#74b296','#9ee4bf'],hint:'靈鹿會灑下孢子雨，留意紅色的落點。'},
  {name:'霜晶遺跡',boss:'霜冠魔像',hp:650,rad:23,size:76,hue:['#20213d','#4d5d99','#a1b8d1','#425f83','#304865','#25354f','#8eb6e9','#c3f5ff'],hint:'霜冠護盾會減輕傷害，可用聖光貫穿或等護盾消退集中攻擊。'},
  {name:'燼月火山',boss:'燼翼魔龍',hp:880,rad:26,size:82,hue:['#321e38','#95506a','#dd937b','#77404c','#583044','#342237','#da805d','#ffca86'],hint:'燼龍會扇形吐火，留意火球的預告線。'},
- {name:'沉月珊瑚海',boss:'深海魔蛸',hp:1080,rad:24,size:82,hue:['#11243b','#245375','#72b8cf','#1b465c','#14364a','#0e2736','#4fd3c4','#ffb0c8'],hint:'魔蛸會噴吐左右擺動的潮汐水泡，善用磐岩巨盾或暗影緩速化解。'},
+ {name:'沉月珊瑚海',boss:'深海魔蛸',hp:1080,rad:24,size:82,hue:['#11243b','#245375','#72b8cf','#1b465c','#14364a','#0e2736','#4fd3c4','#ffb0c8'],hint:'魔蛸會噴吐左右擺動的潮汐水泡，善用泰拉的磐岩護盾反彈攻勢！'},
  {name:'雷鳴雲塔',boss:'雷翼鵬鳥',hp:1260,rad:24,size:82,hue:['#1b1b3a','#3f3d78','#a8a4d8','#323461','#26274b','#1c1c36','#e8c55a','#fff29c'],hint:'雷翼鵬鳥飛行迅速並召喚高速落雷，注意空中閃電的直落預告！'},
  {name:'琥珀沙窟',boss:'砂金聖甲蟲',hp:1450,rad:24,size:80,hue:['#2a1f3d','#7a4b5c','#e2a673','#6a4942','#4c3431','#312122','#e0a85c','#ffe19c'],hint:'沙窟陣風會橫向吹動彈珠，聖甲蟲還會朝隊友位置狙擊琥珀巨岩。'},
- {name:'幽紫蕈谷',boss:'毒霧菌王',hp:1640,rad:25,size:82,hue:['#211430','#592e6e','#c97ee0','#3e2352','#2d193d','#1e1129','#8be86d','#f0a6ff'],hint:'菌王會向四周擴散環狀漂浮孢子，利用水晶反彈或土盾清場！'},
+ {name:'幽紫蕈谷',boss:'毒霧菌王',hp:1640,rad:25,size:82,hue:['#211430','#592e6e','#c97ee0','#3e2352','#2d193d','#1e1129','#8be86d','#f0a6ff'],hint:'菌王會向四周擴散環狀漂浮孢子，利用水晶走位或泰拉護盾反彈孢子！'},
  {name:'齒輪鐘樓',boss:'時光機偶',hp:1850,rad:24,size:80,hue:['#1a2233','#45566e','#b5a78f','#384654','#29333f','#1d242e','#d4a459','#ffdf96'],hint:'機偶定期展開齒輪護盾並交叉發射飛輪，抓準空檔或以光屬性破防。'},
  {name:'聖輝天壇',boss:'熾光聖靈',hp:2080,rad:25,size:82,hue:['#1f284d','#4e68a8','#e8d9b5','#4a5f8a','#37476e','#253152','#f2cf7e','#fff7cc'],hint:'熾光聖靈降下菱形光槍與側翼光柱並擁有聖光護盾，機動走位應戰！'},
  {name:'虛空星淵',boss:'虛空星主',hp:2400,rad:26,size:84,hue:['#130d24','#412263','#c488e8','#2c1b47','#1e1333','#120b21','#c67dff','#80f5ff'],hint:'最終守衛會交替施放星淵星環與狙擊星槍，傾盡全隊技能擊碎虛空！'}
@@ -136,11 +136,11 @@ const levels=[
 const heroes=[
  {id:0,name:'艾茵',elem:'火',enElem:'FIRE',deep:'#4a1216',skill:'星火焰刃',cd:8,color:'#ffaf80',bg:'#46303d',border:'#70515a',cutin:'assets/cutin/hero_0_ain.png',hint:'斬擊 Boss，並強化全員撞擊傷害 3 秒'},
  {id:1,name:'露米',elem:'冰',enElem:'ICE',deep:'#0f2447',skill:'冰刃輪舞',cd:12,color:'#a2d7ff',bg:'#303953',border:'#515c80',cutin:'assets/cutin/hero_1_lumi.png',hint:'全員環繞三枚冰刃 6 秒，掠過 Boss 可連斬'},
- {id:2,name:'伊吹',elem:'風',enElem:'WIND',deep:'#0c3326',skill:'流風穿行',cd:16,color:'#92efbd',bg:'#29483e',border:'#4c6b60',cutin:'assets/cutin/hero_2_ibuki.png',hint:'全員無重力貫穿 Boss 5 秒，觸底由風幕彈回'},
+ {id:2,name:'伊吹',elem:'風',enElem:'WIND',deep:'#0c3326',skill:'流風穿行',cd:16,color:'#92efbd',bg:'#29483e',border:'#4c6b60',cutin:'assets/cutin/hero_2_ibuki.png',hint:'全員無重力貫穿 Boss 5 秒，彈板間產生龍捲風將角色撞向 Boss'},
  {id:3,name:'雷歐',elem:'雷',enElem:'VOLT',deep:'#382a08',skill:'迅雷連鎖',cd:10,color:'#ffe066',bg:'#443a20',border:'#7a6734',cutin:'assets/cutin/hero_3_leo.png',hint:'全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷'},
- {id:4,name:'泰拉',elem:'土',enElem:'EARTH',deep:'#38210f',skill:'磐岩巨盾',cd:14,color:'#e0a972',bg:'#423124',border:'#785942',cutin:'assets/cutin/hero_4_terra.png',hint:'震碎敵方彈幕並重擊 Boss，7 秒於中央升起地盾防漏球'},
+ {id:4,name:'泰拉',elem:'土',enElem:'EARTH',deep:'#38210f',skill:'磐岩巨盾',cd:14,color:'#e0a972',bg:'#423124',border:'#785942',cutin:'assets/cutin/hero_4_terra.png',hint:'重擊 Boss 並為全員環繞 7 秒盾牌，可反彈 Boss 攻擊並免除一次全隊落穴扣血'},
  {id:5,name:'瑟西',elem:'光',enElem:'LIGHT',deep:'#3a2d0a',skill:'聖星輝光',cd:15,color:'#fff0a0',bg:'#453f29',border:'#82764f',cutin:'assets/cutin/hero_5_circe.png',hint:'無視護盾聖光柱，復活所有落隊隊友並 6 秒全隊增傷'},
- {id:6,name:'夜彌',elem:'暗',enElem:'DARK',deep:'#220c3b',skill:'幽影噬星',cd:13,color:'#c99eff',bg:'#36234a',border:'#68488c',cutin:'assets/cutin/hero_6_yami.png',hint:'5.5 秒暗影引力牽引全員攻向 Boss，追加暗蝕傷害並緩速彈幕'}
+ {id:6,name:'夜彌',elem:'暗',enElem:'DARK',deep:'#220c3b',skill:'幽影噬星',cd:13,color:'#c99eff',bg:'#36234a',border:'#68488c',cutin:'assets/cutin/hero_6_yami.png',hint:'在夜彌位置召喚 5.5 秒膨脹黑洞，牽引全員環繞黑洞旋轉撞擊 Boss'}
 ];
 const cutInImgs=heroes.map(h=>{const img=new Image();img.src=h.cutin;return img});
 
@@ -684,6 +684,8 @@ function saveParty(){try{localStorage.setItem('starfall.pinball.party',JSON.stri
 let best=readBest(),cleared=readCleared(),partyIds=readParty(),selectedSlot=0;
 let level=0,mode='ready',hp=levels[0].hp,lives=3,score=0,entryScore=0,time=0,decorTime=0,bossTime=0,bossX=128,bossY=78,bossPhase=0;
 let flame=0,iceTime=0,windTime=0,thunderTime=0,earthTime=0,lightTime=0,darkTime=0;
+let earthSave=false,blackHole=null;
+const darkDuration=5.5;
 let flinch=0,attack=0,warning=null,shield=false,cd=[0,0,0],balls=[],sparks=[],shots=[],coins=[],rings=[],bolts=[],slash=0,beam=0,quake=0,feedbackTime=0,bumperFlash=[0,0,0,0],resumeMode='play',modalPaused=false,combo=0,comboTime=0,points=[];
 let hudStamp='',lastBeat=-2;
 
@@ -812,7 +814,7 @@ const held=new Map();
 function remember(){if(score>best){best=score;try{localStorage.setItem('starfall.pinball.best',String(best))}catch{}}}
 function note(str,t=1.45){$('feedback').textContent=str;$('feedback').classList.add('on');feedbackTime=t}
 function clearInputs(){held.clear();for(const p of pad){p.sources.clear();p.pulse=0;p.angle=.29;p.old=.29}}
-function spawn(slot,launching){const x=128+(slot-1)*18;return {slot,id:partyIds[slot],x,y:launching?248:232+Math.abs(slot-1)*7,vx:launching?(slot-1)*54+rnd(-15,15):0,vy:launching?-rnd(242,267):0,alive:true,hit:0,bladeLock:0,piercingBoss:false,padLock:0,bumpLock:0,history:[],trailTime:0}}
+function spawn(slot,launching){const x=128+(slot-1)*18;return {slot,id:partyIds[slot],x,y:launching?248:232+Math.abs(slot-1)*7,vx:launching?(slot-1)*54+rnd(-15,15):0,vy:launching?-rnd(242,267):0,alive:true,hit:0,bladeLock:0,piercingBoss:false,padLock:0,bumpLock:0,tornadoLock:0,darkHitLock:0,history:[],trailTime:0}}
 function placeCoins(){coins=coinMaps[level].map(([x,y])=>({x,y,t:0}))}
 
 function refreshMap(){
@@ -828,7 +830,7 @@ function refreshMap(){
 }
 
 function setLevel(i,startScore){level=i;entryScore=startScore;score=startScore;lives=3;hp=levels[i].hp;time=bossTime=0;bossPhase=0;bossX=128;bossY=80;attack=6.2;cd=[0,0,0];resetServe();placeCoins();refreshMap();sync()}
-function resetServe(){mode='ready';clearCutIn();balls=partyIds.map((_,slot)=>spawn(slot,false));sparks=[];shots=[];rings=[];bolts=[];points=[];warning=null;shield=false;flame=iceTime=windTime=thunderTime=earthTime=lightTime=darkTime=flinch=slash=beam=quake=combo=comboTime=0;hitStop=finishDelay=0;castGlow.fill(0);feedbackTime=0;$('feedback').classList.remove('on');attack=6.0;bumperFlash.fill(0);$('glass').hidden=true;clearInputs();hudStamp=''}
+function resetServe(){mode='ready';clearCutIn();balls=partyIds.map((_,slot)=>spawn(slot,false));sparks=[];shots=[];rings=[];bolts=[];points=[];warning=null;shield=false;flame=iceTime=windTime=thunderTime=earthTime=lightTime=darkTime=flinch=slash=beam=quake=combo=comboTime=0;earthSave=false;blackHole=null;hitStop=finishDelay=0;castGlow.fill(0);feedbackTime=0;$('feedback').classList.remove('on');attack=6.0;bumperFlash.fill(0);$('glass').hidden=true;clearInputs();hudStamp=''}
 function launch(){if(mode!=='ready')return;wakeAudio();mode='play';balls=partyIds.map((_,slot)=>spawn(slot,true));beep(300,.18,'triangle',.07,800);sync()}
 function heartsHTML(){return [0,1,2].map(i=>'<span class="'+(i>=lives?'spent':'')+'">'+icon('heart')+'</span>').join('')}
 
@@ -839,13 +841,13 @@ function heroBuffStatus(heroId){
  if(heroId===3&&thunderTime>0)return ['迅雷 ',thunderTime];
  if(heroId===4&&earthTime>0)return ['磐岩 ',earthTime];
  if(heroId===5&&lightTime>0)return ['聖輝 ',lightTime];
- if(heroId===6&&darkTime>0)return ['暗蝕 ',darkTime];
+ if(heroId===6&&darkTime>0)return ['黑洞 ',darkTime];
  return null;
 }
 
 function sync(){
  const nums=cd.map(x=>Math.ceil(x)),buffTimers=[Math.ceil(flame),Math.ceil(iceTime),Math.ceil(windTime),Math.ceil(thunderTime),Math.ceil(earthTime),Math.ceil(lightTime),Math.ceil(darkTime)];
- const stamp=[mode,level,lives,hp,score,best,...partyIds,...nums,...buffTimers,shield,Boolean(cutIn),...castGlow.map(t=>t>0)].join('|');
+ const stamp=[mode,level,lives,hp,score,best,...partyIds,...nums,...buffTimers,shield,earthSave,Boolean(cutIn),...castGlow.map(t=>t>0)].join('|');
  if(stamp!==hudStamp){hudStamp=stamp;const h=heartsHTML(),sc=String(score).padStart(6,'0');for(let id of ['hearts','mHearts']){$(id).innerHTML=h;$(id).setAttribute('aria-label','剩餘 '+lives+' 顆心')}
  $('score').textContent=$('mScore').textContent=sc;$('best').textContent=String(best).padStart(6,'0');$('hpText').textContent=hp+' / '+levels[level].hp;$('hpFill').style.width=(100*hp/levels[level].hp)+'%';$('hpTrack').setAttribute('aria-valuemax',levels[level].hp);$('hpTrack').setAttribute('aria-valuenow',hp);
  const live=mode!=='ready',b=$('launch');b.classList.toggle('live',live);b.innerHTML=live?(mode==='play'?'◂　左側揮板　 ·　右側揮板　▸':mode==='pause'?'戰鬥暫停中':'遠征戰報'):icon('play')+'發射小隊';b.disabled=live;
@@ -954,11 +956,6 @@ function hurt(dmg,x,y,ignoreShield=false,allowEcho=false){
  const dx=bossX-x,dy=bossY-y,len=Math.hypot(dx,dy);
  recoilX=len?dx/len:0;recoilY=len?dy/len:-1;flinch=hitDuration;
  burst(x,y,blocked?'#a6d5ff':ignoreShield?'#fff3a8':'#ffdfa3',10);
- if(allowEcho&&darkTime>0&&hp>0){
-  const echo=Math.min(hp,6);hp-=echo;
-  addPoints(echo*4,bossX+rnd(-14,14),bossY-18,'−'+echo,'#d8a6ff');
-  burst(bossX+rnd(-10,10),bossY+rnd(-8,8),'#c99eff',5);
- }
  if(hp<=0){hp=0;mode='finishing';finishDelay=.32;clearInputs()}
 }
 
@@ -981,8 +978,9 @@ function executeSkillEffect(slot,heroId){
   // Ice 露米: Orbiting Ice Blades
   iceTime=6;for(const b of balls){if(b.alive){b.bladeLock=0;ripple(b.x,b.y,'#a8eaff',19)}}
  }else if(heroId===2){
-  // Wind 伊吹: Weightless Pierce & Wind Curtain
+  // Wind 伊吹: Weightless Pierce & Center Tornado
   windTime=5;for(const b of balls){if(b.alive){sustainFlight(b);ripple(b.x,b.y,'#a6f1c5',17)}}
+  ripple(tornadoX,286,'#92efbd',18);
  }else if(heroId===3){
   // Thunder 雷歐: Chain Lightning from all alive balls + bumper zap buff
   thunderTime=4.5;
@@ -994,11 +992,10 @@ function executeSkillEffect(slot,heroId){
   });
   ripple(bossX,bossY,'#fff3a3',28);
  }else if(heroId===4){
-  // Earth 泰拉: Terra Bastion (clear enemy shots + seismic slam + 7s drain stone barrier)
-  earthTime=7;quake=.34;
-  for(const s of shots){burst(s.x,s.y,'#e8be80',6);addPoints(15,s.x,s.y,'+15','#f5d79b')}
-  shots=[];
-  ripple(bossX,bossY,'#e0a972',38);ripple(128,288,'#e0a972',26);
+  // Earth 泰拉: Terra Bastion (orbiting shields reflecting shots + 1x wipe save)
+  earthTime=7;earthSave=true;quake=.34;
+  ripple(bossX,bossY,'#e0a972',34);
+  for(const b of balls){if(b.alive)ripple(b.x,b.y,'#e0a972',18)}
   hurt(30,bossX,bossY);
  }else if(heroId===5){
   // Light 瑟西: Astral Radiance (shield-piercing beam + revive fallen allies + 6s radiant boost)
@@ -1007,18 +1004,21 @@ function executeSkillEffect(slot,heroId){
   let revived=0;
   for(const b of balls){
    if(!b.alive){
-    b.alive=true;b.x=128+(b.slot-1)*16;b.y=244;b.vx=(b.slot-1)*44+rnd(-18,18);b.vy=-252;b.history=[];b.hit=0;b.piercingBoss=false;
+    b.alive=true;b.x=128+(b.slot-1)*16;b.y=244;b.vx=(b.slot-1)*44+rnd(-18,18);b.vy=-252;b.history=[];b.hit=0;b.piercingBoss=false;b.tornadoLock=0;b.darkHitLock=0;
     ripple(b.x,b.y,'#fff6b8',22);burst(b.x,b.y,'#fff3a8',10);revived++;
    }else{ripple(b.x,b.y,'#fff0a6',15)}
   }
   hurt(revived>0?38:64,bossX,bossY,true);
   if(revived>0)note('聖光復甦！復活 '+revived+' 名隊友',1.5);
  }else if(heroId===6){
-  // Dark 夜彌: Eclipse Vortex (magnetic pull toward Boss + shadow echo + slow shots)
-  darkTime=5.5;
-  ripple(bossX,bossY,'#c99eff',36);
-  for(const b of balls){if(b.alive)ripple(b.x,b.y,'#c99eff',16)}
-  hurt(26,bossX,bossY);
+  // Dark 夜彌: Expanding Black Hole at Yami's position
+  const yami=balls.find(b=>b.id===6)||balls[slot];
+  const bhX=yami&&yami.alive?clamp(yami.x,18,W-18):clamp(yami?yami.x:128,36,W-36);
+  const bhY=yami&&yami.alive?clamp(yami.y,20,268):252;
+  darkTime=darkDuration;
+  blackHole={x:bhX,y:bhY,r:14,minR:14,maxR:54};
+  for(const b of balls){b.darkHitLock=0;if(b.alive)ripple(b.x,b.y,'#c99eff',16)}
+  ripple(bhX,bhY,'#c99eff',32);burst(bhX,bhY,'#e48cff',14);
  }
  sync();
 }
@@ -1150,27 +1150,56 @@ function bodyStrike(b,piercing=false){
  beep(156,.09,'sawtooth',.025,94);if(combo>=3)note(combo+' HIT COMBO',.65)
 }
 
-const windFloor=H-12, earthWallY=288;
+const tornadoX=128,tornadoTop=272,tornadoBot=305;
 function updateBall(b,dt){
  if(!b.alive)return;
  b.hit-=dt;b.padLock-=dt;b.bumpLock-=dt;b.trailTime-=dt;
  if(b.trailTime<=0){b.history.unshift([b.x,b.y]);if(b.history.length>7)b.history.pop();b.trailTime=.028}
  b.bladeLock=Math.max(0,b.bladeLock-dt);
- if(windTime<=0)b.vy+=145*dt;
+ b.tornadoLock=Math.max(0,b.tornadoLock-dt);
+ b.darkHitLock=Math.max(0,b.darkHitLock-dt);
+ const inBlackHole=darkTime>0&&blackHole!==null;
+ if(windTime<=0&&!inBlackHole)b.vy+=145*dt;
  // Stage 6 desert sand gust
- if(level===5&&windTime<=0)b.vx+=Math.sin(bossTime*.75)*34*dt;
- // Dark skill magnetic pull toward Boss
- if(darkTime>0&&b.y<252){
-  const mdx=bossX-b.x,mdy=bossY-b.y,md=Math.hypot(mdx,mdy);
-  if(md>14){b.vx+=(mdx/md)*140*dt;b.vy+=(mdy/md)*140*dt}
+ if(level===5&&windTime<=0&&!inBlackHole)b.vx+=Math.sin(bossTime*.75)*34*dt;
+ if(inBlackHole){
+  const dxBh=b.x-blackHole.x,dyBh=b.y-blackHole.y,dist=Math.hypot(dxBh,dyBh);
+  const ang=dist>.5?Math.atan2(dyBh,dxBh):b.slot*2.094+time*4;
+  const rx=Math.cos(ang),ry=Math.sin(ang),tx=-ry,ty=rx,orbitR=blackHole.r+4;
+  const vRad=clamp(-(dist-orbitR)*7.5,-290,220),vTan=175+blackHole.r*1.5;
+  let tvx=rx*vRad+tx*vTan,tvy=ry*vRad+ty*vTan;
+  for(const other of balls){
+   if(other===b||!other.alive)continue;
+   const sx=b.x-other.x,sy=b.y-other.y,sd=Math.hypot(sx,sy);
+   if(sd>.01&&sd<14){const push=(14-sd)*6;tvx+=(sx/sd)*push;tvy+=(sy/sd)*push}
+  }
+  const blend=Math.min(1,dt*11);
+  b.vx+=(tvx-b.vx)*blend;b.vy+=(tvy-b.vy)*blend;
+  b.x+=b.vx*dt;b.y+=b.vy*dt;
+  b.x=clamp(b.x,10+ballR,W-10-ballR);
+  b.y=clamp(b.y,ballR+2,H-14);
+  if(mode!=='play')return;
+  const dx=b.x-bossX,dy=b.y-bossY,r=Math.hypot(dx,dy),rad=levels[level].rad;
+  cutWithBlades(b,rad);if(mode!=='play')return;
+  if(r<rad+ballR+2&&b.darkHitLock<=0){b.darkHitLock=.34;bodyStrike(b,true);burst(b.x,b.y,'#d8a6ff',7)}
+  if(mode!=='play')return;
+  const collectR=lightTime>0?22:8;
+  for(const c of coins){if(c.t<=0&&Math.hypot(b.x-c.x,b.y-c.y)<collectR){c.t=8;const pts=lightTime>0?60:40;addPoints(pts,c.x,c.y,'+'+pts);burst(c.x,c.y,'#ffdf8c',6);beep(920,.09,'sine',.05,1270)}}
+  const maxSpd=thunderTime>0?380:340,speed=Math.hypot(b.vx,b.vy);if(speed>maxSpd){b.vx*=maxSpd/speed;b.vy*=maxSpd/speed}
+  return;
  }
  b.x+=b.vx*dt;b.y+=b.vy*dt;
- // Earth skill: Terra Bastion stone barrier plugging center drain
- if(earthTime>0&&b.x>100&&b.x<156&&b.y>earthWallY-ballR-3&&b.y<earthWallY+8&&b.vy>0){
-  b.y=earthWallY-ballR-3;b.vy=-Math.max(205,Math.abs(b.vy)*.95);b.vx+=rnd(-35,35);
-  burst(b.x,earthWallY,'#e8be80',7);beep(145,.07,'triangle',.045,240);
+ // Wind skill: tornado between the two paddles launches balls straight at the Boss
+ if(windTime>0&&b.tornadoLock<=0&&b.y>=tornadoTop-ballR&&b.y<=tornadoBot+4){
+  const frac=clamp((tornadoBot-b.y)/(tornadoBot-tornadoTop),0,1);
+  const halfW=6+frac*11+ballR;
+  if(Math.abs(b.x-tornadoX)<=halfW){
+   b.tornadoLock=.22;b.piercingBoss=false;b.y=Math.min(b.y,272);
+   const tx=bossX-b.x,ty=bossY-b.y,td=Math.hypot(tx,ty)||1;
+   b.vx=(tx/td)*320;b.vy=(ty/td)*320;
+   ripple(b.x,b.y,'#92efbd',20);burst(b.x,b.y,'#c2ffdb',9);beep(360,.1,'triangle',.048,860);
+  }
  }
- if(windTime>0&&b.y>windFloor-ballR){b.y=windFloor-ballR;b.vy=-Math.abs(b.vy)}
  if(b.x<10+ballR){b.x=10+ballR;b.vx=Math.abs(b.vx)*.92+2}if(b.x>W-10-ballR){b.x=W-10-ballR;b.vx=-Math.abs(b.vx)*.92-2}if(b.y<ballR+2){b.y=ballR+2;b.vy=Math.abs(b.vy)*.9}
  for(const chain of rails)for(let j=1;j<chain.length;j++)rideRail(b,chain[j-1],chain[j]);
  for(const triangle of slings){for(let j=0;j<3;j++){if(collideSegment(b,triangle[j],triangle[(j+1)%3],1,j===2?66:0)&&b.bumpLock<=0){burst(b.x,b.y,levels[level].hue[6],4);b.bumpLock=.12}}}
@@ -1202,7 +1231,7 @@ function updateBall(b,dt){
  if(mode!=='play')return;
  const collectR=lightTime>0?22:8;
  for(const c of coins){if(c.t<=0&&Math.hypot(b.x-c.x,b.y-c.y)<collectR){c.t=8;const pts=lightTime>0?60:40;addPoints(pts,c.x,c.y,'+'+pts);burst(c.x,c.y,'#ffdf8c',6);beep(920,.09,'sine',.05,1270)}}
- paddleHit(b,0);paddleHit(b,1);
+ if(b.tornadoLock<=0){paddleHit(b,0);paddleHit(b,1)}
  if(windTime>0)sustainFlight(b);
  const maxSpd=thunderTime>0?380:340,speed=Math.hypot(b.vx,b.vy);if(speed>maxSpd){b.vx*=maxSpd/speed;b.vy*=maxSpd/speed}
  if(b.y>H+9){b.alive=false;beep(180,.14,'triangle',.035,75)}
@@ -1227,25 +1256,57 @@ function tick(dt){
  if(mode==='ready')return;
  time+=dt;
  flame=Math.max(0,flame-dt);iceTime=Math.max(0,iceTime-dt);windTime=Math.max(0,windTime-dt);
- thunderTime=Math.max(0,thunderTime-dt);earthTime=Math.max(0,earthTime-dt);lightTime=Math.max(0,lightTime-dt);darkTime=Math.max(0,darkTime-dt);
+ thunderTime=Math.max(0,thunderTime-dt);earthTime=Math.max(0,earthTime-dt);if(earthTime<=0)earthSave=false;lightTime=Math.max(0,lightTime-dt);
+ const prevDark=darkTime;darkTime=Math.max(0,darkTime-dt);
+ if(darkTime>0&&blackHole){
+  blackHole.r=blackHole.minR+(blackHole.maxR-blackHole.minR)*(1-darkTime/darkDuration);
+ }else if(prevDark>0&&darkTime<=0&&blackHole){
+  ripple(blackHole.x,blackHole.y,'#c99eff',blackHole.r+12);burst(blackHole.x,blackHole.y,'#c99eff',14);blackHole=null;
+ }
  comboTime-=dt;
  for(let i=0;i<3;i++)cd[i]=Math.max(0,cd[i]-dt);for(let i=0;i<4;i++)bumperFlash[i]=Math.max(0,bumperFlash[i]-dt);
  for(const p of pad){p.pulse=Math.max(0,p.pulse-dt);p.old=p.angle;const target=p.sources.size||p.pulse>0?-.51:.29;p.angle+=clamp(target-p.angle,-dt*10,dt*7)}
  updateBoss(dt);for(const c of coins)c.t=Math.max(0,c.t-dt);
  for(const b of balls){updateBall(b,dt);if(mode!=='play')return}
- const shotScale=darkTime>0?.55:1;
  for(const s of shots){
-  if(s.wave){s.t+=dt*5.5;s.x+=(s.vx+Math.cos(s.t)*s.wave)*dt*shotScale}else s.x+=s.vx*dt*shotScale;
-  s.y+=s.vy*dt*shotScale;
+  if(s.reflected){
+   const dx=bossX-s.x,dy=bossY-s.y,d=Math.hypot(dx,dy)||1;
+   s.vx=(dx/d)*270;s.vy=(dy/d)*270;
+   s.x+=s.vx*dt;s.y+=s.vy*dt;
+   if(d<levels[level].rad+(s.r||4)+3){
+    s.gone=true;hurt(24,s.x,s.y,false,true);
+    burst(s.x,s.y,'#ffe19c',10);ripple(s.x,s.y,'#e0a972',18);beep(240,.1,'sawtooth',.04,130);
+    if(mode!=='play')return;
+   }
+   continue;
+  }
+  if(s.wave){s.t+=dt*5.5;s.x+=(s.vx+Math.cos(s.t)*s.wave)*dt}else s.x+=s.vx*dt;
+  s.y+=s.vy*dt;
+  const hitR=earthTime>0?14:9;
   for(const b of balls){
-   if(b.alive&&!s.gone&&Math.hypot(s.x-b.x,s.y-b.y)<9){
-    b.vy=Math.max(105,b.vy+72);b.vx+=s.vx*.38;s.gone=true;burst(b.x,b.y,'#ffa9a1',7);note('受到衝擊！',.55)
+   if(b.alive&&!s.gone&&Math.hypot(s.x-b.x,s.y-b.y)<hitR){
+    if(earthTime>0){
+     s.reflected=true;s.wave=0;
+     const dx=bossX-s.x,dy=bossY-s.y,d=Math.hypot(dx,dy)||1;
+     s.vx=(dx/d)*270;s.vy=(dy/d)*270;
+     burst(s.x,s.y,'#ffe19c',8);ripple(b.x,b.y,'#e0a972',16);beep(540,.09,'triangle',.05,920);note('護盾反彈！',.75);
+     break;
+    }else{
+     b.vy=Math.max(105,b.vy+72);b.vx+=s.vx*.38;s.gone=true;burst(b.x,b.y,'#ffa9a1',7);note('受到衝擊！',.55);
+     break;
+    }
    }
   }
  }
  shots=shots.filter(s=>!s.gone&&s.y<H&&s.y>0&&s.x>0&&s.x<W);
  advanceEffects(dt);
- if(balls.every(b=>!b.alive))lost();
+ if(balls.every(b=>!b.alive)){
+  if(earthTime>0&&earthSave){
+   earthSave=false;balls=partyIds.map((_,slot)=>spawn(slot,true));quake=.24;
+   for(const b of balls){ripple(b.x,b.y,'#e0a972',22);burst(b.x,b.y,'#ffe19c',10)}
+   beep(260,.2,'triangle',.075,680);note('磐岩護佑！免除一次扣血',1.8);sync();
+  }else lost();
+ }
 }
 
 function advanceEffects(dt){
@@ -1269,11 +1330,6 @@ function drawBoss(){
  const kick=reducedMotion.matches?0:5*impact*Math.cos((1-impact)*Math.PI*1.4);
  const x=Math.round(bossX+recoilX*kick),y=Math.round(bossY+bob+recoilY*kick),art=bosses[level];g.save();
  const p=levels[level].hue;g.globalAlpha=.36;oval(g,x,y+34,24,4,'#172332');g.globalAlpha=1;
- if(darkTime>0){
-  g.globalAlpha=.42;
-  for(let i=0;i<10;i++){const a=t*3.8+i*Math.PI/5,r=30+Math.sin(t*5+i)*3;star(g,x+Math.cos(a)*r,y+Math.sin(a)*r*.85,2,'#c99eff')}
-  g.globalAlpha=1;
- }
  const size=levels[level].size,rect=[x-Math.floor(size/2),y-Math.round(size*.56),size,Math.round(size*78/82)];
  g.drawImage(art,...rect);
  if(flinch>0){g.globalAlpha=(reducedMotion.matches?.42:.84)*impact;g.drawImage(hitMasks[level],...rect);g.globalAlpha=1}
@@ -1308,6 +1364,94 @@ function drawWindTrail(b){
  }
  g.globalAlpha=1
 }
+function drawEarthShields(b){
+ const g=ctx,x=Math.round(b.x),y=Math.round(b.y);
+ g.globalAlpha=.28;
+ for(let a=0;a<24;a++){const ang=a*Math.PI/12+time*2;box(g,x+Math.cos(ang)*11,y+Math.sin(ang)*11,1,1,'#ffe19c')}
+ g.globalAlpha=1;
+ for(let i=0;i<3;i++){
+  const ang=-time*4.2+b.slot*1.1+i*2*Math.PI/3;
+  const sx=Math.round(x+Math.cos(ang)*12),sy=Math.round(y+Math.sin(ang)*12);
+  box(g,sx-2,sy-2,5,5,'#3d281f');
+  box(g,sx-1,sy-1,3,3,'#c79156');
+  box(g,sx-1,sy-1,2,1,'#ffe19c');
+  box(g,sx,sy,1,1,earthSave?'#96f5c8':'#e0a972');
+ }
+}
+function drawTornado(){
+ const g=ctx,cx=tornadoX;
+ g.save();
+ function ringPts(x,y,rx,ry,tilt,steps=16,a0=0,a1=Math.PI*2){
+  const pts=[],ct=Math.cos(tilt),st=Math.sin(tilt);
+  for(let i=0;i<=steps;i++){
+   const a=a0+(a1-a0)*(i/steps),lx=Math.cos(a)*rx,ly=Math.sin(a)*ry;
+   pts.push([x+lx*ct-ly*st,y+lx*st+ly*ct]);
+  }
+  return pts;
+ }
+ function strokeArc(pts,col,sz=1){
+  for(let i=1;i<pts.length;i++)line(g,pts[i-1][0],pts[i-1][1],pts[i][0],pts[i][1],col,sz);
+ }
+ // Layer 1: back half of sweeping outer wind ribbon
+ const ribY=287+Math.sin(time*8)*.6;
+ const backRibbon=ringPts(cx,ribY,15,4.6,.24,10,Math.PI,Math.PI*2);
+ strokeArc(backRibbon,'#21574b',2);strokeArc(backRibbon,'#59bd94',1);
+ // Layer 2: sculpted tapered cone coils from pointed tip up to neck
+ for(let tier=0;tier<=8;tier++){
+  const f=tier/8,cy=305-f*26,rx=1.6+Math.pow(f,1.35)*10.2,ry=Math.max(1.2,rx*.34);
+  const sway=Math.sin(time*9+f*4.2)*(.7+(1-f)*1.4),tx=cx+sway;
+  const tilt=-.1+Math.sin(time*6+f*2)*.05;
+  poly(g,'#21574b',ringPts(tx,cy+1.2,rx+.8,ry+.5,tilt,14));
+  poly(g,tier%2?'#7ae0b5':'#59bd94',ringPts(tx,cy,rx,ry,tilt,14));
+  strokeArc(ringPts(tx,cy,rx,ry,tilt,8,.15,Math.PI-.15),'#d6ffec',1);
+  const glintA=((time*8+tier*.85)%(Math.PI*2));
+  if(glintA>.2&&glintA<Math.PI-.2){
+   strokeArc(ringPts(tx,cy,rx,ry,tilt,4,glintA-.25,glintA+.25),'#f2fffa',1);
+  }
+ }
+ // Layer 3: hollow tilted swirling top mouth
+ const mx=cx,my=276,mt=-.16;
+ poly(g,'#21574b',ringPts(mx,my,13.5,5.2,mt,20));
+ poly(g,'#b4f8d8',ringPts(mx,my,12.8,4.7,mt,20));
+ strokeArc(ringPts(mx,my,12.2,4.4,mt,12,.15,Math.PI-.15),'#f2fffa',2);
+ poly(g,'#255d50',ringPts(mx,my+.3,9.2,3.2,mt,18));
+ poly(g,'#52b38c',ringPts(mx,my+.6,6.4,2.2,mt,16));
+ poly(g,'#184239',ringPts(mx,my+.8,3.6,1.3,mt,12));
+ const innerA=(time*7)%(Math.PI*2);
+ strokeArc(ringPts(mx,my+.4,7.8,2.7,mt,6,innerA,innerA+1.7),'#d6ffec',1);
+ // Layer 4: front sweeping outer wind ribbons
+ const frontRibbon=ringPts(cx,ribY,15,4.6,.24,14,-.15,Math.PI+.15);
+ strokeArc(frontRibbon,'#21574b',3);strokeArc(frontRibbon,'#a2f2cc',2);strokeArc(frontRibbon,'#f2fffa',1);
+ const lowRibbon=ringPts(cx+Math.sin(time*9)*.8,296,8.5,2.5,-.18,10,-.1,Math.PI+.1);
+ strokeArc(lowRibbon,'#21574b',2);strokeArc(lowRibbon,'#c6ffe4',1);
+ // Layer 5: subtle orbiting specks
+ for(let i=0;i<6;i++){
+  const prog=((time*1.6+i/6)%1),ang=time*7+i*1.7;
+  const rx=4+prog*12,y=303-prog*29;
+  box(g,cx+Math.cos(ang)*rx,y+Math.sin(ang)*2,1,1,i%2?'#f2fffa':'#43967c');
+ }
+ g.restore();
+}
+function drawBlackHole(){
+ const g=ctx,bh=blackHole,fade=Math.min(1,(darkDuration-darkTime)/.2,darkTime/.35);
+ g.save();
+ for(let i=0;i<14;i++){
+  const prog=((time*1.35+i/14)%1),ang=time*4.2+i*1.4+prog*3.2;
+  const dist=bh.r+2+(1-prog)*20;
+  g.globalAlpha=fade*(.25+prog*.55);
+  box(g,bh.x+Math.cos(ang)*dist,bh.y+Math.sin(ang)*dist,prog>.6?2:1,1,i%3?'#c99eff':'#82f7ff');
+ }
+ g.globalAlpha=fade*.8;oval(g,bh.x,bh.y,Math.round(bh.r),Math.round(bh.r),'#2a104a');
+ g.globalAlpha=fade*.88;oval(g,bh.x,bh.y,Math.max(4,Math.round(bh.r*.78)),Math.max(4,Math.round(bh.r*.78)),'#0b0416');
+ const steps=Math.max(28,Math.round(bh.r*1.2));
+ for(let i=0;i<steps;i++){
+  const ang=i*Math.PI*2/steps+time*4.5;
+  const rr=bh.r+1.5+Math.sin(ang*3-time*8)*1.5;
+  g.globalAlpha=fade*(.62+.32*Math.sin(ang*2+time*6));
+  box(g,bh.x+Math.cos(ang)*rr,bh.y+Math.sin(ang)*rr,2,2,i%4===0?'#82f7ff':i%2?'#e48cff':'#c99eff');
+ }
+ g.restore();
+}
 
 function drawBall(b){
  if(!b.alive)return;
@@ -1331,10 +1475,12 @@ function drawBall(b){
  if(glow>0){g.globalAlpha=glow*.78;g.drawImage(castMasks[b.id],3,1,30,33,x-8,y-10,16,18);g.globalAlpha=1}
  if(flame>0)star(g,x+5,y-5,2,'#ffc280');
  if(thunderTime>0)star(g,x-5,y-5,2,'#fff38c');
+ if(earthTime>0)drawEarthShields(b);
  if(iceTime>0)drawIceBlades(b);
 }
 
 function drawShot(g,s){
+ if(s.reflected){oval(g,s.x,s.y,6,6,'#e0a972');star(g,s.x,s.y,5,'#ffe89c')}
  const k=s.kind??level;
  if(k===0){oval(g,s.x,s.y,4,4,'#67536b');oval(g,s.x,s.y-1,3,3,'#ccb288');box(g,s.x-2,s.y-2,2,1,'#ffefad')}
  else if(k===1){jewel(g,s.x,s.y,5,gems.ice)}
@@ -1390,18 +1536,8 @@ function draw(){
  bumpers[level].forEach(([x,y],i)=>crystal(g,x,y,i,level,bumperFlash[i]));
  for(const c of coins){if(c.t>0)continue;const y=Math.round(c.y+Math.sin(t*2+c.x)*1.2);star(g,c.x,y,4,'#9e7956');star(g,c.x,y-1,3,'#e5bb77');box(g,c.x-1,y-2,2,3,'#ffedaa')}
  for(const s of shots)drawShot(g,s);
- // Earth skill: Terra Bastion stone barrier in center drain
- if(earthTime>0){
-  const pulse=.75+.25*Math.sin(time*12);g.globalAlpha=pulse;
-  box(g,102,earthWallY-3,52,7,'#3d281f');box(g,104,earthWallY-2,48,5,'#c79156');box(g,106,earthWallY-1,44,2,'#ffe19c');
-  for(let rx=110;rx<=146;rx+=9)star(g,rx,earthWallY,1,'#96f5c8');
-  g.globalAlpha=1;
- }
- if(windTime>0){
-  g.globalAlpha=.28;box(g,10,windFloor,W-20,2,'#80dbb0');g.globalAlpha=.75;
-  for(let i=0;i<12;i++){const x=10+(i*21+time*32)%(W-22);line(g,x,windFloor+1,x+5,windFloor-1,'#c2ffdb')}
-  g.globalAlpha=1
- }
+ if(windTime>0)drawTornado();
+ if(darkTime>0&&blackHole)drawBlackHole();
  flipper(0);flipper(1);
  for(const b of balls)drawBall(b);
  // Thunder bolts
