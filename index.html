@@ -127,7 +127,7 @@
 <aside class="rail right"><section><div class="group-title"><i data-icon="party"></i><h2>出戰小隊</h2><button type="button" class="mini-btn" id="openRoster">換人</button></div><div class="party" id="party"></div></section>
 <section class="stats"><div class="group-title"><i data-icon="star"></i><h2>戰鬥紀錄</h2></div><div class="box"><div class="score-label">目前得分</div><div class="score" id="score">000000</div><div class="record-line"><span>隊伍 HP</span><b id="statHpText">100 / 100</b></div><div class="stat-hp-wrap"><div class="stat-hp-track" role="progressbar" aria-label="隊伍生命值" id="statHpTrack" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div class="stat-hp-fill" id="statHpFill"></div></div></div><div class="record-line"><span>最高紀錄</span><b id="best">000000</b></div></div></section></aside></main></div>
 
-<div class="shade" id="helpPanel" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle"><div class="eng">FIELD GUIDE</div><h2 id="helpTitle">彈珠團玩法</h2><p>編組 3 位屬性冒險者，將他們彈向各關 Boss！共 10 個不同主題的關卡與守衛等你挑戰。</p><h3>揮動彈板</h3><p>點擊戰場左右半邊，或按 <kbd>F</kbd>／<kbd>←</kbd>（左）與 <kbd>J</kbd>／<kbd>→</kbd>（右）。兩側可同時操作，等角色靠近彈板末端出手可打出不同角度。</p><h3>施放技能與自由換人</h3><p>點擊右側頭像，或按 <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> 或 <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> 施放對應站位角色的技能。共有火、冰、風、雷、土、光、暗 7 位角色，點擊「隊伍編成 / 換人」可隨時自由切換出戰陣容。</p><h3>七大屬性技能一覽</h3><p>・<b>火・艾茵</b>：斬擊 Boss 並強化撞擊 3 秒。<br>・<b>冰・露米</b>：全員環繞三枚冰刃 6 秒連斬。<br>・<b>風・伊吹</b>：全員漂浮貫穿 5 秒，雙彈板中央產生龍捲風將角色直接彈向 Boss，期間持續回復隊伍 HP（共 25 HP）。<br>
+<div class="shade" id="helpPanel" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle"><div class="eng">FIELD GUIDE</div><h2 id="helpTitle">彈珠團玩法</h2><p>編組 3 位屬性冒險者，將他們彈向各關 Boss！共 10 個不同主題的關卡與守衛等你挑戰。</p><h3>揮動彈板</h3><p>點擊戰場左右半邊，或按 <kbd>F</kbd>／<kbd>←</kbd>（左）與 <kbd>J</kbd>／<kbd>→</kbd>（右）。兩側可同時操作，等角色靠近彈板末端出手可打出不同角度。</p><h3>施放技能與自由換人</h3><p>點擊右側頭像，或按 <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> 或 <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> 施放對應站位角色的技能。共有火、冰、風、雷、土、光、暗 7 位角色，點擊「隊伍編成 / 換人」可隨時自由切換出戰陣容。</p><h3>七大屬性技能一覽</h3><p>・<b>火・艾茵</b>：對 Boss 發動三連斬並強化撞擊 3 秒。<br>・<b>冰・露米</b>：全員環繞三枚冰刃 6 秒連斬。<br>・<b>風・伊吹</b>：全員漂浮貫穿 5 秒，雙彈板中央產生龍捲風將角色直接彈向 Boss，期間持續回復隊伍 HP（共 25 HP）。<br>
 ・<b>雷・雷歐</b>：全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷。<br>
 ・<b>土・泰拉</b>：全員環繞盾牌 7 秒，碰觸 Boss 攻擊可反彈傷敵，期間角色墜底傷害減少 50%。<br>・<b>光・瑟西</b>：無視護盾聖光柱，復活所有落隊隊友並 6 秒全隊增傷。<br>・<b>暗・夜彌</b>：於自身位置召喚逐漸膨脹的黑洞 5.5 秒，吸引全員繞邊旋轉攻擊 Boss。</p><h3>隊伍生命（100 HP）</h3><p>每位出戰角色被 Boss 攻擊命中（−10 HP）或單一角色落穴（−15 HP）都會直接扣除隊伍 HP；全隊落下時只要 HP 仍大於 0 即可再次發射，HP 歸零則挑戰失敗。過關保留得分並回滿 HP；手動跳關則從 0 分重新挑戰該關。</p><button id="closeHelp" class="main">回到戰場</button></div></div>
 
@@ -157,7 +157,7 @@ const levels=[
 ];
 
 const heroes=[
- {id:0,name:'艾茵',elem:'火',enElem:'FIRE',deep:'#4a1216',skill:'星火焰刃',cd:8,color:'#ffaf80',bg:'#46303d',border:'#70515a',cutin:'assets/cutin/hero_0_ain.png',hint:'斬擊 Boss，並強化全員撞擊傷害 3 秒'},
+ {id:0,name:'艾茵',elem:'火',enElem:'FIRE',deep:'#4a1216',skill:'星火焰刃',cd:8,color:'#ffaf80',bg:'#46303d',border:'#70515a',cutin:'assets/cutin/hero_0_ain.png',hint:'對 Boss 發動熾焰三連斬，並強化全員撞擊傷害 3 秒'},
  {id:1,name:'露米',elem:'冰',enElem:'ICE',deep:'#0f2447',skill:'冰刃輪舞',cd:12,color:'#a2d7ff',bg:'#303953',border:'#515c80',cutin:'assets/cutin/hero_1_lumi.png',hint:'全員環繞三枚冰刃 6 秒，掠過 Boss 可連斬'},
  {id:2,name:'伊吹',elem:'風',enElem:'WIND',deep:'#0c3326',skill:'流風穿行',cd:16,color:'#92efbd',bg:'#29483e',border:'#4c6b60',cutin:'assets/cutin/hero_2_ibuki.png',hint:'全員無重力貫穿 Boss 5 秒並持續回復隊伍 HP（共 +25），彈板間產生龍捲風將角色撞向 Boss'},
  {id:3,name:'雷歐',elem:'雷',enElem:'VOLT',deep:'#382a08',skill:'迅雷連鎖',cd:10,color:'#ffe066',bg:'#443a20',border:'#7a6734',cutin:'assets/cutin/hero_3_leo.png',hint:'全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷'},
@@ -686,27 +686,22 @@ function drawCutInFx(){
  const bg=cutInFxBack,fg=cutInFxFront,id=cutIn.heroId;
  bg.save();fg.save();bg.globalAlpha=alpha;fg.globalAlpha=alpha;
  if(id===0){
-  // Fire 艾茵: upward diagonal flame streams + blazing greatsword slash arc & embers
+  // Fire 艾茵: fiery charging aura rings & rising flame embers (slash combo triggers after cut-in)
   for(let k=0;k<3;k++){
-   const prog=(p*1.45+k*.22)%1,r=28+prog*160;
-   bg.strokeStyle=k%2?'rgba(255,175,112,.45)':'rgba(255,96,64,.38)';
-   bg.lineWidth=3-k*.5;bg.beginPath();bg.arc(178,162,r,-2.3,-.4);bg.stroke();
+   const prog=(p*1.45+k*.28)%1,r=28+prog*155;
+   bg.strokeStyle=k%2?'rgba(255,175,112,.48)':'rgba(255,96,64,.42)';
+   bg.lineWidth=3-k*.5;bg.beginPath();bg.arc(178,162,r,-2.4,-.2);bg.stroke();
   }
-  if(p>.06&&p<.68){
-   const sp=clamp((p-.06)/.45,0,1);
-   fg.save();fg.globalAlpha=alpha*(1-sp*.65);
-   fg.strokeStyle='#ff7b47';fg.lineWidth=11*(1-sp*.45);fg.lineCap='round';
-   fg.beginPath();fg.moveTo(234,34);fg.quadraticCurveTo(132,126,20,236);fg.stroke();
-   fg.strokeStyle='#fff7d2';fg.lineWidth=4*(1-sp*.5);
-   fg.beginPath();fg.moveTo(234,34);fg.quadraticCurveTo(132,126,20,236);fg.stroke();
-   fg.restore();
-  }
+  const chargeR=20+Math.sin(p*Math.PI)*24;
+  const grad=bg.createRadialGradient(168,154,4,168,154,chargeR*2.2);
+  grad.addColorStop(0,'rgba(255,220,140,.46)');grad.addColorStop(.55,'rgba(255,110,56,.24)');grad.addColorStop(1,'rgba(255,90,40,0)');
+  bg.fillStyle=grad;bg.beginPath();bg.arc(168,154,chargeR*2.2,0,Math.PI*2);bg.fill();
   for(const pt of cutInParts){
-   const t=(p*(1.1+pt.a*.9)+pt.b)%1;
-   const x=228-t*240+pt.c*40,y=270-t*235+(pt.d-.5)*90,sz=1.5+pt.a*3.5;
+   const t=(p*(1.15+pt.a*.9)+pt.b)%1;
+   const x=230-t*235+pt.c*42,y=282-t*255+(pt.d-.5)*70,sz=1.8+pt.a*3.6;
    const target=pt.i%3===0?fg:bg;
-   target.fillStyle=pt.i%2?'#ffd98a':'#ff7340';
-   target.globalAlpha=alpha*(1-t)*.9;
+   target.fillStyle=pt.i%3===0?'#fff2b2':pt.i%2?'#ffd98a':'#ff7340';
+   target.globalAlpha=alpha*(1-t)*.92;
    target.fillRect(x,y,sz,sz);
   }
  }else if(id===1){
@@ -886,7 +881,7 @@ let level=0,mode='ready',hp=levels[0].hp,playerHp=playerMaxHp,score=0,entryScore
 let flame=0,iceTime=0,windTime=0,thunderTime=0,earthTime=0,lightTime=0,darkTime=0;
 let windHealTick=0,playerHurtFlash=0,playerHealFlash=0,blackHole=null;
 const darkDuration=5.5;
-let flinch=0,attack=0,warning=null,shield=false,cd=[0,0,0],balls=[],sparks=[],shots=[],coins=[],rings=[],bolts=[],slash=0,beam=0,quake=0,feedbackTime=0,bumperFlash=[0,0,0,0],resumeMode='play',modalPaused=false,combo=0,comboTime=0,points=[];
+let flinch=0,attack=0,warning=null,shield=false,cd=[0,0,0],balls=[],sparks=[],shots=[],coins=[],rings=[],bolts=[],slashes=[],ainCombo=null,beam=0,quake=0,feedbackTime=0,bumperFlash=[0,0,0,0],resumeMode='play',modalPaused=false,combo=0,comboTime=0,points=[];
 let hudStamp='',lastBeat=-2;
 
 const map=$('map'),party=$('party');
@@ -1030,7 +1025,7 @@ function refreshMap(){
 }
 
 function setLevel(i,startScore){level=i;entryScore=startScore;score=startScore;playerHp=playerMaxHp;hp=levels[i].hp;time=bossTime=0;bossPhase=0;bossX=128;bossY=80;attack=6.2;cd=[0,0,0];resetServe();placeCoins();refreshMap();sync()}
-function resetServe(){mode='ready';clearCutIn();balls=partyIds.map((_,slot)=>spawn(slot,false));sparks=[];shots=[];rings=[];bolts=[];points=[];warning=null;shield=false;flame=iceTime=windTime=thunderTime=earthTime=lightTime=darkTime=flinch=slash=beam=quake=combo=comboTime=0;windHealTick=0;playerHurtFlash=0;playerHealFlash=0;blackHole=null;hitStop=finishDelay=0;castGlow.fill(0);feedbackTime=0;$('feedback').classList.remove('on');attack=6.0;bumperFlash.fill(0);$('glass').hidden=true;clearInputs();hudStamp=''}
+function resetServe(){mode='ready';clearCutIn();balls=partyIds.map((_,slot)=>spawn(slot,false));sparks=[];shots=[];rings=[];bolts=[];slashes=[];ainCombo=null;points=[];warning=null;shield=false;flame=iceTime=windTime=thunderTime=earthTime=lightTime=darkTime=flinch=beam=quake=combo=comboTime=0;windHealTick=0;playerHurtFlash=0;playerHealFlash=0;blackHole=null;hitStop=finishDelay=0;castGlow.fill(0);feedbackTime=0;$('feedback').classList.remove('on');attack=6.0;bumperFlash.fill(0);$('glass').hidden=true;clearInputs();hudStamp=''}
 function launch(){if(mode!=='ready')return;wakeAudio();mode='play';balls=partyIds.map((_,slot)=>spawn(slot,true));beep(300,.18,'triangle',.07,800);sync()}
 
 function heroBuffStatus(heroId){
@@ -1199,14 +1194,29 @@ function cast(slot){
  if(cd[slot]>0){note(h.skill+' · '+Math.ceil(cd[slot])+' 秒',.65);return}
  wakeAudio();cd[slot]=h.cd;castGlow[slot]=castDuration+cutInDuration;startCutIn(slot,heroId);sync();
 }
+function triggerAinSlash(step){
+ const specs=[
+  {ox1:18,oy1:-16,ox2:-18,oy2:16,dmg:12,w:3.4,r:20,q:.09,f1:460,f2:920,v:.045},
+  {ox1:-18,oy1:-16,ox2:18,oy2:16,dmg:14,w:3.8,r:24,q:.11,f1:560,f2:1100,v:.048},
+  {ox1:-23,oy1:6,ox2:23,oy2:-6,dmg:16,w:4.8,r:30,q:.2,f1:380,f2:1260,v:.058}
+ ];
+ const s=specs[step],[cx,cy]=bossCenter();
+ slashes.push({ox1:s.ox1,oy1:s.oy1,ox2:s.ox2,oy2:s.oy2,life:.34,maxLife:.34,w:s.w});
+ ripple(cx,cy,step===2?'#ffe29c':'#ffc196',s.r);
+ burst(cx,cy,step===2?'#ff9c66':'#ffc196',step===2?14:8);
+ quake=Math.max(quake,s.q);
+ beep(s.f1,step===2?.17:.11,'sawtooth',s.v,s.f2);
+ hurt(s.dmg,cx,cy);
+}
 function executeSkillEffect(slot,heroId){
  const h=heroes[heroId];
- hitStop=.08;castGlow[slot]=castDuration;note(h.name+'・'+h.skill);
+ hitStop=heroId===0?.03:.08;castGlow[slot]=castDuration;note(h.name+'・'+h.skill);
  const freqs=[[420,970],[870,340],[530,1130],[980,460],[190,85],[640,1320],[310,155]][heroId];
  beep(freqs[0],.24,'triangle',.075,freqs[1]);
  if(heroId===0){
-  // Fire 艾茵: Starfire Slash
-  flame=3;slash=.48;ripple(bossX,bossY,'#ffc196',32);hurt(42,bossX,bossY);
+  // Fire 艾茵: Starfire Triple Slash (0.2s per slash) + 3s impact boost
+  flame=3;triggerAinSlash(0);
+  if(mode==='play')ainCombo={step:1,timer:.2};
  }else if(heroId===1){
   // Ice 露米: Orbiting Ice Blades
   iceTime=6;for(const b of balls){if(b.alive){b.bladeLock=0;ripple(b.x,b.y,'#a8eaff',19)}}
@@ -1518,6 +1528,16 @@ function tick(dt){
  for(let i=0;i<3;i++)cd[i]=Math.max(0,cd[i]-dt);for(let i=0;i<4;i++)bumperFlash[i]=Math.max(0,bumperFlash[i]-dt);
  for(const p of pad){p.pulse=Math.max(0,p.pulse-dt);p.old=p.angle;const target=p.sources.size||p.pulse>0?-.51:.29;p.angle+=clamp(target-p.angle,-dt*10,dt*7)}
  updateBoss(dt);for(const c of coins)c.t=Math.max(0,c.t-dt);
+ if(ainCombo&&mode==='play'){
+  ainCombo.timer-=dt;
+  while(ainCombo&&ainCombo.timer<=0){
+   const st=ainCombo.step;
+   triggerAinSlash(st);
+   if(mode!=='play'||st>=2)ainCombo=null;
+   else{ainCombo.step=st+1;ainCombo.timer+=.2}
+  }
+ }else if(mode!=='play')ainCombo=null;
+ if(mode!=='play')return;
  for(const b of balls){updateBall(b,dt);if(mode!=='play')return}
  for(const s of shots){
   if(s.reflected){
@@ -1559,7 +1579,8 @@ function tick(dt){
 }
 
 function advanceEffects(dt){
- slash=Math.max(0,slash-dt);beam=Math.max(0,beam-dt);quake=Math.max(0,quake-dt);
+ beam=Math.max(0,beam-dt);quake=Math.max(0,quake-dt);
+ for(const sl of slashes)sl.life-=dt;slashes=slashes.filter(sl=>sl.life>0);
  for(const s of sparks){s.x+=s.vx*dt;s.y+=s.vy*dt;s.vy+=70*dt;s.life-=dt}sparks=sparks.filter(s=>s.life>0);
  for(const r of rings)r.life-=dt;rings=rings.filter(r=>r.life>0);
  for(const b of bolts)b.life-=dt;bolts=bolts.filter(b=>b.life>0);
@@ -1574,6 +1595,12 @@ function flipper(i){
  shaft(7,4,2,'#201c30');shaft(6,3,0,pal[0]);shaft(5,2,0,pal[1]);line(g,x,y-3,X,Y-1,pal[2],2);line(g,x+sign*8,y-2,x+dx*.72,y+dy*.72-2,pal[3]);oval(g,x,y,4,4,pal[0]);oval(g,x,y,2,2,pal[2]);box(g,x-1,y-2,2,1,pal[3]);
 }
 
+const bossBodyY=[6,5,4,0,1,4,3,2,2,4];
+function bossCenter(){
+ const impact=flinch/hitDuration,kick=reducedMotion.matches?0:5*impact*Math.cos((1-impact)*Math.PI*1.4);
+ const bob=mode==='ready'?Math.sin(decorTime*1.5)*1.5:0;
+ return [Math.round(bossX+recoilX*kick),Math.round(bossY+bob+recoilY*kick)+bossBodyY[level]];
+}
 function drawBoss(){
  const g=ctx,t=decorTime,bob=mode==='ready'?Math.sin(t*1.5)*1.5:0,impact=flinch/hitDuration;
  const kick=reducedMotion.matches?0:5*impact*Math.cos((1-impact)*Math.PI*1.4);
@@ -1816,7 +1843,25 @@ function draw(){
   g.globalAlpha=1;
  }
  for(const r of rings){const d=Math.ceil(r.r*(1-r.life/.35));g.globalAlpha=Math.max(0,r.life/.35);for(let a=0;a<50;a++){const ang=a*Math.PI/25;box(g,r.x+d*Math.cos(ang),r.y+d*Math.sin(ang),2,1,r.color)}}g.globalAlpha=1;
- if(slash>0){let d=1-slash/.48;g.globalAlpha=1-d;line(g,bossX-31+d*6,bossY+24,bossX+31,bossY-27,'#ff947c',4);line(g,bossX-28,bossY+22,bossX+33,bossY-28,'#ffe6a4',2);g.globalAlpha=1}
+ if(slashes.length){
+  const [cx,cy]=bossCenter();
+  g.save();
+  for(const sl of slashes){
+   const prog=clamp((1-sl.life/sl.maxLife)*4.8,0,1),alpha=clamp(sl.life/(sl.maxLife*.75),0,1);
+   const x1=cx+sl.ox1,y1=cy+sl.oy1,x2=x1+(sl.ox2-sl.ox1)*prog,y2=y1+(sl.oy2-sl.oy1)*prog;
+   const dx=x2-x1,dy=y2-y1,len=Math.hypot(dx,dy);
+   if(len>.5){
+    const nx=-dy/len,ny=dx/len,mx=x1+dx*.55,my=y1+dy*.55;
+    g.globalAlpha=alpha;
+    for(const [col,mult] of [['#ff5a36',1.45],['#ffb26b',.9],['#fff8d6',.42]]){
+     const hw=sl.w*mult;
+     poly(g,col,[[x1,y1],[mx+nx*hw,my+ny*hw],[x2,y2],[mx-nx*hw,my-ny*hw]]);
+    }
+    if(prog>=.45){g.globalAlpha=alpha*.9;star(g,cx,cy,Math.round(3+alpha*3),'#fff8d6')}
+   }
+  }
+  g.restore();
+ }
  for(const s of sparks)box(g,s.x,s.y,s.size,s.size,s.color);
  g.textAlign='center';g.font='bold 9px monospace';
  for(const p of points){g.fillStyle='#30273b';g.fillText(p.text,Math.round(p.x+1),Math.round(p.y+1));g.fillStyle=p.color;g.fillText(p.text,Math.round(p.x),Math.round(p.y))}
