@@ -129,7 +129,7 @@
 
 <div class="shade" id="helpPanel" hidden><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="helpTitle"><div class="eng">FIELD GUIDE</div><h2 id="helpTitle">彈珠團玩法</h2><p>編組 3 位屬性冒險者，將他們彈向各關 Boss！共 10 個不同主題的關卡與守衛等你挑戰。</p><h3>揮動彈板</h3><p>點擊戰場左右半邊，或按 <kbd>F</kbd>／<kbd>←</kbd>（左）與 <kbd>J</kbd>／<kbd>→</kbd>（右）。兩側可同時操作，等角色靠近彈板末端出手可打出不同角度。</p><h3>施放技能與自由換人</h3><p>點擊右側頭像，或按 <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> 或 <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> 施放對應站位角色的技能。共有火、冰、風、雷、土、光、暗 7 位角色，點擊「隊伍編成 / 換人」可隨時自由切換出戰陣容。</p><h3>七大屬性技能一覽</h3><p>・<b>火・艾茵</b>：對 Boss 發動三連斬並強化撞擊 3 秒。<br>・<b>冰・露米</b>：全員環繞三枚冰刃 6 秒連斬。<br>・<b>風・伊吹</b>：全員漂浮貫穿 5 秒，雙彈板中央產生龍捲風將角色直接彈向 Boss，期間持續回復隊伍 HP（共 25 HP）。<br>
 ・<b>雷・雷歐</b>：全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷。<br>
-・<b>土・泰拉</b>：全員環繞盾牌 7 秒，碰觸 Boss 攻擊可反彈傷敵，期間角色墜底傷害減少 50%。<br>・<b>光・瑟西</b>：無視護盾聖光柱，復活所有落隊隊友並 6 秒全隊增傷。<br>・<b>暗・夜彌</b>：於自身位置召喚逐漸膨脹的黑洞 5.5 秒，吸引全員繞邊旋轉攻擊 Boss。</p><h3>隊伍生命（100 HP）</h3><p>每位出戰角色被 Boss 攻擊命中（−10 HP）或單一角色落穴（−15 HP）都會直接扣除隊伍 HP；全隊落下時只要 HP 仍大於 0 即可再次發射，HP 歸零則挑戰失敗。過關保留得分並回滿 HP；手動跳關則從 0 分重新挑戰該關。</p><button id="closeHelp" class="main">回到戰場</button></div></div>
+・<b>土・泰拉</b>：全員環繞盾牌 7 秒，碰觸 Boss 攻擊可反彈傷敵，期間角色墜底傷害減少 50%。<br>・<b>光・瑟西</b>：無視護盾聖光柱，復活所有落隊隊友，即時回復 15 HP 並使 6 秒內全隊受到傷害減少 30%。<br>・<b>暗・夜彌</b>：於自身位置召喚逐漸膨脹的黑洞 5.5 秒，吸引全員繞邊旋轉攻擊 Boss。</p><h3>隊伍生命（100 HP）</h3><p>每位出戰角色被 Boss 攻擊命中（−10 HP）或單一角色落穴（−15 HP）都會直接扣除隊伍 HP；全隊落下時只要 HP 仍大於 0 即可再次發射，HP 歸零則挑戰失敗。過關保留得分並回滿 HP；手動跳關則從 0 分重新挑戰該關。</p><button id="closeHelp" class="main">回到戰場</button></div></div>
 
 <div class="shade" id="rosterPanel" hidden><div class="dialog wide" role="dialog" aria-modal="true" aria-labelledby="rosterTitle"><div class="eng">PARTY FORMATION</div><h2 id="rosterTitle">小隊編成（選擇 3 位出戰）</h2><p class="fine">先點選上方想替換的站位，再點選下方角色即可換人（若角色已在隊中會自動互換站位）。</p><div class="slots-bar" id="slotsBar"></div><div class="roster-grid" id="rosterGrid"></div><div class="modal-actions"><button type="button" id="randomParty" class="sub">隨機組隊</button><button type="button" id="closeRoster" class="main">完成編成</button></div></div></div>
 
@@ -162,7 +162,7 @@ const heroes=[
  {id:2,name:'伊吹',elem:'風',enElem:'WIND',deep:'#0c3326',skill:'流風穿行',cd:16,color:'#92efbd',bg:'#29483e',border:'#4c6b60',cutin:'assets/cutin/hero_2_ibuki.png',hint:'全員無重力貫穿 Boss 5 秒並持續回復隊伍 HP（共 +25），彈板間產生龍捲風將角色撞向 Boss'},
  {id:3,name:'雷歐',elem:'雷',enElem:'VOLT',deep:'#382a08',skill:'迅雷連鎖',cd:10,color:'#ffe066',bg:'#443a20',border:'#7a6734',cutin:'assets/cutin/hero_3_leo.png',hint:'全員降下連鎖落雷，4.5 秒內撞擊水晶觸發落雷'},
  {id:4,name:'泰拉',elem:'土',enElem:'EARTH',deep:'#38210f',skill:'磐岩巨盾',cd:14,color:'#e0a972',bg:'#423124',border:'#785942',cutin:'assets/cutin/hero_4_terra.png',hint:'重擊 Boss 並為全員環繞 7 秒盾牌，可反彈 Boss 攻擊並使技能期間角色墜底傷害減少 50%'},
- {id:5,name:'瑟西',elem:'光',enElem:'LIGHT',deep:'#3a2d0a',skill:'聖星輝光',cd:15,color:'#fff0a0',bg:'#453f29',border:'#82764f',cutin:'assets/cutin/hero_5_circe.png',hint:'無視護盾聖光柱，復活所有落隊隊友並 6 秒全隊增傷'},
+ {id:5,name:'瑟西',elem:'光',enElem:'LIGHT',deep:'#3a2d0a',skill:'聖星輝光',cd:15,color:'#fff0a0',bg:'#453f29',border:'#82764f',cutin:'assets/cutin/hero_5_circe.png',hint:'無視護盾聖光柱，復活所有落隊隊友並即時回復 15 HP，6 秒內全隊受傷減少 30%'},
  {id:6,name:'夜彌',elem:'暗',enElem:'DARK',deep:'#220c3b',skill:'幽影噬星',cd:13,color:'#c99eff',bg:'#36234a',border:'#68488c',cutin:'assets/cutin/hero_6_yami.png',hint:'在夜彌位置召喚 5.5 秒膨脹黑洞，牽引全員環繞黑洞旋轉撞擊 Boss'}
 ];
 const cutInImgs=heroes.map(h=>{const img=new Image();img.src=h.cutin;if(img.decode)img.decode().catch(()=>{});return img});
@@ -1147,7 +1147,6 @@ function addPoints(p,x,y,text,col='#ffe5a6'){score+=p;if(text)points.push({x,y,l
 
 function hurt(dmg,x,y,ignoreShield=false,allowEcho=false){
  if(mode!=='play')return;
- if(lightTime>0)dmg=Math.round(dmg*1.25);
  const blocked=shield&&!ignoreShield;
  dmg=Math.min(hp,Math.max(1,blocked?Math.ceil(dmg*.35):dmg));
  hp-=dmg;
@@ -1159,11 +1158,20 @@ function hurt(dmg,x,y,ignoreShield=false,allowEcho=false){
 }
 function damagePlayer(dmg,x,y,reason){
  if(mode!=='play'||playerHp<=0)return;
+ const shielded=lightTime>0;
+ if(shielded){
+  dmg=Math.max(1,Math.floor(dmg*.7));
+  ripple(clamp(x,18,W-18),clamp(y,18,H-18),'#fff0a0',15);
+  if(reason){
+   if(reason.includes('(磐岩減傷)'))reason=reason.replace('(磐岩減傷)','(磐岩+聖輝減傷)');
+   else reason+='(聖輝減傷)';
+  }
+ }
  const actual=Math.min(playerHp,dmg);
  playerHp-=actual;
  playerHurtFlash=.26;
  quake=Math.max(quake,.16);
- addPoints(0,clamp(x,22,W-22),clamp(y,20,H-16),'−'+actual+' HP','#ff859d');
+ addPoints(0,clamp(x,22,W-22),clamp(y,20,H-16),'−'+actual+' HP',shielded?'#ffe89c':'#ff859d');
  if(playerHp<=0){
   playerHp=0;mode='over';clearCutIn();remember();beep(160,.3,'triangle',.08,55);
   dialog('GAME OVER','小隊力竭撤退',(reason?reason+'導致隊伍 HP 歸零。':'隊伍 HP 歸零。')+'本次得分 '+score.toLocaleString()+'。','重新挑戰本關');
@@ -1173,12 +1181,12 @@ function damagePlayer(dmg,x,y,reason){
  note((reason?reason+' ':'')+'−'+actual+' HP',.8);
  sync();
 }
-function healPlayer(amount){
+function healPlayer(amount,anchorHeroId=2){
  if(mode!=='play'||playerHp<=0||playerHp>=playerMaxHp)return;
  const gain=Math.min(amount,playerMaxHp-playerHp);
  playerHp+=gain;
  playerHealFlash=.26;
- const target=balls.find(b=>b.alive&&b.id===2)||balls.find(b=>b.alive);
+ const target=balls.find(b=>b.alive&&b.id===anchorHeroId)||balls.find(b=>b.alive);
  if(target){
   points.push({x:clamp(target.x,22,W-22),y:clamp(target.y-10,20,H-20),life:.65,text:'+'+gain+' HP',color:'#8af3ce'});
   burst(target.x,target.y,'#8af3ce',4);
@@ -1242,7 +1250,7 @@ function executeSkillEffect(slot,heroId){
   for(const b of balls){if(b.alive)ripple(b.x,b.y,'#e0a972',18)}
   hurt(30,bossX,bossY);
  }else if(heroId===5){
-  // Light 瑟西: Astral Radiance (shield-piercing beam + revive fallen allies + 6s radiant boost)
+  // Light 瑟西: Astral Radiance (shield-piercing beam + revive fallen allies + +15 HP heal + 6s 30% damage reduction)
   lightTime=6;beam=.56;
   ripple(bossX,bossY,'#fff2a6',34);
   let revived=0;
@@ -1252,8 +1260,10 @@ function executeSkillEffect(slot,heroId){
     ripple(b.x,b.y,'#fff6b8',22);burst(b.x,b.y,'#fff3a8',10);revived++;
    }else{ripple(b.x,b.y,'#fff0a6',15)}
   }
+  healPlayer(15,5);
   hurt(revived>0?38:64,bossX,bossY,true);
-  if(revived>0)note('聖光復甦！復活 '+revived+' 名隊友',1.5);
+  if(revived>0)note('聖光復甦！復活 '+revived+' 名隊友 · HP +15',1.5);
+  else note('聖星輝光！HP +15 · 受傷減免 30%',1.4);
  }else if(heroId===6){
   // Dark 夜彌: Expanding Black Hole at Yami's position
   const yami=balls.find(b=>b.id===6)||balls[slot];
