@@ -5,9 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#141020">
 <title>星落彈珠團｜Star Flipper</title>
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <style>
 :root{color-scheme:dark;--ink:#f6f1ff;--muted:#b5a9c8;--dim:#9d91b1;--mint:#8af3ce;--gold:#ffda87;--edge:#483952;--panel:#211a2e;--mono:ui-monospace,Consolas,"Courier New",monospace;--sans:"Microsoft JhengHei","PingFang TC",system-ui,sans-serif}
-*{box-sizing:border-box}html{min-height:100%;background:#151020}body{margin:0;color:var(--ink);font:16px/1.4 var(--sans);min-height:100svh;position:relative;isolation:isolate}button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}button:disabled{cursor:default}canvas{image-rendering:pixelated}button,h1,h2,h3,p{margin:0}button{touch-action:manipulation}#night{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}.shell{width:min(1176px,93%);margin:auto;padding:0 0 22px}.mast{display:flex;align-items:center;justify-content:space-between;min-height:86px;border-bottom:1px solid #65517370;margin-bottom:clamp(18px,3.6vh,38px)}.brand,.tools,.group-title,.hud-top,.record-line,.heart-row,.modal-head,.vitals{display:flex;align-items:center}.brand{gap:14px}.brand canvas{width:46px;height:46px}.brand h1{font-size:27px;letter-spacing:.08em;font-weight:900;line-height:1.25;text-shadow:2px 2px #40304e}.eng{font:700 11px/1.35 var(--mono);letter-spacing:.18em;color:#b8a4ce}.brand .eng{color:var(--mint);letter-spacing:.25em;font-size:10px;margin-top:3px}.tools{gap:9px}.tool,.square,.mini-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #51435e;background:#241c31;padding:8px 13px;border-radius:5px;font-size:13px;font-weight:700}.mini-btn{margin-left:auto;padding:4px 9px;font-size:12px;gap:5px;color:var(--mint);border-color:#53736b;background:#202e30}.tool:hover,.square:hover,.keybutton:hover,.mini-btn:hover{background:#382944;border-color:#a58bb6}.mini-btn:hover{background:#294142;border-color:var(--mint)}.icon{width:16px;height:16px;display:inline-block;vertical-align:middle;fill:currentColor}.layout{display:grid;grid-template-columns:minmax(185px,235px) minmax(312px,470px) minmax(205px,253px);justify-content:center;gap:clamp(14px,2.1vw,30px);align-items:start}.rail{display:grid;gap:20px}.group-title{display:flex;gap:9px;margin:0 0 10px;color:var(--gold)}.group-title h2{font-size:19px;letter-spacing:.04em;color:var(--ink)}.group-title .eng{margin-left:auto;font-size:10px;color:#aa96ba;letter-spacing:.1em}.group-title .icon{width:18px;height:18px}
+*{box-sizing:border-box}html{min-height:100%;background:#151020}body{margin:0;color:var(--ink);font:16px/1.4 var(--sans);min-height:100svh;position:relative;isolation:isolate}button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}button:disabled{cursor:default}canvas{image-rendering:pixelated}button,h1,h2,h3,p{margin:0}button{touch-action:manipulation}#night{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}.shell{width:min(1176px,93%);margin:auto;padding:0 0 22px}.mast{display:flex;align-items:center;justify-content:space-between;min-height:86px;border-bottom:1px solid #65517370;margin-bottom:clamp(18px,3.6vh,38px)}.brand,.tools,.group-title,.hud-top,.record-line,.heart-row,.modal-head,.vitals{display:flex;align-items:center}.brand{gap:14px}.brand .brand-logo{width:46px;height:46px;display:block;flex-shrink:0;filter:drop-shadow(0 2px 8px #8af3ce38)}.brand h1{font-size:27px;letter-spacing:.08em;font-weight:900;line-height:1.25;text-shadow:2px 2px #40304e}.eng{font:700 11px/1.35 var(--mono);letter-spacing:.18em;color:#b8a4ce}.brand .eng{color:var(--mint);letter-spacing:.25em;font-size:10px;margin-top:3px}.tools{gap:9px}.tool,.square,.mini-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #51435e;background:#241c31;padding:8px 13px;border-radius:5px;font-size:13px;font-weight:700}.sound-ctl{display:inline-flex;align-items:center;border:1px solid #51435e;background:#241c31;border-radius:5px;overflow:hidden;transition:border-color .15s}.sound-ctl:hover{border-color:#a58bb6}.sound-ctl .tool{border:0;border-radius:0;background:transparent}.sound-ctl .tool:hover{background:#382944}.vol-wrap{display:inline-flex;align-items:center;gap:6px;padding:0 10px 0 8px;border-left:1px solid #483a58}.vol-wrap[hidden]{display:none}.vol-slider{-webkit-appearance:none;appearance:none;width:74px;height:5px;border-radius:999px;background:linear-gradient(90deg,var(--mint) 0 var(--vol,80%),#473957 var(--vol,80%) 100%);outline:none;cursor:pointer;margin:0}.vol-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:13px;height:13px;border-radius:50%;background:var(--gold);border:1.5px solid #1b1427;box-shadow:0 0 6px #ffda8780;cursor:pointer}.vol-slider::-moz-range-thumb{width:13px;height:13px;border-radius:50%;background:var(--gold);border:1.5px solid #1b1427;box-shadow:0 0 6px #ffda8780;cursor:pointer}.vol-slider:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.vol-pct{font:700 11px var(--mono);color:var(--mint);min-width:30px;text-align:right;font-variant-numeric:tabular-nums}.mini-btn{margin-left:auto;padding:4px 9px;font-size:12px;gap:5px;color:var(--mint);border-color:#53736b;background:#202e30}.tool:hover,.square:hover,.keybutton:hover,.mini-btn:hover{background:#382944;border-color:#a58bb6}.mini-btn:hover{background:#294142;border-color:var(--mint)}.icon{width:16px;height:16px;display:inline-block;vertical-align:middle;fill:currentColor}.layout{display:grid;grid-template-columns:minmax(185px,235px) minmax(312px,470px) minmax(205px,253px);justify-content:center;gap:clamp(14px,2.1vw,30px);align-items:start}.rail{display:grid;gap:20px}.group-title{display:flex;gap:9px;margin:0 0 10px;color:var(--gold)}.group-title h2{font-size:19px;letter-spacing:.04em;color:var(--ink)}.group-title .eng{margin-left:auto;font-size:10px;color:#aa96ba;letter-spacing:.1em}.group-title .icon{width:18px;height:18px}
 .map{display:grid;gap:8px;max-height:clamp(260px,43vh,396px);overflow-y:auto;padding-right:4px;scrollbar-width:thin;scrollbar-color:#685378 #1a1425}
 .map::-webkit-scrollbar{width:6px}.map::-webkit-scrollbar-track{background:#1a1425;border-radius:3px}.map::-webkit-scrollbar-thumb{background:#685378;border-radius:3px}
 .stop{position:relative;width:100%;text-align:left;min-height:60px;display:grid;grid-template-columns:48px 1fr 16px;align-items:center;gap:9px;padding:7px 9px;background:#211a2cf2;border:1px solid #483950;border-radius:5px;transition:border-color .15s,background .15s}
@@ -45,7 +49,7 @@
 .mobile-stage-btn{display:inline-flex;align-items:center;gap:5px;background:#241c31;border:1px solid #564566;border-radius:4px;padding:3px 7px;font-size:12px}
 @media(min-width:790px) and (max-height:850px){.layout{grid-template-columns:minmax(180px,225px) minmax(300px,min(48vw,calc((100svh - 235px)*.826))) minmax(192px,240px)}.mast{min-height:69px;margin-bottom:20px}.rail{gap:16px}}
 @media(min-width:790px) and (max-width:1000px){.shell{width:96%}.layout{grid-template-columns:minmax(164px,.8fr) minmax(300px,1.65fr) minmax(178px,.85fr);gap:12px}.stop{grid-template-columns:38px 1fr 13px;gap:7px}.spot{width:38px;height:38px}.hero{grid-template-columns:44px 1fr auto;gap:5px}.hero canvas{width:44px;height:44px}}
-@media(max-width:789px){body{overflow-x:hidden}.shell{width:min(100%,495px);padding:0 max(7px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(7px,env(safe-area-inset-left))}.mast{min-height:45px;margin:0 0 4px;padding-top:env(safe-area-inset-top)}.brand{gap:7px}.brand canvas{width:31px;height:31px}.brand h1{font-size:18px}.brand .eng{font-size:8px;letter-spacing:.16em;margin:0}.tools{gap:5px}.tool{height:32px;width:34px;padding:0}.tool span{display:none}.layout{display:flex;flex-direction:column;gap:5px;align-items:stretch}.rail.left,.rail .stats,.right .group-title{display:none}.right{display:block}.mobile-hud{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;min-height:26px}.mobile-hud .st{font:700 11px var(--mono);color:var(--mint)}.mobile-hud .pts{font:700 12px var(--mono);color:var(--gold);margin-left:auto;margin-right:0}.machine{width:min(100%,calc((100svh - 207px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .826 + 10px));min-width:min(100%,238px);align-self:center;padding:3px;border-width:1px;border-radius:5px}.hud{padding:4px 6px 5px}.boss-title{font-size:13px}.hud-top{gap:5px}.pause{height:22px;width:24px}.hp-track{margin-top:3px;height:4px}.command{height:32px;font-size:14px}.party{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding-top:7px}.hero{grid-template-columns:32px minmax(0,1fr);gap:3px;padding:9px 3px 6px 1px;min-height:54px}.hero canvas{width:32px;height:38px;object-fit:contain}.hero strong{font-size:12.5px}.hero .elem{font-size:9px;padding:1px 3px}.skill-name{font-size:10.5px;line-height:1.25;margin:1px 0 2px}.status{font-size:9px;line-height:1.1;letter-spacing:.03em;min-height:11px}.ready-badge{top:-8px;font-size:9px;padding:2px 4px;letter-spacing:.02em}.start-prompt{font-size:clamp(14px,4.2vw,18px);padding:6px 12px;letter-spacing:.1em}.cutin-art-wrap{width:84%;height:90%;right:-1%}.cutin-footer{bottom:5%;gap:7px}.cutin-ring{width:48px;height:48px}.cutin-skill{font-size:clamp(16px,5.2vw,22px)}.hero .key{display:none}.hearts .icon{width:13px;height:13px}.glass{padding:8px}.dialog{padding:15px}.roster-grid{grid-template-columns:1fr}.shell:has(.mobile-hud){padding-top:1px}}
+@media(max-width:789px){body{overflow-x:hidden}.shell{width:min(100%,495px);padding:0 max(7px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(7px,env(safe-area-inset-left))}.mast{min-height:45px;margin:0 0 4px;padding-top:env(safe-area-inset-top)}.brand{gap:7px}.brand .brand-logo{width:31px;height:31px}.brand h1{font-size:18px}.brand .eng{font-size:8px;letter-spacing:.16em;margin:0}.tools{gap:5px}.tool{height:32px;width:34px;padding:0}.tool span{display:none}.sound-ctl{height:32px}.vol-wrap{padding:0 6px;gap:0}.vol-slider{width:50px}.vol-pct{display:none}.layout{display:flex;flex-direction:column;gap:5px;align-items:stretch}.rail.left,.rail .stats,.right .group-title{display:none}.right{display:block}.mobile-hud{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;min-height:26px}.mobile-hud .st{font:700 11px var(--mono);color:var(--mint)}.mobile-hud .pts{font:700 12px var(--mono);color:var(--gold);margin-left:auto;margin-right:0}.machine{width:min(100%,calc((100svh - 207px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .826 + 10px));min-width:min(100%,238px);align-self:center;padding:3px;border-width:1px;border-radius:5px}.hud{padding:4px 6px 5px}.boss-title{font-size:13px}.hud-top{gap:5px}.pause{height:22px;width:24px}.hp-track{margin-top:3px;height:4px}.command{height:32px;font-size:14px}.party{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding-top:7px}.hero{grid-template-columns:32px minmax(0,1fr);gap:3px;padding:9px 3px 6px 1px;min-height:54px}.hero canvas{width:32px;height:38px;object-fit:contain}.hero strong{font-size:12.5px}.hero .elem{font-size:9px;padding:1px 3px}.skill-name{font-size:10.5px;line-height:1.25;margin:1px 0 2px}.status{font-size:9px;line-height:1.1;letter-spacing:.03em;min-height:11px}.ready-badge{top:-8px;font-size:9px;padding:2px 4px;letter-spacing:.02em}.start-prompt{font-size:clamp(14px,4.2vw,18px);padding:6px 12px;letter-spacing:.1em}.cutin-art-wrap{width:84%;height:90%;right:-1%}.cutin-footer{bottom:5%;gap:7px}.cutin-ring{width:48px;height:48px}.cutin-skill{font-size:clamp(16px,5.2vw,22px)}.hero .key{display:none}.hearts .icon{width:13px;height:13px}.glass{padding:8px}.dialog{padding:15px}.roster-grid{grid-template-columns:1fr}.shell:has(.mobile-hud){padding-top:1px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
 .command[hidden],.flipstrip[hidden]{display:none}.flipstrip{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#191422}.keybutton{display:flex;align-items:center;justify-content:center;gap:6px;height:43px;border:0;border-top:2px solid #577976;background:#2b393c;color:#bfeada;font-size:13px;font-weight:700;touch-action:none;user-select:none}.keybutton:last-child{background:#3f2c3c;color:#f7c1d3;border-color:#836279}.keybutton.active{filter:brightness(1.45)}.keybutton kbd{height:21px;min-width:21px}.playing{touch-action:none}
 @media(max-width:789px){.machine{width:min(100%,calc((100svh - 261px - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .826 + 10px))}.player-hud{padding:4px 6px;gap:6px}.player-tag{font-size:9.5px;padding:1px 4px}.player-hp-track{height:6px}.player-hp-num{font-size:10.5px;min-width:50px}.keybutton{height:32px}.keybutton kbd{display:none}}
@@ -117,7 +121,7 @@
 <body>
 <canvas id="night" aria-hidden="true"></canvas>
 <div class="shell">
-<header class="mast"><div class="brand"><canvas id="logo" width="32" height="32" aria-hidden="true"></canvas><div><h1>星落彈珠團</h1><div class="eng" lang="en">STAR FLIPPER</div></div></div><div class="tools"><button class="tool" id="rosterBtn" aria-label="隊伍編成"><i data-icon="party"></i><span>隊伍編成</span></button><button class="tool" id="sound" aria-pressed="true" aria-label="關閉音效"></button><button class="tool" id="help" aria-label="查看玩法"><i data-icon="book"></i><span>遊戲玩法</span></button></div></header>
+<header class="mast"><div class="brand"><svg id="logo" class="brand-logo" viewBox="0 0 64 64" width="46" height="46" fill="none" aria-hidden="true"><defs><radialGradient id="lg-bg" cx="38%" cy="32%" r="76%"><stop offset="0%" stop-color="#332459"/><stop offset="55%" stop-color="#1e1535"/><stop offset="100%" stop-color="#120d21"/></radialGradient><linearGradient id="lg-rim" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffda87"/><stop offset="50%" stop-color="#8af3ce"/><stop offset="100%" stop-color="#5c4678"/></linearGradient><linearGradient id="lg-tail-outer" x1="7" y1="56" x2="40" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#8af3ce" stop-opacity="0"/><stop offset="45%" stop-color="#8af3ce" stop-opacity="0.34"/><stop offset="100%" stop-color="#a8ffe2" stop-opacity="0.72"/></linearGradient><linearGradient id="lg-tail-mid" x1="10" y1="53" x2="41" y2="23" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffda87" stop-opacity="0"/><stop offset="48%" stop-color="#8af3ce" stop-opacity="0.65"/><stop offset="100%" stop-color="#ffda87" stop-opacity="0.95"/></linearGradient><linearGradient id="lg-tail-core" x1="15" y1="48" x2="41" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#fff8d6" stop-opacity="0"/><stop offset="55%" stop-color="#fff6cf" stop-opacity="0.8"/><stop offset="100%" stop-color="#ffffff" stop-opacity="1"/></linearGradient><radialGradient id="lg-marble" cx="32%" cy="28%" r="72%"><stop offset="0%" stop-color="#e6fff7"/><stop offset="22%" stop-color="#8af3ce"/><stop offset="52%" stop-color="#42b8b4"/><stop offset="80%" stop-color="#3a3480"/><stop offset="100%" stop-color="#1d1542"/></radialGradient><linearGradient id="lg-swirl" x1="25" y1="15" x2="52" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffda87" stop-opacity="0.9"/><stop offset="50%" stop-color="#fff3b8" stop-opacity="0.72"/><stop offset="100%" stop-color="#c7ffea" stop-opacity="0.18"/></linearGradient><radialGradient id="lg-star" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fffbe0"/><stop offset="55%" stop-color="#ffda87"/><stop offset="100%" stop-color="#f5a84b"/></radialGradient><clipPath id="lg-badge-clip"><rect x="2" y="2" width="60" height="60" rx="14"/></clipPath><clipPath id="lg-clip"><circle cx="39" cy="25" r="15.5"/></clipPath></defs><rect x="2" y="2" width="60" height="60" rx="14" fill="url(#lg-bg)"/><g clip-path="url(#lg-badge-clip)"><path d="M-4 37C10 14 34 6 58 10" stroke="#7d64a8" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="3 3"/><path d="M12 61C28 53 45 48 64 51" stroke="#8af3ce" stroke-opacity="0.16" stroke-width="1.2"/><path d="M6 56C14 45 23 32 32 18L47 33C33 42 20 50 7 56Z" fill="url(#lg-tail-outer)"/><path d="M9 54C18 44 26 33 34 21L44 31C32 40 21 48 10 54Z" fill="url(#lg-tail-mid)"/><path d="M14 49C22 41 29 33 36 24L41 29C32 36 23 44 15 49Z" fill="url(#lg-tail-core)"/><path d="M13 43C20 35 27 27 33 19" stroke="#9bf8d8" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/><path d="M21 52C28 46 35 40 42 35" stroke="#ffda87" stroke-opacity="0.5" stroke-width="1.3" stroke-linecap="round"/><path d="M20 42L21.1 44.9L24 46L21.1 47.1L20 50L18.9 47.1L16 46L18.9 44.9Z" fill="#ffda87"/><path d="M12 50L12.7 51.8L14.5 52.5L12.7 53.2L12 55L11.3 53.2L9.5 52.5L11.3 51.8Z" fill="#a8ffe2" opacity="0.9"/><circle cx="27.5" cy="44.5" r="1.35" fill="#fff4c2" opacity="0.9"/><circle cx="17.5" cy="39.5" r="1.1" fill="#8af3ce" opacity="0.85"/><circle cx="8.5" cy="48.5" r="0.95" fill="#ffda87" opacity="0.75"/><circle cx="39" cy="25" r="17.5" fill="#8af3ce" fill-opacity="0.16"/><circle cx="39" cy="25" r="15.5" fill="url(#lg-marble)"/><g clip-path="url(#lg-clip)"><path d="M24 29C28 21 35 16 44 15C49 14.5 54 17.5 55 21C50 18.5 44 19 39 23C34 27 31 33 32 39C27 37 23 33 24 29Z" fill="url(#lg-swirl)"/><path d="M29 37C35 33 43 31 51 33C49 38 42 41 35 40C32 39.5 30 38.5 29 37Z" fill="#ffda87" fill-opacity="0.24"/><circle cx="39" cy="25" r="8" fill="#ffda87" fill-opacity="0.22"/><path d="M39 17.8L41.1 22.9L46.2 25L41.1 27.1L39 32.2L36.9 27.1L31.8 25L36.9 22.9Z" fill="url(#lg-star)"/><circle cx="39" cy="25" r="2.1" fill="#ffffff"/><path d="M27.8 22.2C28.8 16.5 33.8 12.2 39.8 12.1" stroke="#ffffff" stroke-opacity="0.88" stroke-width="2.5" stroke-linecap="round"/><circle cx="30.8" cy="17.5" r="1.45" fill="#ffffff" fill-opacity="0.95"/><path d="M47 34.5C44.5 37.2 40.5 38.5 36.8 38" stroke="#9bf8d8" stroke-opacity="0.55" stroke-width="1.4" stroke-linecap="round"/></g><circle cx="39" cy="25" r="15.5" stroke="#c8fff0" stroke-opacity="0.72" stroke-width="1.15"/><path d="M14 13L15.1 16.4L18.5 17.5L15.1 18.6L14 22L12.9 18.6L9.5 17.5L12.9 16.4Z" fill="#ffda87"/><path d="M51 47L51.8 49.4L54.2 50.2L51.8 51L51 53.4L50.2 51L47.8 50.2L50.2 49.4Z" fill="#8af3ce"/><circle cx="21.5" cy="11.5" r="1.1" fill="#ffffff" opacity="0.8"/><circle cx="53.5" cy="13.5" r="1.0" fill="#ffda87" opacity="0.8"/></g><rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#lg-rim)" stroke-width="2"/></svg><div><h1>星落彈珠團</h1><div class="eng" lang="en">STAR FLIPPER</div></div></div><div class="tools"><button class="tool" id="rosterBtn" aria-label="隊伍編成"><i data-icon="party"></i><span>隊伍編成</span></button><div class="sound-ctl" id="soundCtl"><button class="tool" id="sound" aria-pressed="true" aria-label="關閉聲音"></button><div class="vol-wrap" id="volWrap"><input type="range" id="volSlider" class="vol-slider" min="0" max="100" step="5" value="80" aria-label="調整音量"><span class="vol-pct" id="volPct">80%</span></div></div><button class="tool" id="help" aria-label="查看玩法"><i data-icon="book"></i><span>遊戲玩法</span></button></div></header>
 <main class="layout">
 <aside class="rail left"><section><div class="group-title"><i data-icon="map"></i><h2>冒險關卡</h2><span class="eng">10 STAGES</span></div><div class="map" id="map"></div></section>
 <section><div class="group-title"><i data-icon="keys"></i><h2>操作指南</h2></div><div class="box guide"><div class="row fine"><span>左彈板</span><span class="keys-group"><kbd>F</kbd><kbd>←</kbd></span></div><div class="row fine"><span>右彈板</span><span class="keys-group"><kbd>J</kbd><kbd>→</kbd></span></div><div class="row fine top"><span>角色技能</span><span class="keys-stack"><span class="keys-group"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></span><span class="keys-group"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd></span></span></div><div class="sep"></div><p>點擊關卡可自由挑選挑戰，點擊「換人」可隨時從 7 位屬性英雄中編組 3 人出戰。</p></div></section></aside>
@@ -180,9 +184,6 @@ function oval(g,x,y,rx,ry,c){if(ry<=0)return;for(let j=-ry;j<=ry;j++){let span=M
 function star(g,x,y,r,c){box(g,x-r,y,2*r+1,1,c);box(g,x,y-r,1,2*r+1,c);if(r>=4)box(g,x-1,y-1,3,3,c)}
 function seed(n){return ()=>{n=(Math.imul(n,1664525)+1013904223)>>>0;return n/4294967296}}
 function mix(a,b,k){k=clamp(k,0,1);const A=parseInt(a.slice(1),16),B=parseInt(b.slice(1),16);return '#'+[16,8,0].map(n=>Math.round(((A>>n)&255)*(1-k)+((B>>n)&255)*k).toString(16).padStart(2,'0')).join('')}
-
-function emblem(){const g=$('logo').getContext('2d');[[1,20,9],[4,25,7],[10,27,5]].forEach(([x,y,w])=>box(g,x,y,w,2,'#796999'));line(g,2,23,12,13,'#88d8c4',2);line(g,7,26,16,17,'#55998c',2);const shape=[[18,1],[21,9],[28,7],[26,14],[31,17],[24,20],[24,25],[18,23],[15,30],[12,22],[6,21],[11,15],[9,10],[15,10]];poly(g,'#685077',shape.map(([x,y])=>[x+1,y+1]));poly(g,'#91efd0',shape);poly(g,'#428c88',[[18,4],[19,15],[28,17],[20,19],[15,27],[16,17],[9,20],[15,14]]);poly(g,'#fff2bd',[[18,8],[20,13],[24,16],[19,17],[17,21],[16,17],[12,15],[16,13]]);star(g,28,4,2,'#ffdf99')}
-emblem();
 
 function heroArt(id){
  const c=canvas(36,36),g=c.getContext('2d'),edge='#272038';
@@ -872,8 +873,12 @@ function startCutIn(slot,heroId){
 function readBest(){try{return Math.max(0,Number(localStorage.getItem('starfall.pinball.best'))||0)}catch{return 0}}
 function readCleared(){try{const arr=JSON.parse(localStorage.getItem('starfall.pinball.cleared')||'[]');return new Set(arr.filter(n=>Number.isInteger(n)&&n>=0&&n<levels.length))}catch{return new Set()}}
 function readParty(){try{const arr=JSON.parse(localStorage.getItem('starfall.pinball.party')||'[]');if(Array.isArray(arr)&&arr.length===3&&new Set(arr).size===3&&arr.every(n=>Number.isInteger(n)&&n>=0&&n<heroes.length))return arr}catch{}return [0,1,2]}
+function readSound(){try{const v=localStorage.getItem('starfall.pinball.sound');return v===null?true:v!=='0'}catch{return true}}
+function readVol(){try{const raw=localStorage.getItem('starfall.pinball.vol');if(raw===null)return 80;const n=Math.round(Number(raw));return Number.isFinite(n)?clamp(n,0,100):80}catch{return 80}}
 function saveCleared(){try{localStorage.setItem('starfall.pinball.cleared',JSON.stringify([...cleared]))}catch{}}
 function saveParty(){try{localStorage.setItem('starfall.pinball.party',JSON.stringify(partyIds))}catch{}}
+function saveSound(){try{localStorage.setItem('starfall.pinball.sound',soundOn?'1':'0')}catch{}}
+function saveVol(){try{localStorage.setItem('starfall.pinball.vol',String(soundVol))}catch{}}
 
 const playerMaxHp=100,shotDamage=10,fallDamage=15,windDuration=5,windHealInterval=1,windHealAmount=5,earthDuration=7;
 let best=readBest(),cleared=readCleared(),partyIds=readParty(),selectedSlot=0;
@@ -1000,9 +1005,513 @@ $('randomParty').onclick=()=>{
  applyPartyChange(new Set([0,1,2]));
 };
 
-let soundOn=true,audio=null;
-function wakeAudio(){if(!soundOn)return;try{if(!audio){const AC=window.AudioContext||window.webkitAudioContext;if(AC)audio=new AC()}if(audio?.state==='suspended')audio.resume().catch(()=>{})}catch{}}
-function beep(f=440,d=.08,type='square',vol=.032,end=f){if(!soundOn||!audio||audio.state!=='running')return;try{let t=audio.currentTime,o=audio.createOscillator(),g=audio.createGain();o.type=type;o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(Math.max(35,end),t+d);g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(audio.destination);o.start(t);o.stop(t+d+.008)}catch{}}
+let soundOn=readSound(),soundVol=readVol(),audio=null;
+let masterGain=null,masterLimiter=null,sfxMaster=null;
+let bgmMaster=null,bgmFilter=null,bgmComp=null,bgmBus=null,bgmDelay=null,bgmDelayWet=null,noiseBuf=null;
+let bgmTimer=null,bgmStep=0,bgmNextTime=0,bgmStage=0,lastBgmMood='';
+
+const midiToHz=m=>440*Math.pow(2,(m-69)/12);
+const volCurve=v=>v<=0?0:Math.pow(clamp(v,0,100)/100,1.3);
+
+function initAudioGraph(){
+ if(!audio||masterGain)return;
+ masterLimiter=audio.createDynamicsCompressor();masterLimiter.threshold.value=-3;masterLimiter.knee.value=6;masterLimiter.ratio.value=12;masterLimiter.attack.value=.003;masterLimiter.release.value=.08;masterLimiter.connect(audio.destination);
+ masterGain=audio.createGain();masterGain.gain.value=soundOn?volCurve(soundVol):0;masterGain.connect(masterLimiter);
+ sfxMaster=audio.createGain();sfxMaster.gain.value=3.6;sfxMaster.connect(masterGain);
+ bgmMaster=audio.createGain();bgmMaster.gain.value=0;bgmMaster.connect(masterGain);
+ bgmFilter=audio.createBiquadFilter();bgmFilter.type='lowpass';bgmFilter.frequency.value=18000;bgmFilter.Q.value=.7;bgmFilter.connect(bgmMaster);
+ bgmComp=audio.createDynamicsCompressor();bgmComp.threshold.value=-12;bgmComp.knee.value=16;bgmComp.ratio.value=3;bgmComp.attack.value=.008;bgmComp.release.value=.15;bgmComp.connect(bgmFilter);
+ bgmBus=audio.createGain();bgmBus.gain.value=1;bgmBus.connect(bgmComp);
+ bgmDelay=audio.createDelay(1);bgmDelay.delayTime.value=.24;
+ const df=audio.createBiquadFilter();df.type='lowpass';df.frequency.value=2600;
+ const fb=audio.createGain();fb.gain.value=.22;
+ bgmDelayWet=audio.createGain();bgmDelayWet.gain.value=.16;
+ bgmDelay.connect(df);df.connect(fb);fb.connect(bgmDelay);df.connect(bgmDelayWet);bgmDelayWet.connect(bgmBus);
+ const sr=audio.sampleRate||44100,len=Math.max(1,Math.floor(sr*.6));
+ noiseBuf=audio.createBuffer(1,len,sr);
+ const ch=noiseBuf.getChannelData(0);for(let i=0;i<len;i++)ch[i]=Math.random()*2-1;
+}
+
+function playTone(t,midi,dur,cfg){
+ if(!audio||!bgmBus||midi<=0)return;
+ const d=Math.max(.03,dur),hz=midiToHz(midi),vol=Math.max(.002,cfg.vol||.08);
+ const atk=Math.min(cfg.attack||.008,d*.35),rel=Math.max(t+atk+.01,t+d);
+ const f=audio.createBiquadFilter();f.type='lowpass';f.frequency.setValueAtTime(Math.max(120,cfg.cut||3200),t);f.Q.value=cfg.q||.9;
+ const g=audio.createGain();
+ g.gain.setValueAtTime(.0001,t);
+ g.gain.linearRampToValueAtTime(vol,t+atk);
+ g.gain.exponentialRampToValueAtTime(.0008,rel);
+ f.connect(g);g.connect(bgmBus);
+ if(cfg.send>0&&bgmDelay){const sg=audio.createGain();sg.gain.value=cfg.send;g.connect(sg);sg.connect(bgmDelay)}
+ const o1=audio.createOscillator();o1.type=cfg.wave||'triangle';o1.frequency.setValueAtTime(hz,t);o1.connect(f);o1.start(t);o1.stop(rel+.03);
+ if(cfg.overtone){
+  const o2=audio.createOscillator(),og=audio.createGain();
+  o2.type=cfg.overWave||cfg.wave||'triangle';
+  o2.frequency.setValueAtTime(hz*cfg.overtone,t);
+  og.gain.value=cfg.overVol||.25;
+  o2.connect(og);og.connect(f);o2.start(t);o2.stop(rel+.03);
+ }
+}
+
+function playPad(t,midis,dur,cfg){
+ if(!audio||!bgmBus||!midis||!midis.length)return;
+ const d=Math.max(.15,dur),perVol=Math.max(.002,(cfg?.vol||.065)/midis.length),atk=Math.min(cfg?.attack||.14,d*.35),holdEnd=Math.max(t+atk,t+d*.72),end=t+d+.05;
+ const f=audio.createBiquadFilter();f.type='lowpass';f.frequency.setValueAtTime(Math.max(180,cfg?.cut||1100),t);f.Q.value=.6;
+ const g=audio.createGain();
+ g.gain.setValueAtTime(.0001,t);
+ g.gain.linearRampToValueAtTime(perVol,t+atk);
+ g.gain.setValueAtTime(perVol,holdEnd);
+ g.gain.exponentialRampToValueAtTime(.0006,end);
+ f.connect(g);g.connect(bgmBus);
+ if(bgmDelay){const sg=audio.createGain();sg.gain.value=cfg?.send??.15;g.connect(sg);sg.connect(bgmDelay)}
+ const wave=cfg?.wave||'triangle';
+ for(const m of midis){
+  if(m<=0)continue;
+  const o=audio.createOscillator();o.type=wave;o.frequency.setValueAtTime(midiToHz(m),t);o.connect(f);o.start(t);o.stop(end+.02);
+ }
+}
+
+function playDrum(t,code,volMul=.7,tickHz=720){
+ if(!audio||!bgmBus)return;
+ if(code==='K'){
+  const o=audio.createOscillator(),g=audio.createGain();
+  o.type='sine';o.frequency.setValueAtTime(138,t);o.frequency.exponentialRampToValueAtTime(42,t+.12);
+  g.gain.setValueAtTime(Math.max(.002,.22*volMul),t);g.gain.exponentialRampToValueAtTime(.0008,t+.14);
+  o.connect(g);g.connect(bgmBus);o.start(t);o.stop(t+.16);
+ }else if(code==='S'){
+  if(noiseBuf){
+   const n=audio.createBufferSource(),f=audio.createBiquadFilter(),g=audio.createGain();
+   n.buffer=noiseBuf;f.type='bandpass';f.frequency.setValueAtTime(1800,t);f.Q.value=.9;
+   g.gain.setValueAtTime(Math.max(.002,.13*volMul),t);g.gain.exponentialRampToValueAtTime(.0008,t+.11);
+   n.connect(f);f.connect(g);g.connect(bgmBus);n.start(t);n.stop(t+.13);
+  }
+  const o=audio.createOscillator(),g=audio.createGain();
+  o.type='triangle';o.frequency.setValueAtTime(185,t);o.frequency.exponentialRampToValueAtTime(95,t+.055);
+  g.gain.setValueAtTime(Math.max(.002,.10*volMul),t);g.gain.exponentialRampToValueAtTime(.0008,t+.065);
+  o.connect(g);g.connect(bgmBus);o.start(t);o.stop(t+.08);
+ }else if(code==='H'||code==='O'){
+  if(!noiseBuf)return;
+  const dur=code==='O'?.16:.036,n=audio.createBufferSource(),f=audio.createBiquadFilter(),g=audio.createGain();
+  n.buffer=noiseBuf;f.type='highpass';f.frequency.setValueAtTime(code==='O'?6500:7500,t);
+  g.gain.setValueAtTime(Math.max(.002,(code==='O'?.075:.055)*volMul),t);g.gain.exponentialRampToValueAtTime(.0006,t+dur);
+  n.connect(f);f.connect(g);g.connect(bgmBus);n.start(t);n.stop(t+dur+.02);
+ }else if(code==='T'){
+  const base=Math.max(60,tickHz),o=audio.createOscillator(),g=audio.createGain();
+  o.type='triangle';o.frequency.setValueAtTime(base,t);o.frequency.exponentialRampToValueAtTime(Math.max(45,base*.72),t+.065);
+  g.gain.setValueAtTime(Math.max(.002,.095*volMul),t);g.gain.exponentialRampToValueAtTime(.0006,t+.075);
+  o.connect(g);g.connect(bgmBus);o.start(t);o.stop(t+.09);
+ }else if(code==='C'){
+  const o1=audio.createOscillator(),o2=audio.createOscillator(),g=audio.createGain();
+  o1.type='sine';o2.type='sine';o1.frequency.setValueAtTime(1568,t);o2.frequency.setValueAtTime(3136,t);
+  g.gain.setValueAtTime(Math.max(.002,.042*volMul),t);g.gain.exponentialRampToValueAtTime(.0005,t+.26);
+  o1.connect(g);o2.connect(g);g.connect(bgmBus);
+  if(bgmDelay){const sg=audio.createGain();sg.gain.value=.3;g.connect(sg);sg.connect(bgmDelay)}
+  o1.start(t);o2.start(t);o1.stop(t+.28);o2.stop(t+.28);
+ }
+}
+
+const BGM_TRACKS=[
+ // 0: 星眠森林 — D Major / Lydian woodland flute & harp fantasy
+ {bpm:118,swing:.02,delayTime:.254,delayWet:.18,drumVol:.62,tickHz:740,
+  leadCfg:{wave:'triangle',cut:2400,vol:.135,send:.34,attack:.018,gate:.94},
+  arpCfg:{wave:'triangle',cut:2800,vol:.062,send:.30,attack:.006,gate:.72},
+  bassCfg:{wave:'triangle',cut:900,vol:.14,send:0,attack:.008,gate:.85},
+  padCfg:{wave:'triangle',cut:1150,vol:.068,attack:.16,send:.18},
+  chords:[[62,66,69],[61,64,69],[59,62,66],[55,59,62],[52,55,59],[54,62,66],[55,59,62],[57,61,64]],
+  drums:'K.H.T.H.K.HHT.H.',
+  lead:[
+   74,-1,-1,-1,76,-1,78,-1,81,-1,-1,-1,78,-1,76,-1,
+   73,-1,74,-1,76,-1,74,-1,71,-1,-1,-1,-1,-1,0,0,
+   67,-1,69,-1,71,-1,74,-1,78,-1,-1,-1,76,-1,74,-1,
+   71,-1,74,-1,73,-1,71,-1,69,-1,-1,-1,0,0,0,0
+  ],
+  arp:[
+   62,0,66,0,69,0,74,0,61,0,64,0,69,0,73,0,
+   59,0,62,0,66,0,71,0,55,0,59,0,62,0,67,0,
+   52,0,55,0,59,0,64,0,54,0,57,0,62,0,66,0,
+   55,0,59,0,62,0,67,0,57,0,61,0,64,0,69,0
+  ],
+  bass:[
+   50,-1,-1,0,50,0,57,0,49,-1,-1,0,49,0,57,0,
+   47,-1,-1,0,47,0,54,0,43,-1,-1,0,43,0,50,0,
+   40,-1,-1,0,40,0,47,0,42,-1,-1,0,42,0,50,0,
+   43,-1,-1,0,43,0,50,0,45,-1,-1,0,45,0,52,0
+  ]
+ },
+ // 1: 霜晶遺跡 — A Minor / Dorian sparkling crystal ruins
+ {bpm:112,swing:0,delayTime:.268,delayWet:.24,drumVol:.55,tickHz:1480,
+  leadCfg:{wave:'sine',overtone:2,overVol:.35,cut:5000,vol:.115,send:.45,attack:.005,gate:1.12},
+  arpCfg:{wave:'triangle',overtone:3,overVol:.18,cut:4200,vol:.048,send:.40,attack:.004,gate:.68},
+  bassCfg:{wave:'triangle',cut:650,vol:.14,send:0,attack:.012,gate:.92},
+  padCfg:{wave:'sine',cut:1050,vol:.072,attack:.18,send:.22},
+  chords:[[57,60,64,71],[53,57,60,64],[50,53,57,60],[52,55,59,62],[57,60,64,71],[55,59,62,64],[53,57,60,64],[52,57,59,64]],
+  drums:'K..H.CH.K..H.CH.',
+  lead:[
+   81,-1,0,83,84,-1,88,-1,84,-1,83,-1,81,-1,79,-1,
+   77,-1,0,79,81,-1,77,-1,76,-1,-1,-1,0,0,0,0,
+   81,-1,84,-1,88,-1,86,-1,83,-1,79,-1,76,-1,0,0,
+   77,-1,76,-1,74,-1,72,-1,76,-1,-1,-1,-1,-1,0,0
+  ],
+  arp:[
+   69,72,76,81,76,72,69,72,65,69,72,77,72,69,65,69,
+   62,65,69,74,69,65,62,65,64,67,71,76,71,67,64,67,
+   69,72,76,81,76,72,69,72,67,71,74,79,74,71,67,71,
+   65,69,72,77,72,69,65,69,64,69,71,76,71,69,64,0
+  ],
+  bass:[
+   45,-1,-1,-1,-1,-1,45,0,41,-1,-1,-1,-1,-1,41,0,
+   38,-1,-1,-1,-1,-1,38,0,40,-1,-1,-1,-1,-1,40,0,
+   45,-1,-1,-1,-1,-1,45,0,43,-1,-1,-1,-1,-1,43,0,
+   41,-1,-1,-1,-1,-1,41,0,40,-1,-1,-1,40,0,47,0
+  ]
+ },
+ // 2: 燼月火山 — E Minor / Phrygian fiery boss battle
+ {bpm:146,swing:0,delayTime:.205,delayWet:.16,drumVol:.85,tickHz:420,
+  leadCfg:{wave:'sawtooth',overtone:1.004,overVol:.45,cut:2600,vol:.092,send:.25,attack:.007,gate:.88},
+  arpCfg:{wave:'square',cut:2200,vol:.05,send:.20,attack:.004,gate:.68},
+  bassCfg:{wave:'sawtooth',cut:850,vol:.12,send:0,attack:.005,gate:.78},
+  padCfg:{wave:'triangle',cut:1050,vol:.062,attack:.10,send:.14},
+  chords:[[52,55,59],[53,57,60],[55,59,62],[53,57,60],[52,55,59],[48,52,55],[50,54,57],[47,51,54]],
+  drums:'K.H.S.H.K.KHS.O.',
+  lead:[
+   76,-1,79,-1,83,-1,79,-1,77,-1,76,-1,74,-1,72,-1,
+   71,-1,72,-1,74,-1,79,-1,77,-1,-1,-1,76,-1,0,0,
+   76,-1,79,-1,83,-1,84,-1,83,-1,79,-1,76,-1,72,-1,
+   74,-1,72,-1,71,-1,69,-1,71,-1,-1,-1,75,-1,0,0
+  ],
+  arp:[
+   64,67,71,67,64,67,71,67,65,69,72,69,65,69,72,69,
+   67,71,74,71,67,71,74,71,65,69,72,69,65,69,72,69,
+   64,67,71,67,64,67,71,67,60,64,67,64,60,64,67,64,
+   62,66,69,66,62,66,69,66,59,63,66,63,59,63,66,71
+  ],
+  bass:[
+   40,40,52,40,40,52,40,40,41,41,53,41,41,53,41,41,
+   43,43,55,43,43,55,43,43,41,41,53,41,41,53,41,41,
+   40,40,52,40,40,52,40,40,36,36,48,36,36,48,36,36,
+   38,38,50,38,38,50,38,38,35,35,47,35,35,47,39,47
+  ]
+ },
+ // 3: 沉月珊瑚海 — F Lydian / D Minor aquatic bioluminescence
+ {bpm:106,swing:.03,delayTime:.283,delayWet:.24,drumVol:.56,tickHz:540,
+  leadCfg:{wave:'sine',overtone:2,overVol:.15,cut:1900,vol:.135,send:.44,attack:.025,gate:.95},
+  arpCfg:{wave:'triangle',cut:2100,vol:.058,send:.40,attack:.008,gate:.84},
+  bassCfg:{wave:'sine',overtone:2,overVol:.22,cut:600,vol:.145,send:0,attack:.015,gate:.92},
+  padCfg:{wave:'sine',cut:980,vol:.072,attack:.20,send:.24},
+  chords:[[53,57,60,64],[55,59,62,64],[52,55,59,62],[57,60,64,67],[50,53,57,60],[55,59,62,64],[48,52,55,59],[57,62,64]],
+  drums:'K..T.H.TK.HT.H.C',
+  lead:[
+   72,-1,76,-1,79,-1,81,-1,79,-1,-1,-1,76,-1,74,-1,
+   71,-1,74,-1,76,-1,79,-1,76,-1,-1,-1,0,0,0,0,
+   74,-1,77,-1,81,-1,83,-1,79,-1,76,-1,74,-1,72,-1,
+   71,-1,72,-1,76,-1,74,-1,76,-1,-1,-1,0,0,0,0
+  ],
+  arp:[
+   65,0,69,72,76,0,72,69,67,0,71,74,76,0,74,71,
+   64,0,67,71,74,0,71,67,69,0,72,76,79,0,76,72,
+   62,0,65,69,72,0,69,65,67,0,71,74,76,0,74,71,
+   60,0,64,67,71,0,67,64,69,0,74,76,74,0,69,0
+  ],
+  bass:[
+   41,-1,-1,-1,41,-1,48,0,43,-1,-1,-1,43,-1,50,0,
+   40,-1,-1,-1,40,-1,47,0,45,-1,-1,-1,45,-1,52,0,
+   38,-1,-1,-1,38,-1,45,0,43,-1,-1,-1,43,-1,50,0,
+   36,-1,-1,-1,36,-1,43,0,45,-1,-1,-1,45,0,52,0
+  ]
+ },
+ // 4: 雷鳴雲塔 — G Minor high-voltage storm spire
+ {bpm:158,swing:0,delayTime:.190,delayWet:.18,drumVol:.85,tickHz:920,
+  leadCfg:{wave:'square',overtone:2,overVol:.22,cut:3400,vol:.088,send:.28,attack:.005,gate:.86},
+  arpCfg:{wave:'square',cut:3200,vol:.048,send:.24,attack:.003,gate:.62},
+  bassCfg:{wave:'sawtooth',cut:1050,vol:.12,send:0,attack:.004,gate:.72},
+  padCfg:{wave:'triangle',cut:1200,vol:.058,attack:.10,send:.16},
+  chords:[[55,58,62],[51,55,58],[53,57,60],[50,53,57],[55,58,62],[48,51,55],[51,55,58],[50,54,57]],
+  drums:'K.HHS.H.K.KHS.HO',
+  lead:[
+   79,-1,82,-1,86,-1,82,-1,87,-1,86,-1,84,-1,82,-1,
+   81,-1,84,-1,81,-1,79,-1,77,-1,-1,-1,74,-1,0,0,
+   79,-1,82,-1,86,-1,89,-1,87,-1,84,-1,82,-1,79,-1,
+   75,-1,79,-1,82,-1,86,-1,84,-1,-1,-1,81,-1,0,0
+  ],
+  arp:[
+   67,70,74,79,74,70,67,70,63,67,70,75,70,67,63,67,
+   65,69,72,77,72,69,65,69,62,65,69,74,69,65,62,65,
+   67,70,74,79,74,70,67,70,60,63,67,72,67,63,60,63,
+   63,67,70,75,70,67,63,67,62,66,69,74,69,66,62,66
+  ],
+  bass:[
+   43,0,55,0,43,43,55,0,39,0,51,0,39,39,51,0,
+   41,0,53,0,41,41,53,0,38,0,50,0,38,38,50,0,
+   43,0,55,0,43,43,55,0,36,0,48,0,36,36,48,0,
+   39,0,51,0,39,39,51,0,38,0,50,0,38,42,45,50
+  ]
+ },
+ // 5: 琥珀沙窟 — D Hijaz / Phrygian Dominant desert ruins
+ {bpm:128,swing:.02,delayTime:.234,delayWet:.20,drumVol:.78,tickHz:250,
+  leadCfg:{wave:'sawtooth',cut:2300,vol:.092,send:.30,attack:.014,gate:.90},
+  arpCfg:{wave:'triangle',cut:2500,vol:.064,send:.24,attack:.005,gate:.60},
+  bassCfg:{wave:'triangle',cut:780,vol:.14,send:0,attack:.008,gate:.84},
+  padCfg:{wave:'triangle',cut:1050,vol:.066,attack:.14,send:.18},
+  chords:[[50,54,57],[51,55,58],[50,54,57],[48,51,55],[50,54,57],[51,55,58],[55,58,62],[50,55,58]],
+  drums:'K.TT.STHK.T.S.TH',
+  lead:[
+   74,-1,75,-1,78,-1,79,-1,81,-1,82,-1,81,-1,78,-1,
+   75,-1,74,-1,72,-1,74,-1,75,-1,74,-1,0,0,0,0,
+   74,-1,78,-1,81,-1,82,-1,86,-1,82,-1,81,-1,79,-1,
+   78,-1,75,-1,74,-1,72,-1,74,-1,-1,-1,0,0,0,0
+  ],
+  arp:[
+   62,0,66,69,62,66,69,0,63,0,67,70,63,67,70,0,
+   62,0,66,69,62,66,69,0,60,0,63,67,60,63,67,0,
+   62,0,66,69,62,66,69,0,63,0,67,70,63,67,70,0,
+   67,0,70,74,67,70,74,0,62,0,66,69,62,0,69,0
+  ],
+  bass:[
+   38,-1,38,0,45,0,38,0,39,-1,39,0,46,0,39,0,
+   38,-1,38,0,45,0,38,0,36,-1,36,0,43,0,39,0,
+   38,-1,38,0,45,0,38,0,39,-1,39,0,46,0,39,0,
+   43,-1,43,0,50,0,43,0,38,-1,38,0,45,0,38,0
+  ]
+ },
+ // 6: 幽紫蕈谷 — C Minor eerie nocturnal mushroom cavern
+ {bpm:122,swing:.04,delayTime:.246,delayWet:.24,drumVol:.70,tickHz:620,
+  leadCfg:{wave:'square',cut:1950,vol:.084,send:.35,attack:.008,gate:.72},
+  arpCfg:{wave:'sine',overtone:3,overVol:.20,cut:3000,vol:.054,send:.38,attack:.005,gate:.68},
+  bassCfg:{wave:'triangle',cut:820,vol:.14,send:0,attack:.008,gate:.78},
+  padCfg:{wave:'sine',cut:950,vol:.070,attack:.18,send:.20},
+  chords:[[48,51,55],[56,60,63],[53,56,60],[55,59,62],[48,51,55],[54,57,60],[56,60,63],[55,59,62]],
+  drums:'K.H.T.S.K.THS.O.',
+  lead:[
+   72,0,75,0,79,0,78,0,75,0,72,0,71,0,0,0,
+   77,0,75,0,74,0,72,0,71,-1,74,-1,0,0,0,0,
+   72,0,75,0,79,0,84,0,83,0,81,0,79,0,75,0,
+   77,0,78,0,79,0,75,0,74,-1,-1,-1,71,0,0,0
+  ],
+  arp:[
+   0,60,0,63,0,67,0,63,0,68,0,72,0,75,0,72,
+   0,65,0,68,0,72,0,68,0,67,0,71,0,74,0,71,
+   0,60,0,63,0,67,0,63,0,66,0,69,0,72,0,69,
+   0,68,0,72,0,75,0,72,0,67,0,71,0,74,0,71
+  ],
+  bass:[
+   36,0,48,0,36,0,43,0,44,0,56,0,44,0,51,0,
+   41,0,53,0,41,0,48,0,43,0,55,0,43,0,50,0,
+   36,0,48,0,36,0,43,0,42,0,54,0,42,0,48,0,
+   44,0,56,0,44,0,51,0,43,0,55,0,43,47,50,0
+  ]
+ },
+ // 7: 齒輪鐘樓 — C Harmonic Minor baroque clockwork
+ {bpm:134,swing:0,delayTime:.224,delayWet:.16,drumVol:.75,tickHz:1180,
+  leadCfg:{wave:'sawtooth',overtone:2,overVol:.30,cut:3600,vol:.082,send:.24,attack:.004,gate:.75},
+  arpCfg:{wave:'triangle',cut:3400,vol:.060,send:.22,attack:.003,gate:.70},
+  bassCfg:{wave:'sawtooth',cut:920,vol:.11,send:0,attack:.006,gate:.82},
+  padCfg:{wave:'triangle',cut:1150,vol:.058,attack:.12,send:.14},
+  chords:[[48,51,55],[47,53,55],[56,60,63],[55,59,62],[53,56,60],[51,55,60],[50,53,56],[55,59,62]],
+  drums:'K.THT.T.K.THS.T.',
+  lead:[
+   72,75,79,75,84,79,75,72,71,74,77,74,83,79,74,71,
+   80,75,72,75,80,79,77,75,79,-1,74,-1,71,-1,0,0,
+   77,72,68,72,77,80,79,77,75,72,67,72,75,79,77,75,
+   74,72,71,72,74,77,75,74,79,-1,-1,-1,71,-1,0,0
+  ],
+  arp:[
+   60,67,63,67,60,67,63,67,59,67,62,67,59,67,62,67,
+   68,72,63,72,68,72,63,72,67,74,71,74,67,74,71,74,
+   65,72,68,72,65,72,68,72,63,72,67,72,63,72,67,72,
+   62,68,65,68,62,68,65,68,67,74,71,74,67,74,71,74
+  ],
+  bass:[
+   48,0,48,0,48,0,43,0,47,0,47,0,47,0,43,0,
+   44,0,44,0,44,0,48,0,43,0,43,0,47,0,50,0,
+   41,0,41,0,41,0,48,0,39,0,39,0,39,0,48,0,
+   38,0,38,0,41,0,44,0,43,0,43,0,47,0,43,0
+  ]
+ },
+ // 8: 聖輝天壇 — Bb Major celestial cathedral organ & harp
+ {bpm:132,swing:0,delayTime:.227,delayWet:.24,drumVol:.78,tickHz:130,
+  leadCfg:{wave:'triangle',overtone:2,overVol:.45,cut:3100,vol:.115,send:.40,attack:.022,gate:.96},
+  arpCfg:{wave:'sine',overtone:2,overVol:.25,cut:3800,vol:.054,send:.38,attack:.006,gate:.86},
+  bassCfg:{wave:'triangle',cut:750,vol:.145,send:0,attack:.012,gate:.92},
+  padCfg:{wave:'triangle',cut:1300,vol:.075,attack:.16,send:.24},
+  chords:[[58,62,65],[57,60,65],[55,58,62],[51,55,58],[50,58,62],[51,55,58],[53,58,60],[53,57,60]],
+  drums:'K.H.T.H.K.TCS.HO',
+  lead:[
+   70,-1,74,-1,77,-1,82,-1,81,-1,-1,-1,77,-1,74,-1,
+   79,-1,77,-1,74,-1,70,-1,75,-1,-1,-1,74,-1,0,0,
+   77,-1,82,-1,86,-1,82,-1,84,-1,82,-1,79,-1,75,-1,
+   77,-1,74,-1,72,-1,75,-1,77,-1,-1,-1,81,-1,0,0
+  ],
+  arp:[
+   58,62,65,70,74,70,65,62,57,60,65,69,72,69,65,60,
+   55,58,62,67,70,67,62,58,51,55,58,63,67,63,58,55,
+   50,58,62,65,70,65,62,58,51,55,58,63,67,63,58,55,
+   53,58,60,65,70,65,60,58,53,57,60,65,69,65,60,57
+  ],
+  bass:[
+   46,-1,-1,0,46,0,53,0,45,-1,-1,0,45,0,53,0,
+   43,-1,-1,0,43,0,50,0,39,-1,-1,0,39,0,46,0,
+   38,-1,-1,0,38,0,46,0,39,-1,-1,0,39,0,46,0,
+   41,-1,-1,0,41,0,48,0,41,-1,-1,0,41,0,45,0
+  ]
+ },
+ // 9: 虛空星淵 — F# Harmonic Minor cosmic final boss climax
+ {bpm:162,swing:0,delayTime:.185,delayWet:.22,drumVol:.90,tickHz:840,
+  leadCfg:{wave:'sawtooth',overtone:1.006,overVol:.55,cut:3800,vol:.090,send:.34,attack:.007,gate:.90},
+  arpCfg:{wave:'square',cut:3600,vol:.048,send:.30,attack:.003,gate:.66},
+  bassCfg:{wave:'sawtooth',cut:1100,vol:.122,send:0,attack:.004,gate:.76},
+  padCfg:{wave:'triangle',cut:1250,vol:.064,attack:.10,send:.20},
+  chords:[[54,57,61],[50,54,57],[49,53,56],[54,57,61],[47,50,54],[56,59,62],[50,54,57],[49,53,56]],
+  drums:'K.HHS.HKKSKHS.HO',
+  lead:[
+   78,-1,81,-1,85,-1,81,-1,86,-1,85,-1,83,-1,81,-1,
+   80,-1,85,-1,80,-1,77,-1,78,-1,-1,-1,73,-1,0,0,
+   78,-1,81,-1,83,-1,86,-1,85,-1,83,-1,81,-1,78,-1,
+   86,-1,85,-1,81,-1,78,-1,80,-1,-1,-1,85,-1,0,0
+  ],
+  arp:[
+   66,69,73,78,73,69,66,69,62,66,69,74,69,66,62,66,
+   61,65,68,73,68,65,61,65,66,69,73,78,73,69,66,69,
+   59,62,66,71,66,62,59,62,68,71,74,80,74,71,68,71,
+   62,66,69,74,69,66,62,66,61,65,68,73,77,73,68,65
+  ],
+  bass:[
+   42,42,54,42,42,54,42,42,38,38,50,38,38,50,38,38,
+   37,37,49,37,37,49,37,37,42,42,54,42,42,54,42,42,
+   47,47,59,47,47,59,47,47,44,44,56,44,44,56,44,44,
+   38,38,50,38,38,50,38,38,37,37,49,37,37,49,44,49
+  ]
+ }
+];
+
+function scheduleBgmStep(step,t,stepDur){
+ const tr=BGM_TRACKS[bgmStage];
+ if(!tr)return;
+ const st=t+((step%2===1)?(tr.swing||0)*stepDur:0);
+ if(step%8===0&&tr.chords){
+  const chord=tr.chords[(step>>3)%tr.chords.length];
+  if(chord&&chord.length)playPad(t,chord,stepDur*8*.96,tr.padCfg);
+ }
+ const lm=tr.lead[step];
+ if(lm>0){
+  let span=1;while(step+span<64&&tr.lead[step+span]===-1)span++;
+  playTone(st,lm,span*stepDur*(tr.leadCfg.gate||.9),tr.leadCfg);
+ }
+ const am=tr.arp[step];
+ if(am>0){
+  let span=1;while(step+span<64&&tr.arp[step+span]===-1)span++;
+  playTone(st,am,span*stepDur*(tr.arpCfg.gate||.75),tr.arpCfg);
+ }
+ const bm=tr.bass[step];
+ if(bm>0){
+  let span=1;while(step+span<64&&tr.bass[step+span]===-1)span++;
+  playTone(st,bm,span*stepDur*(tr.bassCfg.gate||.85),tr.bassCfg);
+ }
+ const d=tr.drums[step%tr.drums.length];
+ if(d&&d!=='.')playDrum(st,d,tr.drumVol||.7,tr.tickHz||720);
+}
+
+function bgmTick(){
+ if(!soundOn||!audio||audio.state!=='running'||document.hidden)return;
+ const tr=BGM_TRACKS[bgmStage]||BGM_TRACKS[0];
+ const stepDur=60/tr.bpm/4,now=audio.currentTime;
+ if(bgmNextTime<now-.25)bgmNextTime=now+.03;
+ while(bgmNextTime<now+.12){
+  scheduleBgmStep(bgmStep,bgmNextTime,stepDur);
+  bgmNextTime+=stepDur;
+  bgmStep=(bgmStep+1)%64;
+ }
+}
+
+function syncBgmDelay(){
+ if(!audio||!bgmDelay||!bgmDelayWet)return;
+ const tr=BGM_TRACKS[bgmStage]||BGM_TRACKS[0],t=audio.currentTime;
+ bgmDelay.delayTime.setValueAtTime(tr.delayTime||.24,t);
+ bgmDelayWet.gain.setValueAtTime(tr.delayWet??.16,t);
+}
+
+function startBgm(){
+ if(!soundOn||!audio||audio.state!=='running'||document.hidden)return;
+ initAudioGraph();
+ syncBgmDelay();
+ if(bgmTimer)return;
+ bgmNextTime=audio.currentTime+.04;
+ bgmTimer=setInterval(bgmTick,25);
+}
+
+function stopBgm(fade=false){
+ if(bgmTimer){clearInterval(bgmTimer);bgmTimer=null}
+ lastBgmMood='';
+ if(bgmMaster&&audio){
+  const t=audio.currentTime;
+  bgmMaster.gain.cancelScheduledValues(t);
+  bgmMaster.gain.setValueAtTime(bgmMaster.gain.value,t);
+  bgmMaster.gain.linearRampToValueAtTime(0,t+(fade?.06:.02));
+ }
+}
+
+function setBgmStage(idx){
+ const next=clamp(idx,0,BGM_TRACKS.length-1);
+ const changed=next!==bgmStage;
+ bgmStage=next;
+ if(!changed)return;
+ bgmStep=0;
+ if(audio&&bgmMaster&&bgmTimer){
+  const t=audio.currentTime;
+  bgmMaster.gain.cancelScheduledValues(t);
+  bgmMaster.gain.setValueAtTime(bgmMaster.gain.value,t);
+  bgmMaster.gain.linearRampToValueAtTime(0,t+.05);
+  bgmNextTime=t+.06;
+  syncBgmDelay();
+  lastBgmMood='';
+ }else if(audio&&bgmDelay){
+  syncBgmDelay();
+ }
+}
+
+function applyMasterVolume(immediate=false){
+ if(!masterGain||!audio)return;
+ const t=audio.currentTime,target=soundOn?volCurve(soundVol):0;
+ masterGain.gain.cancelScheduledValues(t);
+ masterGain.gain.setValueAtTime(masterGain.gain.value,t);
+ masterGain.gain.linearRampToValueAtTime(target,t+(immediate?.015:.03));
+}
+
+function updateBgmMood(force=false){
+ if(!soundOn||document.hidden){stopBgm(true);return}
+ if(!audio||audio.state!=='running')return;
+ if(!bgmTimer)startBgm();
+ let key='live',targetGain=.72,targetCut=18000;
+ if(mode==='pause'||mode==='modal'){key='pause';targetGain=.20;targetCut=950}
+ else if(mode==='clear'||mode==='victory'||mode==='over'){key='end';targetGain=.24;targetCut=1600}
+ else if(cutIn){key='cutin';targetGain=.30;targetCut=2600}
+ if(!force&&key===lastBgmMood)return;
+ lastBgmMood=key;
+ if(bgmMaster&&bgmFilter){
+  const t=audio.currentTime;
+  bgmMaster.gain.cancelScheduledValues(t);
+  bgmMaster.gain.setValueAtTime(bgmMaster.gain.value,t);
+  bgmMaster.gain.linearRampToValueAtTime(targetGain,t+.12);
+  bgmFilter.frequency.cancelScheduledValues(t);
+  bgmFilter.frequency.setValueAtTime(Math.max(80,bgmFilter.frequency.value),t);
+  bgmFilter.frequency.exponentialRampToValueAtTime(Math.max(80,targetCut),t+.14);
+ }
+}
+
+function wakeAudio(){
+ if(!soundOn)return;
+ try{
+  if(!audio){const AC=window.AudioContext||window.webkitAudioContext;if(AC)audio=new AC()}
+  if(!audio)return;
+  initAudioGraph();
+  if(audio.state==='suspended'){
+   audio.resume().then(()=>{if(soundOn){applyMasterVolume(true);startBgm();updateBgmMood(true)}}).catch(()=>{});
+  }else if(audio.state==='running'){
+   applyMasterVolume();startBgm();updateBgmMood();
+  }
+ }catch{}
+}
+function beep(f=440,d=.08,type='square',vol=.032,end=f){if(!soundOn||soundVol<=0||!audio||audio.state!=='running')return;try{let t=audio.currentTime,o=audio.createOscillator(),g=audio.createGain();o.type=type;o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(Math.max(35,end),t+d);g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(sfxMaster||audio.destination);o.start(t);o.stop(t+d+.008)}catch{}}
+for(const ev of ['pointerdown','keydown'])document.addEventListener(ev,()=>{if(soundOn&&(!audio||audio.state!=='running'||!bgmTimer))wakeAudio()},{capture:true,passive:true});
 
 const pad=[0,1].map(()=>({sources:new Set(),angle:.29,old:.29,pulse:0}));
 const held=new Map();
@@ -1024,7 +1533,7 @@ function refreshMap(){
  $('mStage').textContent=stageNum(level);$('mName').textContent=levels[level].name;$('bossName').textContent=levels[level].boss;
 }
 
-function setLevel(i,startScore){level=i;entryScore=startScore;score=startScore;playerHp=playerMaxHp;hp=levels[i].hp;time=bossTime=0;bossPhase=0;bossX=128;bossY=80;attack=6.2;cd=[0,0,0];resetServe();placeCoins();refreshMap();sync()}
+function setLevel(i,startScore){level=i;entryScore=startScore;score=startScore;playerHp=playerMaxHp;hp=levels[i].hp;time=bossTime=0;bossPhase=0;bossX=128;bossY=80;attack=6.2;cd=[0,0,0];setBgmStage(i);resetServe();placeCoins();refreshMap();sync();updateBgmMood(true)}
 function resetServe(){mode='ready';clearCutIn();balls=partyIds.map((_,slot)=>spawn(slot,false));sparks=[];shots=[];rings=[];bolts=[];slashes=[];ainCombo=null;points=[];warning=null;shield=false;flame=iceTime=windTime=thunderTime=earthTime=lightTime=darkTime=flinch=beam=quake=combo=comboTime=0;windHealTick=0;playerHurtFlash=0;playerHealFlash=0;blackHole=null;hitStop=finishDelay=0;castGlow.fill(0);feedbackTime=0;$('feedback').classList.remove('on');attack=6.0;bumperFlash.fill(0);$('glass').hidden=true;clearInputs();hudStamp=''}
 function launch(){if(mode!=='ready')return;wakeAudio();mode='play';balls=partyIds.map((_,slot)=>spawn(slot,true));beep(300,.18,'triangle',.07,800);sync()}
 
@@ -1064,6 +1573,7 @@ function sync(){
   btn.querySelector('.status').textContent=status;
   btn.setAttribute('aria-disabled',String(!ready));
  });
+ updateBgmMood();
  }
  Array.from(party.children).forEach((btn,slot)=>{
   const h=heroes[partyIds[slot]],bar=btn.querySelector('.progress');
@@ -1085,8 +1595,29 @@ function won(){
 function mainAction(){wakeAudio();if(mode==='pause')pauseGame();else if(mode==='clear')setLevel(level+1,score);else if(mode==='victory')setLevel(0,0);else if(mode==='over')setLevel(level,entryScore)}
 $('dialogMain').onclick=mainAction;$('dialogSub').onclick=()=>{remember();setLevel(level,entryScore)};$('pause').onclick=pauseGame;$('launch').onclick=launch;
 
-function updateSound(){$('sound').innerHTML=icon(soundOn?'sound':'mute')+'<span>'+(soundOn?'音效開':'音效關')+'</span>';$('sound').setAttribute('aria-pressed',soundOn);$('sound').setAttribute('aria-label',soundOn?'關閉音效':'開啟音效')}
-$('sound').onclick=()=>{soundOn=!soundOn;updateSound();if(soundOn){wakeAudio();beep(580)}};updateSound();
+function updateSound(){
+ $('sound').innerHTML=icon(soundOn&&soundVol>0?'sound':'mute')+'<span>'+(soundOn?'聲音開':'聲音關')+'</span>';
+ $('sound').setAttribute('aria-pressed',soundOn);
+ $('sound').setAttribute('aria-label',soundOn?'關閉聲音':'開啟聲音');
+ $('volWrap').hidden=!soundOn;
+ $('volSlider').value=String(soundVol);
+ $('volSlider').style.setProperty('--vol',soundVol+'%');
+ $('volPct').textContent=soundVol+'%';
+}
+$('sound').onclick=()=>{
+ soundOn=!soundOn;
+ if(soundOn&&soundVol===0){soundVol=50;saveVol()}
+ saveSound();updateSound();
+ if(soundOn){wakeAudio();applyMasterVolume(true);beep(580);startBgm();updateBgmMood(true)}
+ else{applyMasterVolume(true);stopBgm(true)}
+};
+$('volSlider').addEventListener('input',e=>{
+ soundVol=clamp(Math.round(Number(e.target.value)||0),0,100);
+ saveVol();updateSound();wakeAudio();applyMasterVolume();
+});
+$('volSlider').addEventListener('change',()=>{if(soundOn&&soundVol>0){wakeAudio();beep(620,.06,'triangle',.035,760)}});
+$('volSlider').addEventListener('pointerup',e=>e.currentTarget.blur());
+updateSound();
 
 // Modal helpers (Help, Roster, Mobile Stage Picker)
 const modals=[$('helpPanel'),$('rosterPanel'),$('stagePanel')];
@@ -1119,7 +1650,7 @@ Array.from(flipstrip.children).forEach((btn,i)=>{
  btn.onpointerdown=e=>{if(e.button!==0)return;e.preventDefault();btn.setPointerCapture(e.pointerId);press(i,e.pointerId)};
  btn.onclick=e=>{if(e.detail===0&&mode==='play'){press(i,'accessible'+i);release('accessible'+i)}};
 });
-document.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('button,.glass,.shade')||anyModalOpen())return;const a=$('arena').getBoundingClientRect();const onField=e.target===field;if(mode==='ready'&&!onField&&!e.target.closest('.rail,.mast,.hud')){e.preventDefault();launch();return}const mobile=matchMedia('(max-width:789px)').matches;if(!onField&&!(mobile&&e.pointerType==='touch'))return;if(!['ready','play'].includes(mode))return;e.preventDefault();const side=e.clientX<(a.left+a.right)/2?0:1;held.set(e.pointerId,side);try{e.target.setPointerCapture(e.pointerId)}catch{}press(side,e.pointerId)},{passive:false});
+document.addEventListener('pointerdown',e=>{if(e.button!==0||e.target.closest('button,input,.sound-ctl,.glass,.shade')||anyModalOpen())return;const a=$('arena').getBoundingClientRect();const onField=e.target===field;if(mode==='ready'&&!onField&&!e.target.closest('.rail,.mast,.hud')){e.preventDefault();launch();return}const mobile=matchMedia('(max-width:789px)').matches;if(!onField&&!(mobile&&e.pointerType==='touch'))return;if(!['ready','play'].includes(mode))return;e.preventDefault();const side=e.clientX<(a.left+a.right)/2?0:1;held.set(e.pointerId,side);try{e.target.setPointerCapture(e.pointerId)}catch{}press(side,e.pointerId)},{passive:false});
 for(const evt of ['pointerup','pointercancel','lostpointercapture'])document.addEventListener(evt,e=>release(e.pointerId));
 
 window.addEventListener('keydown',e=>{
@@ -1129,6 +1660,7 @@ window.addEventListener('keydown',e=>{
   if(k==='Escape'){e.preventDefault();modals.forEach(m=>{if(!m.hidden)closeModal(m)})}
   return;
  }
+ if(e.target===$('volSlider'))return;
  if(k==='KeyP'||k==='Escape'){e.preventDefault();if(!e.repeat)pauseGame();return}
  if(k==='KeyF'||k==='ArrowLeft'){e.preventDefault();if(!e.repeat)press(0,k);return}
  if(k==='KeyJ'||k==='ArrowRight'){e.preventDefault();if(!e.repeat)press(1,k);return}
@@ -1138,7 +1670,7 @@ window.addEventListener('keydown',e=>{
  if(k==='Space'&&(e.target===document.body||e.target===field)&&!e.repeat){e.preventDefault();if(mode==='ready')launch();else if(mode==='pause')pauseGame()}
 });
 window.addEventListener('keyup',e=>release(e.code));
-function softPause(){clearInputs();if(mode==='play')pauseGame()}window.addEventListener('blur',softPause);document.addEventListener('visibilitychange',()=>{if(document.hidden)softPause()});
+function softPause(){clearInputs();if(mode==='play')pauseGame()}window.addEventListener('blur',softPause);document.addEventListener('visibilitychange',()=>{if(document.hidden)softPause();updateBgmMood(true)});
 
 function burst(x,y,col,n=10){for(let i=0;i<n;i++)sparks.push({x,y,vx:rnd(-52,52),vy:rnd(-60,30),life:rnd(.16,.54),color:col,size:i%3===0?2:1})}
 function ripple(x,y,color,r=25){rings.push({x,y,color,r,life:.35})}
